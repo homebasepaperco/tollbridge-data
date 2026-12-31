@@ -1,0 +1,368 @@
+{
+  "id": "jpm",
+  "proxy": {
+    "cik": 19617,
+    "cusips": [
+      "46625H100"
+    ],
+    "source": {
+      "title": "DEF 14A",
+      "date": "2026-04-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/19617/000001961726000096/jpm-20260402.htm"
+    },
+    "asOf": "2026-02-28",
+    "overFivePct": [
+      {
+        "name": "Vanguard Group",
+        "shares": 265758185,
+        "classPct": 9.86,
+        "shareClass": "common"
+      },
+      {
+        "name": "BlackRock",
+        "shares": 192831104,
+        "classPct": 7.15,
+        "shareClass": "common"
+      }
+    ],
+    "directorsAndOfficers": {
+      "sharesByClass": {
+        "common": 8573082
+      },
+      "pct": null,
+      "lessThanOnePct": false,
+      "votingPct": null
+    },
+    "namedHoldings": {
+      "Dimon": {
+        "common": 6266647
+      },
+      "Barnum": {
+        "common": 23804
+      },
+      "Petno": {
+        "common": 435285
+      },
+      "Rohrbaugh": {
+        "common": 111279
+      },
+      "Erdoes": {
+        "common": 613405
+      },
+      "Burke": {
+        "common": 107334
+      },
+      "Bammann": {
+        "common": 46486
+      },
+      "Buck": {
+        "common": 5
+      },
+      "Davis": {
+        "common": 285
+      },
+      "Gorsky": {
+        "common": 88
+      },
+      "Hobson": {
+        "common": 129574
+      },
+      "Novakovic": {
+        "common": 545
+      },
+      "Rometty": {
+        "common": 280
+      },
+      "Smith": {
+        "common": 9898
+      },
+      "Weinberger": {
+        "common": 500
+      }
+    }
+  },
+  "shortInterest": {
+    "source": "https://chartexchange.com/symbol/nyse-jpm/short-interest/",
+    "checked": "2026-12-31",
+    "latest": {
+      "date": "2026-12-15",
+      "shares": 26492146,
+      "floatPct": 1.0,
+      "daysToCover": 3.15,
+      "sharesOutstanding": 2655609509,
+      "floatShares": 2644182910
+    },
+    "trend": [
+      {
+        "date": "2026-12-15",
+        "shares": 26492146,
+        "floatPct": 1.0,
+        "daysToCover": 3.15,
+        "sharesOutstanding": 2655609509,
+        "floatShares": 2644182910
+      },
+      {
+        "date": "2026-11-30",
+        "shares": 25947928,
+        "floatPct": 0.98,
+        "daysToCover": 3.32,
+        "sharesOutstanding": 2655609509,
+        "floatShares": 2644182910
+      },
+      {
+        "date": "2026-11-13",
+        "shares": 23836236,
+        "floatPct": 0.9,
+        "daysToCover": 3.47,
+        "sharesOutstanding": 2655609509,
+        "floatShares": 2644182910
+      },
+      {
+        "date": "2026-10-30",
+        "shares": 23729547,
+        "floatPct": 0.9,
+        "daysToCover": 3.83,
+        "sharesOutstanding": 2655600000,
+        "floatShares": 2646751808
+      },
+      {
+        "date": "2026-10-15",
+        "shares": 25598896,
+        "floatPct": 0.97,
+        "daysToCover": 3.31,
+        "sharesOutstanding": 2655600000,
+        "floatShares": 2646765099
+      },
+      {
+        "date": "2026-09-30",
+        "shares": 24120442,
+        "floatPct": 0.9,
+        "daysToCover": 2.57,
+        "sharesOutstanding": 2658186195,
+        "floatShares": 2667540628
+      },
+      {
+        "date": "2026-09-15",
+        "shares": 23990561,
+        "floatPct": 0.9,
+        "daysToCover": 3.64,
+        "sharesOutstanding": 2658186195,
+        "floatShares": 2667540628
+      },
+      {
+        "date": "2026-08-31",
+        "shares": 26537949,
+        "floatPct": 0.99,
+        "daysToCover": 4.56,
+        "sharesOutstanding": 2658186195,
+        "floatShares": 2667540628
+      },
+      {
+        "date": "2026-08-14",
+        "shares": 25289205,
+        "floatPct": 0.95,
+        "daysToCover": 4.6,
+        "sharesOutstanding": 2658186195,
+        "floatShares": 2667540628
+      },
+      {
+        "date": "2026-07-31",
+        "shares": 28235459,
+        "floatPct": 1.06,
+        "daysToCover": 3.43,
+        "sharesOutstanding": 2658200000,
+        "floatShares": 2667487038
+      },
+      {
+        "date": "2026-07-15",
+        "shares": 29481916,
+        "floatPct": 1.11,
+        "daysToCover": 2.63,
+        "sharesOutstanding": 2658200000,
+        "floatShares": 2667481679
+      },
+      {
+        "date": "2026-06-30",
+        "shares": 26871351,
+        "floatPct": 1.01,
+        "daysToCover": 2.38,
+        "sharesOutstanding": 2679511418,
+        "floatShares": 2665256417
+      }
+    ]
+  },
+  "split": {
+    "source": "https://stockanalysis.com/stocks/jpm/statistics/",
+    "checked": "2026-12-31",
+    "insiderPct": 0.33,
+    "institutionalPct": 74.76,
+    "otherPct": 24.91
+  },
+  "institutions": {
+    "source": "https://stockzoa.com/ticker/jpm/",
+    "checked": "2026-12-31",
+    "holders": [
+      {
+        "name": "BlackRock",
+        "sharesDisplay": "203M",
+        "period": "Sep 2026"
+      },
+      {
+        "name": "Vanguard Capital Management",
+        "sharesDisplay": "174M",
+        "period": "Sep 2026"
+      },
+      {
+        "name": "State Street Corporation",
+        "sharesDisplay": "124M",
+        "period": "Sep 2026"
+      },
+      {
+        "name": "Vanguard Portfolio Management",
+        "sharesDisplay": "71M",
+        "period": "Sep 2026"
+      },
+      {
+        "name": "Morgan Stanley",
+        "sharesDisplay": "68M",
+        "period": "Sep 2026"
+      },
+      {
+        "name": "Geode Capital Management",
+        "sharesDisplay": "62M",
+        "period": "Sep 2026"
+      },
+      {
+        "name": "Northern Trust",
+        "sharesDisplay": "30M",
+        "period": "Sep 2026"
+      },
+      {
+        "name": "T. Rowe Price Associates",
+        "sharesDisplay": "28M",
+        "period": "Sep 2026"
+      },
+      {
+        "name": "Capital Research Global Investors",
+        "sharesDisplay": "27M",
+        "period": "Sep 2026"
+      },
+      {
+        "name": "FMR",
+        "sharesDisplay": "25M",
+        "period": "Sep 2026"
+      }
+    ]
+  },
+  "conviction": [
+    {
+      "id": "klarman",
+      "reportDate": "2026-09-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1061768/000106176826000015/0001061768-26-000015-index.html",
+      "held": false,
+      "positions": []
+    },
+    {
+      "id": "einhorn",
+      "reportDate": "2026-09-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1489933/000117266126005372/0001172661-26-005372-index.html",
+      "held": false,
+      "positions": []
+    },
+    {
+      "id": "ackman",
+      "reportDate": "2026-09-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/2026053/000117266126005427/0001172661-26-005427-index.html",
+      "held": false,
+      "positions": []
+    },
+    {
+      "id": "loeb",
+      "reportDate": "2026-09-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1040273/000104027326000004/0001040273-26-000004-index.html",
+      "held": false,
+      "positions": []
+    },
+    {
+      "id": "druckenmiller",
+      "reportDate": "2026-09-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1536411/000153641126000011/0001536411-26-000011-index.html",
+      "held": false,
+      "positions": []
+    },
+    {
+      "id": "li-lu",
+      "reportDate": "2026-09-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1709323/000204358526000030/0002043585-26-000030-index.html",
+      "held": false,
+      "positions": []
+    },
+    {
+      "id": "akre",
+      "reportDate": "2026-09-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1112520/000111252026000022/0001112520-26-000022-index.html",
+      "held": false,
+      "positions": []
+    },
+    {
+      "id": "gayner",
+      "reportDate": "2026-09-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1096343/000109634326000085/0001096343-26-000085-index.html",
+      "held": true,
+      "positions": [
+        {
+          "cusip": "46625H100",
+          "shares": 252550
+        }
+      ]
+    },
+    {
+      "id": "tepper",
+      "reportDate": "2026-09-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1656456/000165645626000004/0001656456-26-000004-index.html",
+      "held": false,
+      "positions": []
+    },
+    {
+      "id": "baron",
+      "reportDate": "2026-09-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1017918/000101791826000082/0001017918-26-000082-index.html",
+      "held": true,
+      "positions": [
+        {
+          "cusip": "46625H100",
+          "shares": 7003
+        }
+      ]
+    }
+  ],
+  "schedules": [
+    {
+      "form": "SCHEDULE 13G",
+      "filed": "2026-04-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/19617/000210011926000693/primary_doc.xml",
+      "cusip": "46625H100",
+      "owners": [
+        {
+          "name": "Vanguard Capital Management",
+          "shares": 190479749,
+          "classPct": 7.06
+        }
+      ]
+    },
+    {
+      "form": "SCHEDULE 13G/A",
+      "filed": "2026-03-27",
+      "url": "https://www.sec.gov/Archives/edgar/data/19617/000010290926001711/primary_doc.xml",
+      "cusip": "46625H100",
+      "owners": [
+        {
+          "name": "The Vanguard Group",
+          "shares": 0,
+          "classPct": 0.0
+        }
+      ]
+    }
+  ],
+  "sharesOutstanding": 2655609509
+}

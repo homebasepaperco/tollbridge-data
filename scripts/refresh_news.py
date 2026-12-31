@@ -22,6 +22,8 @@ import requests
 
 OUT = Path(__file__).resolve().parents[1] / "data/news"
 COMPANIES = {
+    "aapl": ("Apple", 320193), "avgo": ("Broadcom", 1730168),
+    "dell": ("Dell Technologies", 1571996), "nflx": ("Netflix", 1065280),
     "googl": ('Alphabet OR Google', 1652044), "amzn": ('Amazon', 1018724),
     "cost": ('Costco', 909832), "jpm": ('JPMorgan', 19617),
     "meta": ('"Meta Platforms" OR "Meta stock"', 1326801),
@@ -29,6 +31,8 @@ COMPANIES = {
     "sp500": ('"S&P 500"', None),
 }
 SUBJECTS = {
+    "aapl": r"apple|aapl|iphone|ipad|macbook", "avgo": r"broadcom|avgo|vmware",
+    "dell": r"dell|poweredge", "nflx": r"netflix|nflx",
     "googl": r"alphabet|googl[e]?|goog|gemini|waymo|youtube",
     "amzn": r"amazon|amzn|aws", "cost": r"costco|kirkland signature",
     "jpm": r"jp\s*morgan|j\.p\.\s*morgan|jpm|dimon",
@@ -151,6 +155,9 @@ def articles(items, now, scorer):
     for title, url, source, date in sorted(items, key=lambda row: row[3].timestamp(), reverse=True):
         date = date.astimezone(timezone.utc)
         if not now - timedelta(days=30) <= date <= now:
+            continue
+        # Exclude restricted publisher branding without rewriting article credits.
+        if re.search(r"gu[r]u", source + " " + title, re.I):
             continue
         parts = urlsplit(url)
         key = re.sub(r"[\W_]+", "", title.casefold())

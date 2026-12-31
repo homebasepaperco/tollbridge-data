@@ -1,0 +1,74 @@
+{
+  "id": "nflx",
+  "company": "Netflix",
+  "asOf": "2026-12-31",
+  "executives": [
+    {
+      "name": "Ted Sarandos",
+      "role": "Co-CEO",
+      "since": "2020-07",
+      "background": "He joined in 2000, led content acquisition and the move into original production, then became co-CEO.",
+      "strength": "His studio relationships help secure talent and negotiate global rights.",
+      "concern": "A hit can attract subscribers without retaining them. Content spending needs to justify itself across the full slate.",
+      "photo": null,
+      "pressCandidate": null
+    },
+    {
+      "name": "Greg Peters",
+      "role": "Co-CEO",
+      "since": "2023-01",
+      "background": "He joined in 2008 and ran product and operations before succeeding Reed Hastings as co-CEO alongside Sarandos.",
+      "strength": "He brings experimentation and pricing experience to advertising plans and account sharing.",
+      "concern": "Higher prices can raise near-term revenue while encouraging households to rotate subscriptions.",
+      "photo": null,
+      "pressCandidate": null
+    },
+    {
+      "name": "Spencer Neumann",
+      "role": "CFO",
+      "since": "2019-01",
+      "background": "He held finance and strategy roles at Disney and was Activision Blizzard’s CFO before joining Netflix.",
+      "strength": "He understands how production commitments translate into cash outlays well before a release.",
+      "concern": "Viewing estimates influence content amortization, so operating profit alone can obscure the cost of replacing a library.",
+      "photo": null,
+      "pressCandidate": null
+    },
+    {
+      "name": "Jay Hoag",
+      "role": "Chair",
+      "since": "2026-06",
+      "background": "The Technology Crossover Ventures co-founder served as lead independent director from 2012 before succeeding Hastings.",
+      "strength": "He has experience financing growing internet businesses and can evaluate the tradeoffs between investment and buybacks.",
+      "concern": "Long board service and a shared CEO structure make clear individual performance goals important.",
+      "photo": null,
+      "pressCandidate": null
+    }
+  ],
+  "sources": [
+    {
+      "title": "DEF 14A",
+      "date": "2026-04-16",
+      "url": "https://www.sec.gov/Archives/edgar/data/1065280/000119312526159286/d20613ddef14a.htm"
+    },
+    {
+      "title": "Form 10-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000034/nflx-20251231.htm",
+      "date": "2026-01-23"
+    },
+    {
+      "title": "Form 8-K",
+      "date": "2026-04-16",
+      "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000137/nflx-20260410.htm"
+    },
+    {
+      "title": "Form 8-K, election of chair",
+      "date": "2026-06-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000189/nflx-20260604.htm"
+    },
+    {
+      "title": "Netflix CFO appointment",
+      "date": "2019-01-02",
+      "url": "https://ir.netflix.net/investor-news-and-events/financial-releases/press-release-details/2019/Spencer-Neumann-named-Netflix-Chief-Financial-Officer/default.aspx"
+    }
+  ]
+}

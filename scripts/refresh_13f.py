@@ -28,6 +28,24 @@ G25508105:CRH 852234103:XYZ Y2573F102:FLEX 14040H105:COF 49338L103:KEYS
 244199105:DE 032654105:ADI 38141G104:GS 595112103:MU 92840M102:VST
 512807306:LRCX 01609W102:BABA 95082P105:WCC
 """.split())
+# Filer-scoped CUSIP->ticker mappings. Kept separate from SYMBOLS so adding a
+# new investor does not change tickers already published for the others.
+# Tickers checked against SEC company_tickers.json issuer names.
+FILER_SYMBOLS = {
+    '0001017918': dict(pair.split(':') for pair in """
+84615Q103:SPCX 88160R101:TSLA 55354G100:MSCI 82509L107:SHOP G0450A105:ACGL
+366651107:IT 40171V100:GWRE L8681T102:SPOT 448579102:H 303075105:FDS
+808513105:SCHW 45168D104:IDXX 169905106:CHH 49714P108:KNSL 30260D103:FIGS
+75700L108:RRR 91879Q109:MTN 617700109:MORN 92345Y106:VRSK H5919C104:ONON
+M2029K104:BIRK 45841N107:IBKR 79589L106:IOT 95040Q104:WELL 60770K107:MRNA
+009066101:ABNB 032095101:APH 92537N108:VRT 592688105:MTD 74762E102:PWR
+29444U700:EQIX 82982L103:SITE 11135F101:AVGO 53947R105:LOAR 34631F102:FPS
+759916109:RGEN 12504L109:CBRE 04016X101:ARGX 422806208:HEI.A 42238D107:HTFL
+530909308:LLYVK 74164M108:PRI 23804L103:DDOG 29355X107:NPO 781154109:RBRK
+18915M107:NET 36165L108:GDS 74340W103:PLD 74275K108:PCOR 833445109:SNOW
+532457108:LLY 22788C105:CRWD 67000B104:NOVT 14167L103:CDNA
+""".split()),  # BAMCO Inc. (Baron Capital)
+}
 
 
 def get(url):
@@ -52,7 +70,7 @@ def filings(cik):
     return [periods[d] for d in sorted(periods, reverse=True)[:2]]
 
 
-def portfolio(report):
+def portfolio(report, symbols=SYMBOLS):
     url = report['filingUrl']
     base = url.rsplit('/', 1)[0] + '/'
     files = re.findall(r'href="([^"]+\.xml)"', get(url).text, re.I)
@@ -68,7 +86,7 @@ def portfolio(report):
                 continue
             key = field('cusip').upper()
             item = rows.setdefault(key, dict(cusip=key, issuer=field('nameOfIssuer'),
-                                             ticker=SYMBOLS.get(key), shares=0, value=0))
+                                             ticker=symbols.get(key), shares=0, value=0))
             item['shares'] += int(field('sshPrnamt'))
             item['value'] += int(field('value'))
     # Baupost and Duquesne have used thousands even after the USD transition.
@@ -103,8 +121,9 @@ def refresh(person, force):
         if cached['accessionNumber'] == latest['accessionNumber']:
             print(person['id'], 'unchanged, skipping XML')
             return cached
-    total, positions = portfolio(latest)
-    _, prior = portfolio(previous)
+    symbols = {**SYMBOLS, **FILER_SYMBOLS.get(person['cik'], {})}
+    total, positions = portfolio(latest, symbols)
+    _, prior = portfolio(previous, symbols)
     for key, holding in positions.items():
         old = prior.get(key, {}).get('shares', 0)
         delta = holding['shares'] - old

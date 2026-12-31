@@ -88,5 +88,15 @@
     "hq": "Miami Beach, FL",
     "founded": 1993,
     "bio": "Tepper built Appaloosa investing in distressed debt and out-of-favor equities. The firm now manages substantial family capital through Appaloosa LP."
+  },
+  {
+    "id": "baron",
+    "name": "Ron Baron",
+    "fund": "Baron Capital",
+    "cik": "0001017918",
+    "style": "Long-term growth",
+    "hq": "New York, NY",
+    "founded": 1982,
+    "bio": "Baron founded Baron Capital in 1982 to own growth businesses for many years. BAMCO files the firm’s 13F, which also covers Baron Capital Management."
   }
 ]

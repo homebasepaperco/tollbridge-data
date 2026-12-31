@@ -1,5 +1,15 @@
 [
   {
+    "id": "a126c762bfdfd94919a1",
+    "title": "How often is Amazon stock in a clear trend for NASDAQ:AMZN by chanceuponatrade",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVjZVUVhRcmFrYTFFeVhRNkpsNzd4cnhRRXRiWnFoeFhrYlZmTENkcEVWdkV2VmNMRFhNTWVSb05mME8zblk5aWQwZEkzelhBRkIxY0o5a1RhMWpnakp5WlJDcThzRDUyQWlNQTctYWljSkJ3elBlc290cEFCNFBsQXk5UUMyV1lvS2psYkRyNGg2cnZMRnc?oc=5",
+    "source": "TradingView",
+    "publishedAt": "2026-12-31T07:31:26+00:00",
+    "score": 0.0,
+    "band": 3,
+    "biasLabel": "Balanced"
+  },
+  {
     "id": "fffef56121d995d62945",
     "title": "Amazon: What I Got Wrong About AI Capex (Rating Upgrade)",
     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZGtack5hSTlrWTJLTGpPTzZfSXducm94azQzemt4T3NuYWZaMk5mM2ZZV3hwZXcyM3pycllraTJoN3NkVVI2ajlOb0E3Vlh6YjdEb0tWaTU3eHB3N3BiUlhuZXdTYzZJa2dhSnpCWnpHRVhveFNScEp5SFNrLUgyQ2UtcVdZSFk5UnVfZ0pNbjk2UlJxWmpWZm1n?oc=5",
@@ -25,16 +35,6 @@
     "url": "https://www.tikr.com/blog/goldman-sees-amazons-ai-business-at-about-137-billion-in-2028-more-than-all-of-aws-in-2025?ref=yahoofinance&tlnk=yf-261230-4mrrmq65&.tsrc=rss",
     "source": "tikr.com",
     "publishedAt": "2026-12-30T21:19:59+00:00",
-    "score": 0.0,
-    "band": 3,
-    "biasLabel": "Balanced"
-  },
-  {
-    "id": "9d25a7e2482f26f91c84",
-    "title": "Amazon(AMZN) Stock Price Today | Quotes & News",
-    "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxPVmhRVjdvU1VjOUVnU3hFbEtuZlp3RE9hQTZYZkJzazk5ZlU1dWFIbDlkR1pNRFdCZ2JLR0JUU0dhQWdBNWxDOGZGN2dndkRLdHZRdHVWdEJ1Z20zNHczOFljTlJ0ckVZSEswVzBmQU9uR3NzaTNhejlhdVZxaUlnZlA3bnNEU2lZZmRJeERyNW1XN3lSRlQ3SFo2VFdpMHFlNmswRXUzaVhwZm9lQVpNVlBWR3BpY0VUTGY3TXE2dlpUS2NIRElySjk0amVmb3ROcHVDWERteS1mWC1sTld5QlpYN1VsM2VrZEF2Z1JiVmhSOGE0RVBJS1IzSlptcXZNbGsyMXVic2E5aWdHTWFpS0I2ZVdUZFQwTUZ6LWVVOEF5STJnYnA5Z1RReGszU200V0E4?oc=5",
-    "source": "Moomoo",
-    "publishedAt": "2026-12-30T20:03:00+00:00",
     "score": 0.0,
     "band": 3,
     "biasLabel": "Balanced"
@@ -85,6 +85,16 @@
     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaFFuOUtyMkFYaVdhQVUwNmxFRzExeWJOazV3U0dKODVsbndXMEVOdnMxY1R4dTVabEFlNmhjX0NUam9ka1pxbVVWVE5vU3dHRWhlTEpQdGZXMU5MbVljYXJ4MV9qLVNFbVpYY1FyQUJMQl9oWk01MXEzWURvd1VZejhUYkZVOEJkTkNVeHFwMEtOcWdGTnZ6cGxqbw?oc=5",
     "source": "Nasdaq",
     "publishedAt": "2026-12-30T13:33:00+00:00",
+    "score": 0.0,
+    "band": 3,
+    "biasLabel": "Balanced"
+  },
+  {
+    "id": "a4e8db5a496f347d7098",
+    "title": "Think Amazon Is an AI Company? Not So Fast.",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ROGF0YVpiRTg4bjZrSWFhLTlzczZ3eGRqRVQ0djF1Tmt6cTBnQzBsRlpTWXZObEFGalhmaHZmaEdKQmdBcmlzRWdnTjFoeVFwSEM1UGkwMks4ZmV5b2FxZnZLQnhnVG01bFoxZGNvWVljSFNsVEE?oc=5",
+    "source": "Nasdaq",
+    "publishedAt": "2026-12-30T12:40:00+00:00",
     "score": 0.0,
     "band": 3,
     "biasLabel": "Balanced"
@@ -570,6 +580,16 @@
     "biasLabel": "Most Bullish"
   },
   {
+    "id": "7a2ef2652b436f0c820e",
+    "title": "Amazon Stock Edges Higher Tuesday: What's Going On?",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMnVpOUVVRk1vUl9MMFJ3QTRweWlOVENqbzV5MXJabmF5cTJGWlk3ckpXVDlwOTFLcUtxRWNqTldYVXl2RGRkWjdHUHNpLThqRndEVTh0TE1FNFZYU1kyM3dKWUpJVEpDb0drc3l4cmVBa1p0Z1l3LXFfaEZ4a0tYajNZSW92ZWhrM3o0M0htWDB5VGtTcG9ZbGVuRGdValJOamp1N1h3Rm9kSUVZbWc?oc=5",
+    "source": "Benzinga",
+    "publishedAt": "2026-12-22T17:45:11+00:00",
+    "score": 0.32,
+    "band": 5,
+    "biasLabel": "Bullish"
+  },
+  {
     "id": "7d54ea7835b144297469",
     "title": "This Is Amazon's Secret Weapon for 2027",
     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQVl2Ti1nRTVhZDZQNWJlUWxqMWVtc0Q3ZDhZZk4zbmQ3eUxXZ19fSlgwSzZPNnAzaGRDdHVULTFEQ2ZKNnNYMWRFSXNkQUJ0Z2pFcGVKOE1jZGJ0OTdUeUxVUDZNcm1RdHZhNW8xZTRuRnY4UkZ0V09famN6Z3dndFZmYWt1dXBrcVRkVzBsT0J1T0M3VlE?oc=5",
@@ -578,25 +598,5 @@
     "score": 0.0,
     "band": 3,
     "biasLabel": "Balanced"
-  },
-  {
-    "id": "a9b71f0443a2bb1fa966",
-    "title": "Amazon: My Favorite Pick For 2027",
-    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9teERXV0tvSGRNMWQzVkdMVUpNT1RyNmZTUjF4c20tTHRjSnRBcFhqSVo3U3pjZjVUcFZxMm1EZDFfaUZzRnFUYzZvZFYwMm9MeVZwYVdhQlVSSDB1Z2xKRi1VUkktalBGMlZ4ZzQydndhWTlNeTFGMExONEE0QQ?oc=5",
-    "source": "Seeking Alpha",
-    "publishedAt": "2026-12-22T08:00:00+00:00",
-    "score": 0.17,
-    "band": 4,
-    "biasLabel": "Lean Bullish"
-  },
-  {
-    "id": "5abf2bb68d1d97ab50e8",
-    "title": "Amazon Sued Over Bezos Stock Sales, $2.5 Billion FTC Settlement",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbExvZjhOYmNaNVhEQml3V2MwejBNWnJaclBLY2hrRXU3NXhCd19xUDIxaV9GOWE1TDUxSHUtWV9ETVBwUVpEb1VneUIxYTM2QjItRlBPWHVpZVZ1R2Z0RmJSc2M2RVlyaFg5ZUY1THNiYWhaRTdWZHlETFVJbnZCZ180RHlZRENkY1dxUTdxQXplVjYycXgyVEYwcw?oc=5",
-    "source": "Bloomberg Law News",
-    "publishedAt": "2026-12-22T08:00:00+00:00",
-    "score": -0.33,
-    "band": 1,
-    "biasLabel": "Bearish"
   }
 ]

@@ -1,0 +1,64 @@
+{
+  "id": "meta",
+  "company": "Meta Platforms",
+  "asOf": "2026-12-31",
+  "executives": [
+    {
+      "name": "Mark Zuckerberg",
+      "role": "Chair and CEO",
+      "since": "2004",
+      "background": "The founder built Facebook, led the purchases of Instagram and WhatsApp and assumed the chair in 2012.",
+      "strength": "He can redirect engineering teams across apps when user behavior changes, as with short video.",
+      "concern": "Majority voting control gives outside shareholders little leverage over expensive hardware and AI commitments.",
+      "photo": null,
+      "pressCandidate": null
+    },
+    {
+      "name": "Susan Li",
+      "role": "CFO",
+      "since": "2022",
+      "background": "A former Morgan Stanley analyst, Li joined in 2008 and spent six years as finance VP before promotion.",
+      "strength": "She knows how changes in ad pricing and engagement flow through to cash generation.",
+      "concern": "Her test is whether she can impose spending limits when the controlling founder favors long investment horizons.",
+      "photo": null,
+      "pressCandidate": null
+    },
+    {
+      "name": "Javier Olivan",
+      "role": "COO",
+      "since": "2022",
+      "background": "He led international growth, central products and shared infrastructure before succeeding Sheryl Sandberg.",
+      "strength": "He understands how to adapt distribution and messaging tools to markets with different connectivity costs.",
+      "concern": "Higher usage in lower-priced advertising markets may add infrastructure expense faster than revenue.",
+      "photo": null,
+      "pressCandidate": null
+    },
+    {
+      "name": "Dina Powell McCormick",
+      "role": "President and Vice Chair",
+      "since": "2026-01-12",
+      "background": "The former Goldman Sachs executive and US deputy national security adviser moved from Meta’s board into an operating role.",
+      "strength": "Her finance and diplomatic experience can help arrange power and capital for new computing campuses.",
+      "concern": "Outside financing can leave Meta exposed through long purchase commitments. Investors need visibility into those terms.",
+      "photo": null,
+      "pressCandidate": null
+    }
+  ],
+  "sources": [
+    {
+      "title": "DEF 14A",
+      "date": "2026-04-16",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026025532/meta-20260416.htm"
+    },
+    {
+      "title": "Form 10-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026003942/meta-20251231.htm",
+      "date": "2026-01-29"
+    },
+    {
+      "title": "Form 8-K",
+      "date": "2026-01-16",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026002429/meta-20260112.htm"
+    }
+  ]
+}

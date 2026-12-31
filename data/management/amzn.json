@@ -1,0 +1,81 @@
+{
+  "id": "amzn",
+  "company": "Amazon",
+  "asOf": "2026-12-31",
+  "executives": [
+    {
+      "name": "Andy Jassy",
+      "role": "President and CEO",
+      "since": "2021-07",
+      "background": "Jassy helped build AWS and ran it before succeeding Jeff Bezos across Amazon.",
+      "strength": "He understands how to sell computing capacity and when to invest ahead of demand.",
+      "concern": "Retail has much thinner margins than cloud services. Faster delivery needs to earn its cost through denser routes and repeat purchases.",
+      "photo": null,
+      "pressCandidate": {
+        "src": "img/mgmt-amzn-jassy.webp",
+        "author": "Amazon",
+        "license": null,
+        "source": "https://assets.aboutamazon.com/98/c6/2fc15222437b95b9968017a629b1/andy-jassy-headshot.jpg",
+        "rights": "Company press download. Verify publication rights before use."
+      }
+    },
+    {
+      "name": "Brian Olsavsky",
+      "role": "CFO",
+      "since": "2015-06",
+      "background": "He joined in 2002 and ran finance for the global consumer business before taking the group role.",
+      "strength": "His retail background helps distinguish fulfillment savings from temporary changes in sales mix.",
+      "concern": "A long lease can commit capital as firmly as a purchase. Cash flow after equipment leases is a useful check on spending discipline.",
+      "photo": null,
+      "pressCandidate": null
+    },
+    {
+      "name": "Jeff Bezos",
+      "role": "Executive Chair",
+      "since": "2021-07",
+      "background": "Amazon’s founder moved to the board role after leading the expansion from books into marketplaces, logistics and cloud computing.",
+      "strength": "His history of funding uncertain projects gives management room to develop new businesses.",
+      "concern": "A founder with a large vote and an executive role can make accountability for major bets less clear.",
+      "photo": null,
+      "pressCandidate": {
+        "src": "img/mgmt-amzn-bezos.webp",
+        "author": "Amazon",
+        "license": null,
+        "source": "https://assets.aboutamazon.com/e7/03/a5c7da994f1c9d3121c861c76fd2/bezos-final-0404.jpg",
+        "rights": "Company press download. Verify publication rights before use."
+      }
+    },
+    {
+      "name": "Matt Garman",
+      "role": "CEO, Amazon Web Services",
+      "since": "2024-06",
+      "background": "He ran EC2, broader compute services and then AWS sales and support before taking over the division.",
+      "strength": "He knows both the engineering constraints of cloud capacity and how customers negotiate commitments.",
+      "concern": "Large AI contracts can fill a region while tying up expensive equipment at unattractive prices.",
+      "photo": null,
+      "pressCandidate": null
+    },
+    {
+      "name": "Doug Herrington",
+      "role": "CEO, Worldwide Amazon Stores",
+      "since": "2022-07",
+      "background": "He led consumables and then North America Consumer before taking responsibility for stores worldwide.",
+      "strength": "Frequent purchases give him a practical basis for designing replenishment and delivery routes.",
+      "concern": "Grocery economics deteriorate quickly when baskets are small or fresh inventory spoils.",
+      "photo": null,
+      "pressCandidate": null
+    }
+  ],
+  "sources": [
+    {
+      "title": "DEF 14A",
+      "date": "2026-04-09",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018724/000110465926041026/tm261382-1_def14a.htm"
+    },
+    {
+      "title": "Form 10-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/amzn-20251231.htm",
+      "date": "2026-02-06"
+    }
+  ]
+}

@@ -1,0 +1,595 @@
+{
+  "id": "dell",
+  "proxy": {
+    "cik": 1571996,
+    "cusips": [
+      "24703L202"
+    ],
+    "source": {
+      "title": "DEF 14A",
+      "date": "2026-05-15",
+      "url": "https://www.sec.gov/Archives/edgar/data/1571996/000119312526226734/d132444ddef14a.htm"
+    },
+    "asOf": "2026-04-27",
+    "overFivePct": [
+      {
+        "name": "Michael Dell",
+        "shares": 246834081,
+        "classPct": 89.2,
+        "shareClass": "A"
+      },
+      {
+        "name": "Michael Dell",
+        "shares": 18840608,
+        "classPct": 5.8,
+        "shareClass": "C"
+      },
+      {
+        "name": "SLD Trust",
+        "shares": 29890896,
+        "classPct": 10.8,
+        "shareClass": "A"
+      },
+      {
+        "name": "Silver Lake",
+        "shares": 47789758,
+        "classPct": 100.0,
+        "shareClass": "B"
+      },
+      {
+        "name": "Vanguard Capital Management",
+        "shares": 22512097,
+        "classPct": 6.9,
+        "shareClass": "C"
+      },
+      {
+        "name": "BlackRock",
+        "shares": 22819963,
+        "classPct": 7.0,
+        "shareClass": "C"
+      }
+    ],
+    "directorsAndOfficers": {
+      "sharesByClass": {
+        "A": 246834081,
+        "C": 23108352
+      },
+      "pct": 41.5,
+      "lessThanOnePct": false,
+      "votingPct": null
+    },
+    "namedHoldings": {
+      "Dell": {
+        "A": 246834081,
+        "C": 18840608
+      },
+      "Kennedy": {
+        "C": 143896
+      },
+      "Clarke": {
+        "C": 1826802
+      },
+      "Scannell": {
+        "C": 0
+      },
+      "Dorman": {
+        "C": 119516
+      },
+      "Durban": {
+        "C": 1360242
+      },
+      "Grain": {
+        "C": 24884
+      },
+      "Green": {
+        "C": 47619
+      },
+      "Kullman": {
+        "C": 108246
+      },
+      "Mollenkopf": {
+        "C": 9942
+      },
+      "Radakovich": {
+        "C": 100765
+      },
+      "Rothberg": {
+        "C": 147691
+      },
+      "McGill": {
+        "C": 183687
+      }
+    }
+  },
+  "shortInterest": {
+    "source": "https://chartexchange.com/symbol/nyse-dell/short-interest/",
+    "checked": "2026-12-31",
+    "latest": {
+      "date": "2026-12-15",
+      "shares": 14715800,
+      "floatPct": 2.58,
+      "daysToCover": 1.85,
+      "sharesOutstanding": 623532152,
+      "floatShares": 571328990
+    },
+    "trend": [
+      {
+        "date": "2026-12-15",
+        "shares": 14715800,
+        "floatPct": 2.58,
+        "daysToCover": 1.85,
+        "sharesOutstanding": 623532152,
+        "floatShares": 571328990
+      },
+      {
+        "date": "2026-11-30",
+        "shares": 12245353,
+        "floatPct": 2.11,
+        "daysToCover": 1.0,
+        "sharesOutstanding": 635812750,
+        "floatShares": 580325973
+      },
+      {
+        "date": "2026-11-13",
+        "shares": 10225985,
+        "floatPct": 1.76,
+        "daysToCover": 1.19,
+        "sharesOutstanding": 635812750,
+        "floatShares": 580326030
+      },
+      {
+        "date": "2026-10-30",
+        "shares": 10459294,
+        "floatPct": 1.8,
+        "daysToCover": 1.7,
+        "sharesOutstanding": 635812750,
+        "floatShares": 580325999
+      },
+      {
+        "date": "2026-10-15",
+        "shares": 12384457,
+        "floatPct": 2.13,
+        "daysToCover": 1.81,
+        "sharesOutstanding": 635812750,
+        "floatShares": 580325999
+      },
+      {
+        "date": "2026-09-30",
+        "shares": 12305069,
+        "floatPct": 2.03,
+        "daysToCover": 1.44,
+        "sharesOutstanding": 635812750,
+        "floatShares": 606282427
+      },
+      {
+        "date": "2026-09-15",
+        "shares": 13693224,
+        "floatPct": 2.26,
+        "daysToCover": 1.0,
+        "sharesOutstanding": 635812750,
+        "floatShares": 606282427
+      },
+      {
+        "date": "2026-08-31",
+        "shares": 14444059,
+        "floatPct": 2.38,
+        "daysToCover": 2.93,
+        "sharesOutstanding": 646142428,
+        "floatShares": 606282427
+      },
+      {
+        "date": "2026-08-14",
+        "shares": 14013370,
+        "floatPct": 2.31,
+        "daysToCover": 2.38,
+        "sharesOutstanding": 646142428,
+        "floatShares": 606282427
+      },
+      {
+        "date": "2026-07-31",
+        "shares": 13176463,
+        "floatPct": 2.17,
+        "daysToCover": 2.18,
+        "sharesOutstanding": 646142428,
+        "floatShares": 606282427
+      },
+      {
+        "date": "2026-07-15",
+        "shares": 13094061,
+        "floatPct": 2.16,
+        "daysToCover": 1.75,
+        "sharesOutstanding": 646142428,
+        "floatShares": 606282427
+      },
+      {
+        "date": "2026-06-30",
+        "shares": 12975131,
+        "floatPct": 2.14,
+        "daysToCover": 1.47,
+        "sharesOutstanding": 646142428,
+        "floatShares": 606282427
+      }
+    ]
+  },
+  "split": {
+    "source": "https://stockanalysis.com/stocks/dell/statistics/",
+    "checked": "2026-12-31",
+    "insiderPct": 48.0,
+    "institutionalPct": 37.58,
+    "otherPct": 14.42
+  },
+  "institutions": {
+    "source": "https://stockzoa.com/ticker/dell/",
+    "checked": "2026-12-31",
+    "holders": [
+      {
+        "name": "BlackRock",
+        "sharesDisplay": "26M",
+        "period": "Sep 2026"
+      },
+      {
+        "name": "Vanguard Capital Management",
+        "sharesDisplay": "20M",
+        "period": "Sep 2026"
+      },
+      {
+        "name": "Jane Street",
+        "sharesDisplay": "17M",
+        "period": "Sep 2026"
+      },
+      {
+        "name": "State Street Corporation",
+        "sharesDisplay": "14M",
+        "period": "Sep 2026"
+      },
+      {
+        "name": "Susquehanna International",
+        "sharesDisplay": "11M",
+        "period": "Sep 2026"
+      },
+      {
+        "name": "Citadel Advisors",
+        "sharesDisplay": "10M",
+        "period": "Sep 2026"
+      },
+      {
+        "name": "Vanguard Portfolio Management",
+        "sharesDisplay": "8.3M",
+        "period": "Sep 2026"
+      },
+      {
+        "name": "FMR",
+        "sharesDisplay": "8.1M",
+        "period": "Sep 2026"
+      },
+      {
+        "name": "Geode Capital Management",
+        "sharesDisplay": "7.9M",
+        "period": "Sep 2026"
+      },
+      {
+        "name": "Morgan Stanley",
+        "sharesDisplay": "6.8M",
+        "period": "Sep 2026"
+      }
+    ]
+  },
+  "conviction": [
+    {
+      "id": "klarman",
+      "reportDate": "2026-09-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1061768/000106176826000015/0001061768-26-000015-index.html",
+      "held": false,
+      "positions": []
+    },
+    {
+      "id": "einhorn",
+      "reportDate": "2026-09-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1489933/000117266126005372/0001172661-26-005372-index.html",
+      "held": false,
+      "positions": []
+    },
+    {
+      "id": "ackman",
+      "reportDate": "2026-09-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/2026053/000117266126005427/0001172661-26-005427-index.html",
+      "held": false,
+      "positions": []
+    },
+    {
+      "id": "loeb",
+      "reportDate": "2026-09-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1040273/000104027326000004/0001040273-26-000004-index.html",
+      "held": false,
+      "positions": []
+    },
+    {
+      "id": "druckenmiller",
+      "reportDate": "2026-09-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1536411/000153641126000011/0001536411-26-000011-index.html",
+      "held": false,
+      "positions": []
+    },
+    {
+      "id": "li-lu",
+      "reportDate": "2026-09-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1709323/000204358526000030/0002043585-26-000030-index.html",
+      "held": false,
+      "positions": []
+    },
+    {
+      "id": "akre",
+      "reportDate": "2026-09-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1112520/000111252026000022/0001112520-26-000022-index.html",
+      "held": false,
+      "positions": []
+    },
+    {
+      "id": "gayner",
+      "reportDate": "2026-09-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1096343/000109634326000085/0001096343-26-000085-index.html",
+      "held": false,
+      "positions": []
+    },
+    {
+      "id": "tepper",
+      "reportDate": "2026-09-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1656456/000165645626000004/0001656456-26-000004-index.html",
+      "held": false,
+      "positions": []
+    },
+    {
+      "id": "baron",
+      "reportDate": "2026-09-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1017918/000101791826000082/0001017918-26-000082-index.html",
+      "held": false,
+      "positions": []
+    }
+  ],
+  "schedules": [
+    {
+      "form": "SCHEDULE 13D/A",
+      "filed": "2026-09-11",
+      "url": "https://www.sec.gov/Archives/edgar/data/1571996/000119312526389485/primary_doc.xml",
+      "cusip": "24703L202",
+      "owners": [
+        {
+          "name": "SL SPV-2, L.P.",
+          "shares": 16359288,
+          "classPct": 4.9
+        },
+        {
+          "name": "SLTA SPV-2, L.P.",
+          "shares": 16398201,
+          "classPct": 5.2
+        },
+        {
+          "name": "SLTA SPV-2 (GP), L.L.C.",
+          "shares": 16398201,
+          "classPct": 5.2
+        },
+        {
+          "name": "Silver Lake Partners IV, L.P.",
+          "shares": 16786834,
+          "classPct": 5.0
+        },
+        {
+          "name": "Silver Lake Technology Investors IV, L.P.",
+          "shares": 246373,
+          "classPct": 0.1
+        },
+        {
+          "name": "Silver Lake Technology Associates IV, L.P.",
+          "shares": 17156676,
+          "classPct": 5.1
+        },
+        {
+          "name": "SLTA IV (GP), L.L.C.",
+          "shares": 17156676,
+          "classPct": 5.1
+        },
+        {
+          "name": "Silver Lake Partners V DE (AIV), L.P.",
+          "shares": 9088527,
+          "classPct": 2.8
+        },
+        {
+          "name": "Silver Lake Technology Investors V, L.P.",
+          "shares": 111101,
+          "classPct": 0.0
+        },
+        {
+          "name": "Silver Lake Technology Associates V, L.P.",
+          "shares": 9233567,
+          "classPct": 2.8
+        },
+        {
+          "name": "SLTA V (GP), L.L.C.",
+          "shares": 9233567,
+          "classPct": 2.8
+        },
+        {
+          "name": "Silver Lake Group, L.L.C.",
+          "shares": 42809317,
+          "classPct": 11.9
+        }
+      ]
+    },
+    {
+      "form": "SCHEDULE 13D/A",
+      "filed": "2026-06-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/1571996/000119312526260078/primary_doc.xml",
+      "cusip": "24703L202",
+      "owners": [
+        {
+          "name": "SL SPV-2, L.P.",
+          "shares": 17762868,
+          "classPct": 5.2
+        },
+        {
+          "name": "SLTA SPV-2, L.P.",
+          "shares": 17787431,
+          "classPct": 5.4
+        },
+        {
+          "name": "SLTA SPV-2 (GP), L.L.C.",
+          "shares": 17787431,
+          "classPct": 5.4
+        },
+        {
+          "name": "Silver Lake Partners IV, L.P.",
+          "shares": 18234475,
+          "classPct": 5.3
+        },
+        {
+          "name": "Silver Lake Technology Investors IV, L.P.",
+          "shares": 268289,
+          "classPct": 0.1
+        },
+        {
+          "name": "Silver Lake Technology Associates IV, L.P.",
+          "shares": 18502764,
+          "classPct": 5.7
+        },
+        {
+          "name": "SLTA IV (GP), L.L.C.",
+          "shares": 18502764,
+          "classPct": 5.7
+        },
+        {
+          "name": "Silver Lake Partners V DE (AIV), L.P.",
+          "shares": 9964506,
+          "classPct": 3.0
+        },
+        {
+          "name": "Silver Lake Technology Investors V, L.P.",
+          "shares": 120983,
+          "classPct": 0.0
+        },
+        {
+          "name": "Silver Lake Technology Associates V, L.P.",
+          "shares": 10100274,
+          "classPct": 3.1
+        },
+        {
+          "name": "SLTA V (GP), L.L.C.",
+          "shares": 10100274,
+          "classPct": 3.1
+        },
+        {
+          "name": "Silver Lake Group, L.L.C.",
+          "shares": 46485717,
+          "classPct": 12.5
+        }
+      ]
+    },
+    {
+      "form": "SCHEDULE 13G",
+      "filed": "2026-04-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/1571996/000210011926000390/primary_doc.xml",
+      "cusip": "24703L202",
+      "owners": [
+        {
+          "name": "Vanguard Capital Management",
+          "shares": 22512097,
+          "classPct": 7.07
+        }
+      ]
+    },
+    {
+      "form": "SCHEDULE 13G/A",
+      "filed": "2026-03-26",
+      "url": "https://www.sec.gov/Archives/edgar/data/1571996/000010290926001117/primary_doc.xml",
+      "cusip": "24703L202",
+      "owners": [
+        {
+          "name": "The Vanguard Group",
+          "shares": 0,
+          "classPct": 0.0
+        }
+      ]
+    },
+    {
+      "form": "SCHEDULE 13D/A",
+      "filed": "2026-03-19",
+      "url": "https://www.sec.gov/Archives/edgar/data/1571996/000119312526116439/primary_doc.xml",
+      "cusip": "24703L202",
+      "owners": [
+        {
+          "name": "SL SPV-2, L.P.",
+          "shares": 19270822,
+          "classPct": 5.7
+        },
+        {
+          "name": "SLTA SPV-2, L.P.",
+          "shares": 19281435,
+          "classPct": 6.0
+        },
+        {
+          "name": "SLTA SPV-2 (GP), L.L.C.",
+          "shares": 19281435,
+          "classPct": 6.0
+        },
+        {
+          "name": "Silver Lake Partners IV, L.P.",
+          "shares": 19782464,
+          "classPct": 5.8
+        },
+        {
+          "name": "Silver Lake Technology Investors IV, L.P.",
+          "shares": 291066,
+          "classPct": 0.1
+        },
+        {
+          "name": "Silver Lake Technology Associates IV, L.P.",
+          "shares": 20073530,
+          "classPct": 6.3
+        },
+        {
+          "name": "SLTA IV (GP), L.L.C.",
+          "shares": 20073530,
+          "classPct": 6.3
+        },
+        {
+          "name": "Silver Lake Partners V DE (AIV), L.P.",
+          "shares": 10708224,
+          "classPct": 3.2
+        },
+        {
+          "name": "Silver Lake Technology Investors V, L.P.",
+          "shares": 131254,
+          "classPct": 0.1
+        },
+        {
+          "name": "Silver Lake Technology Associates V, L.P.",
+          "shares": 10845828,
+          "classPct": 3.4
+        },
+        {
+          "name": "SLTA V (GP), L.L.C.",
+          "shares": 10845828,
+          "classPct": 3.4
+        },
+        {
+          "name": "Silver Lake Group, L.L.C.",
+          "shares": 50240830,
+          "classPct": 13.6
+        }
+      ]
+    },
+    {
+      "form": "SCHEDULE 13G/A",
+      "filed": "2026-02-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/1571996/000112329226000125/primary_doc.xml",
+      "cusip": "24703L202",
+      "owners": [
+        {
+          "name": "Michael S. Dell",
+          "shares": 265674689,
+          "classPct": 45.7
+        }
+      ]
+    }
+  ],
+  "sharesOutstanding": 623532152
+}

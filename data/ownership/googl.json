@@ -1,0 +1,446 @@
+{
+  "id": "googl",
+  "proxy": {
+    "cik": 1652044,
+    "cusips": [
+      "02079K305",
+      "02079K107"
+    ],
+    "source": {
+      "title": "DEF 14A",
+      "date": "2026-04-24",
+      "url": "https://www.sec.gov/Archives/edgar/data/1652044/000130817926000342/goog-20260424.htm"
+    },
+    "asOf": "2026-04-06",
+    "overFivePct": [
+      {
+        "name": "Larry Page",
+        "shares": 389051160,
+        "classPct": 46.5,
+        "shareClass": "B"
+      },
+      {
+        "name": "Sergey Brin",
+        "shares": 358939978,
+        "classPct": 42.9,
+        "shareClass": "B"
+      },
+      {
+        "name": "BlackRock",
+        "shares": 356934964,
+        "classPct": 6.1,
+        "shareClass": "A"
+      }
+    ],
+    "directorsAndOfficers": {
+      "sharesByClass": {
+        "A": 2596986,
+        "B": 770340078
+      },
+      "pct": null,
+      "lessThanOnePct": false,
+      "votingPct": 54.3
+    },
+    "namedHoldings": {
+      "Page": {
+        "B": 389051160
+      },
+      "Brin": {
+        "A": 37469,
+        "B": 358939978
+      },
+      "Pichai": {
+        "A": 227560
+      },
+      "Ashkenazi": {
+        "A": 0
+      },
+      "Porat": {
+        "A": 28060
+      },
+      "Hennessy": {
+        "A": 20624
+      },
+      "Doerr": {
+        "A": 472165,
+        "B": 22348940
+      },
+      "Shriram": {
+        "A": 1811108
+      },
+      "Schindler": {
+        "A": 0
+      },
+      "Walker": {
+        "A": 0
+      },
+      "Arnold": {
+        "A": 0
+      },
+      "Chávez": {
+        "A": 0
+      },
+      "Ferguson": {
+        "A": 0
+      },
+      "Washington": {
+        "A": 0
+      }
+    }
+  },
+  "shortInterest": {
+    "source": "https://chartexchange.com/symbol/nasdaq-googl/short-interest/",
+    "checked": "2026-12-31",
+    "latest": {
+      "date": "2026-12-15",
+      "shares": 87542289,
+      "floatPct": 0.8,
+      "daysToCover": 2.66,
+      "sharesOutstanding": 12294000000,
+      "floatShares": 10952109900
+    },
+    "trend": [
+      {
+        "date": "2026-12-15",
+        "shares": 87542289,
+        "floatPct": 0.8,
+        "daysToCover": 2.66,
+        "sharesOutstanding": 12294000000,
+        "floatShares": 10952109900
+      },
+      {
+        "date": "2026-11-30",
+        "shares": 87515524,
+        "floatPct": 0.8,
+        "daysToCover": 2.14,
+        "sharesOutstanding": 12294000000,
+        "floatShares": 10951986960
+      },
+      {
+        "date": "2026-11-13",
+        "shares": 78649008,
+        "floatPct": 0.72,
+        "daysToCover": 2.09,
+        "sharesOutstanding": 12294000000,
+        "floatShares": 10951741080
+      },
+      {
+        "date": "2026-10-30",
+        "shares": 87622276,
+        "floatPct": 0.8,
+        "daysToCover": 2.12,
+        "sharesOutstanding": 12294000000,
+        "floatShares": 10936742400
+      },
+      {
+        "date": "2026-10-15",
+        "shares": 78436901,
+        "floatPct": 0.72,
+        "daysToCover": 3.42,
+        "sharesOutstanding": 12229934831,
+        "floatShares": 10879196500
+      },
+      {
+        "date": "2026-09-30",
+        "shares": 80391960,
+        "floatPct": 0.74,
+        "daysToCover": 2.93,
+        "sharesOutstanding": 12229934831,
+        "floatShares": 10927015800
+      },
+      {
+        "date": "2026-09-15",
+        "shares": 87393404,
+        "floatPct": 0.8,
+        "daysToCover": 3.5,
+        "sharesOutstanding": 12229934831,
+        "floatShares": 10927015800
+      },
+      {
+        "date": "2026-08-31",
+        "shares": 77698668,
+        "floatPct": 0.71,
+        "daysToCover": 3.48,
+        "sharesOutstanding": 12229934831,
+        "floatShares": 10927015800
+      },
+      {
+        "date": "2026-08-14",
+        "shares": 72705550,
+        "floatPct": 0.67,
+        "daysToCover": 2.67,
+        "sharesOutstanding": 12229934831,
+        "floatShares": 10927015800
+      },
+      {
+        "date": "2026-07-31",
+        "shares": 70493725,
+        "floatPct": 0.65,
+        "daysToCover": 2.03,
+        "sharesOutstanding": 12229934831,
+        "floatShares": 10926893500
+      },
+      {
+        "date": "2026-07-15",
+        "shares": 78667609,
+        "floatPct": 0.73,
+        "daysToCover": 3.43,
+        "sharesOutstanding": 12202573129,
+        "floatShares": 10821405400
+      },
+      {
+        "date": "2026-06-30",
+        "shares": 85860436,
+        "floatPct": 0.79,
+        "daysToCover": 1.9,
+        "sharesOutstanding": 12202573129,
+        "floatShares": 10823222800
+      }
+    ]
+  },
+  "split": {
+    "source": "https://stockanalysis.com/stocks/googl/statistics/",
+    "checked": "2026-12-31",
+    "insiderPct": 9.8,
+    "institutionalPct": 65.95,
+    "otherPct": 24.25
+  },
+  "institutions": {
+    "source": "https://stockzoa.com/ticker/googl/",
+    "checked": "2026-12-31",
+    "holders": [
+      {
+        "name": "BlackRock",
+        "sharesDisplay": "459M",
+        "period": "Sep 2026"
+      },
+      {
+        "name": "Vanguard Capital Management",
+        "sharesDisplay": "385M",
+        "period": "Sep 2026"
+      },
+      {
+        "name": "FMR",
+        "sharesDisplay": "248M",
+        "period": "Sep 2026"
+      },
+      {
+        "name": "State Street Corporation",
+        "sharesDisplay": "242M",
+        "period": "Sep 2026"
+      },
+      {
+        "name": "Geode Capital Management",
+        "sharesDisplay": "152M",
+        "period": "Sep 2026"
+      },
+      {
+        "name": "Morgan Stanley",
+        "sharesDisplay": "124M",
+        "period": "Sep 2026"
+      },
+      {
+        "name": "T. Rowe Price Associates",
+        "sharesDisplay": "99M",
+        "period": "Sep 2026"
+      },
+      {
+        "name": "Vanguard Portfolio Management",
+        "sharesDisplay": "97M",
+        "period": "Sep 2026"
+      },
+      {
+        "name": "Invesco",
+        "sharesDisplay": "91M",
+        "period": "Sep 2026"
+      },
+      {
+        "name": "Berkshire Hathaway",
+        "sharesDisplay": "79M",
+        "period": "Sep 2026"
+      }
+    ]
+  },
+  "conviction": [
+    {
+      "id": "klarman",
+      "reportDate": "2026-09-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1061768/000106176826000015/0001061768-26-000015-index.html",
+      "held": true,
+      "positions": [
+        {
+          "cusip": "02079K107",
+          "shares": 949931
+        }
+      ]
+    },
+    {
+      "id": "einhorn",
+      "reportDate": "2026-09-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1489933/000117266126005372/0001172661-26-005372-index.html",
+      "held": false,
+      "positions": []
+    },
+    {
+      "id": "ackman",
+      "reportDate": "2026-09-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/2026053/000117266126005427/0001172661-26-005427-index.html",
+      "held": false,
+      "positions": []
+    },
+    {
+      "id": "loeb",
+      "reportDate": "2026-09-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1040273/000104027326000004/0001040273-26-000004-index.html",
+      "held": true,
+      "positions": [
+        {
+          "cusip": "02079K305",
+          "shares": 175000
+        }
+      ]
+    },
+    {
+      "id": "druckenmiller",
+      "reportDate": "2026-09-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1536411/000153641126000011/0001536411-26-000011-index.html",
+      "held": false,
+      "positions": []
+    },
+    {
+      "id": "li-lu",
+      "reportDate": "2026-09-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1709323/000204358526000030/0002043585-26-000030-index.html",
+      "held": true,
+      "positions": [
+        {
+          "cusip": "02079K305",
+          "shares": 2543300
+        },
+        {
+          "cusip": "02079K107",
+          "shares": 2451300
+        }
+      ]
+    },
+    {
+      "id": "akre",
+      "reportDate": "2026-09-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1112520/000111252026000022/0001112520-26-000022-index.html",
+      "held": false,
+      "positions": []
+    },
+    {
+      "id": "gayner",
+      "reportDate": "2026-09-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1096343/000109634326000085/0001096343-26-000085-index.html",
+      "held": true,
+      "positions": [
+        {
+          "cusip": "02079K107",
+          "shares": 2749860
+        },
+        {
+          "cusip": "02079K305",
+          "shares": 519975
+        }
+      ]
+    },
+    {
+      "id": "tepper",
+      "reportDate": "2026-09-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1656456/000165645626000004/0001656456-26-000004-index.html",
+      "held": true,
+      "positions": [
+        {
+          "cusip": "02079K107",
+          "shares": 1000000
+        }
+      ]
+    },
+    {
+      "id": "baron",
+      "reportDate": "2026-09-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1017918/000101791826000082/0001017918-26-000082-index.html",
+      "held": true,
+      "positions": [
+        {
+          "cusip": "02079K305",
+          "shares": 445670
+        },
+        {
+          "cusip": "02079K107",
+          "shares": 158303
+        }
+      ]
+    }
+  ],
+  "schedules": [
+    {
+      "form": "SCHEDULE 13G",
+      "filed": "2026-04-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/1652044/000210011926000161/primary_doc.xml",
+      "cusip": "02079K305",
+      "owners": [
+        {
+          "name": "Vanguard Capital Management",
+          "shares": 436027408,
+          "classPct": 7.48
+        }
+      ]
+    },
+    {
+      "form": "SCHEDULE 13G",
+      "filed": "2026-04-29",
+      "url": "https://www.sec.gov/Archives/edgar/data/1652044/000210011926000137/primary_doc.xml",
+      "cusip": "02079K107",
+      "owners": [
+        {
+          "name": "Vanguard Capital Management",
+          "shares": 348894310,
+          "classPct": 6.41
+        }
+      ]
+    },
+    {
+      "form": "SCHEDULE 13G/A",
+      "filed": "2026-03-26",
+      "url": "https://www.sec.gov/Archives/edgar/data/1652044/000010290926000584/primary_doc.xml",
+      "cusip": "02079K305",
+      "owners": [
+        {
+          "name": "The Vanguard Group",
+          "shares": 0,
+          "classPct": 0.0
+        }
+      ]
+    },
+    {
+      "form": "SCHEDULE 13G/A",
+      "filed": "2026-03-26",
+      "url": "https://www.sec.gov/Archives/edgar/data/1652044/000010290926000583/primary_doc.xml",
+      "cusip": "02079K107",
+      "owners": [
+        {
+          "name": "The Vanguard Group",
+          "shares": 0,
+          "classPct": 0.0
+        }
+      ]
+    },
+    {
+      "form": "SCHEDULE 13G/A",
+      "filed": "2026-02-17",
+      "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526055590/primary_doc.xml",
+      "cusip": "02079K305",
+      "owners": [
+        {
+          "name": "Sergey Brin",
+          "shares": 359414947,
+          "classPct": 5.81
+        }
+      ]
+    }
+  ],
+  "sharesOutstanding": 12294000000
+}

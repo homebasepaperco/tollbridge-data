@@ -1,0 +1,59 @@
+{
+  "id": "googl",
+  "company": "Alphabet",
+  "asOf": "2026-12-31",
+  "executives": [
+    {
+      "name": "Sundar Pichai",
+      "role": "CEO",
+      "since": "2019-12",
+      "background": "He led Chrome and Android before becoming Google CEO in 2015. The founders then gave him responsibility for Alphabet.",
+      "strength": "His distribution experience helps bring AI features to billions of existing users.",
+      "concern": "An AI answer can eliminate a lucrative search click. Watch revenue per query alongside inference costs.",
+      "photo": null,
+      "pressCandidate": null
+    },
+    {
+      "name": "Anat Ashkenazi",
+      "role": "CFO",
+      "since": "2024-07",
+      "background": "Alphabet recruited Eli Lilly’s CFO after a career spanning finance roles across its drug businesses.",
+      "strength": "She has experience allocating capital to projects with uncertain, distant payoffs.",
+      "concern": "Computing hardware can become obsolete much faster than a drug franchise. Depreciation assumptions deserve scrutiny.",
+      "photo": null,
+      "pressCandidate": null
+    },
+    {
+      "name": "John Hennessy",
+      "role": "Chair",
+      "since": "2018-01",
+      "background": "A computer architect and former Stanford president, he moved from lead independent director to chair.",
+      "strength": "He can question the engineering case for custom chips as well as their cost.",
+      "concern": "The founders’ voting control limits how far the board can push a disputed change of strategy.",
+      "photo": null,
+      "pressCandidate": null
+    },
+    {
+      "name": "Ruth Porat",
+      "role": "President and Chief Investment Officer",
+      "since": "2023-09",
+      "background": "The former Morgan Stanley CFO joined Google as CFO in 2015 and moved into investment oversight while a successor was recruited.",
+      "strength": "Her finance and government relationships help with large data center projects that depend on power and permits.",
+      "concern": "Shared responsibility with the CFO can make it hard to tell who owns the return on a major commitment.",
+      "photo": null,
+      "pressCandidate": null
+    }
+  ],
+  "sources": [
+    {
+      "title": "DEF 14A",
+      "date": "2026-04-24",
+      "url": "https://www.sec.gov/Archives/edgar/data/1652044/000130817926000342/goog-20260424.htm"
+    },
+    {
+      "title": "Form 10-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000018/goog-20251231.htm",
+      "date": "2026-02-05"
+    }
+  ]
+}

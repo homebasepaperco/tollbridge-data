@@ -1,5 +1,15 @@
 [
   {
+    "id": "e2ac0f4a7f6e57b59392",
+    "title": "Nvidia's Business Strength, Trump Support And Mounting Probes — Wall Street's 2027 Price Targets Show A 167% Chasm",
+    "url": "https://stocktwits.com/news-articles/markets/equity/nvidia-s-business-strength-trump-support-and-mounting-probes-wall-street-s-2027-price-targets-show-a-167-chasm/cN3bGEgRaXu?.tsrc=rss",
+    "source": "stocktwits.com",
+    "publishedAt": "2026-12-31T08:31:15+00:00",
+    "score": 0.32,
+    "band": 5,
+    "biasLabel": "Bullish"
+  },
+  {
     "id": "f035db49ba3401af0960",
     "title": "Nvidia Stock Is Down About 25% This Year, but Vanguard's Tech ETF Is Up About 15%. Here's My Pick.",
     "url": "https://www.fool.com/investing/2026/12/31/nvidia-stock-is-down-about-25-this-year-but-vanguard-s-tech-etf-is-up-about-15-here-s-my-pick/?.tsrc=rss",
@@ -8,6 +18,16 @@
     "score": -0.17,
     "band": 2,
     "biasLabel": "Lean Bearish"
+  },
+  {
+    "id": "84ba91caee7297fbeb03",
+    "title": "Cash, Bribes And Restricted Nvidia Chips: Super Micro Lawsuit Lifts Lid On Alleged $2.5 Billion China Smuggling Scheme",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/cash-bribes-restricted-nvidia-chips-061321451.html?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "publishedAt": "2026-12-31T06:13:21+00:00",
+    "score": -0.33,
+    "band": 1,
+    "biasLabel": "Bearish"
   },
   {
     "id": "a5a2ebe29884b8c5d1bf",
@@ -86,16 +106,6 @@
     "source": "thestreet.com",
     "publishedAt": "2026-12-31T00:37:00+00:00",
     "score": -0.76,
-    "band": 0,
-    "biasLabel": "Most Bearish"
-  },
-  {
-    "id": "a6b440f7a70e6343f1bd",
-    "title": "S&P 500, Nasdaq Drop For Third Session Amid Broader Tech Weakness, While Fed Minutes Reveal Lingering Inflation —  ANT, UBER, INTC, NVDA, SPCX In Focus",
-    "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-drop-for-third-session-amid-broader-tech-weakness-while-fed-minutes-reveal-lingering-inflation-ant-uber-intc-nvda-spcx-in-focus/cNdzimRRaXP?.tsrc=rss",
-    "source": "stocktwits.com",
-    "publishedAt": "2026-12-30T23:51:20+00:00",
-    "score": -0.59,
     "band": 0,
     "biasLabel": "Most Bearish"
   },
@@ -190,21 +200,21 @@
     "biasLabel": "Balanced"
   },
   {
-    "id": "85efa5282ae5eb4e7bfe",
+    "id": "ab79af6c4c292bbb8376",
     "title": "Should You Buy Nvidia Stock Before Jan. 5?",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1Rb3NKUERIOGdSZ2U5d2g3RVRvUjRXTGFYRUVxLTNpWkhkTzBMYmtIamVQcWVuNUg4clVUbldhdkZjMVVKRGVndWs2VGFpWk1zT1lIR2NSQmt5MVhkYnFpdFExMWhwUXo5Z0lwZFBFNGtMemhPTmc?oc=5",
-    "source": "Nasdaq",
-    "publishedAt": "2026-12-30T09:22:00+00:00",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORVFuY21lT3F0N19VN3YyWFA0aGp6eWZVbXZQWExSbVJoZEhhNFJaMTc5SFRCekJjcjFtR0RYd1cwWG5ZZFU1YnRuQXBMRm03S0RQV3lRNW5XeE50UGR1M1NPcDFmNEl4N21sdGtsTGhrYjdpQzNwMk1LYUJhSDFZMDF4Q1lVcUZGWFNR?oc=5",
+    "source": "The Motley Fool",
+    "publishedAt": "2026-12-30T09:02:02+00:00",
     "score": 0.17,
     "band": 4,
     "biasLabel": "Lean Bullish"
   },
   {
-    "id": "0b90be648d453853e980",
+    "id": "7823ec6526af5abf1d0b",
     "title": "Prediction: $10,000 Invested in Nvidia Stock Will Be Worth This Much by the End of 2027",
-    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPVExzcUVFMGV2OVEzLXI1QXpaeUU0ZXZNTEdteWR3SWxWVHdiYWZqS2U5ZXIzcW9zU0NRZXdJbGwwLXNGMnd2bDdIQ0xwWEQwS05fVE01QTBDUFhROEo2ZjkwMS1GZnpaVkd3VDdEeWRmR0pjbFhUNlJBUjZwTERLRlpGSGp0Z1FuMEJFZDdKOVlaZGk1QWRBX214bVgwYVVMLWtZSU15YTl5SXE5UWhNY1FrdEE2bFRTNWJwcnhqc1hVWkdHeEhMUS1Qaw?oc=5",
-    "source": "The Motley Fool",
-    "publishedAt": "2026-12-30T06:00:02+00:00",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQV24xakN4TmJKNXplVnpOSW80TTJudTJZc2ZLX0ZqdDR3c1pKTHFUZDZLYXFXU2FJdUxoa0hOeGJLRGRhQnJxa3lnS3Q5UzhqbnlCck9SZjVLcU14ajNGazBZMldheEFzUnJ1bXB5OEx3ampodVhBTEpRUURKeC1pX3NLREFFc3VLTEl0dUpTNXYwQkt3SXNlYTRrMmlBNnc?oc=5",
+    "source": "Nasdaq",
+    "publishedAt": "2026-12-30T06:20:00+00:00",
     "score": 0.0,
     "band": 3,
     "biasLabel": "Balanced"
@@ -220,11 +230,31 @@
     "biasLabel": "Most Bullish"
   },
   {
-    "id": "6a3c973c9929b2ca74a4",
-    "title": "What Would It Take for a $10,000 Investment in Nvidia Stock to Double by 2030?",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWDBKT3pZWFVKZldTZXkyY3QwcEo1Z2d1RWozRkFRU3lHazd6bXdmT3dSbVZCdkN2emVteEx6OU1MNTNrdFM0bkV0WlJJOEhFak80cERzWmtkVkNobk0yX3J1UFNBYU9rMFF4MVA2dlEzZzB3VHpjV2QwRGhYakNGZTlaU0plNnVMcTB6cDQ2RG1uaEZoUlpDY1U1YkxRV1l0VEVRS0lLcFZ4Z2FfZUJTc3BOZ29KZy1yMkNkQzBuaw?oc=5",
+    "id": "1a38451df3a913df087e",
+    "title": "AMD vs. Nvidia: Here's the Deciding Factor on Which Is the Better Buy for 2027",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQV19vdVNZcWlfWFI1a2o4SW9HTjRpRzdlVlNVXy0yLWpBSVdqZEpmV1Y0M3o4ZUdDV2VwT1hoOXJHcFpSTTNOOGtnbDlHc2pPWm5RVmVXU3F1SVhoSEJlTHRRWUxQR2RCQmlyNE0xSy03blB6czZoR1piX1F5YmVZS3EyaS1sVkhja29wcTJVZHZvRTg0ZWpTMV8xUF9SQWNKTE5hS0lIaXgtSmJRbXFyLWw3TkVEalR5U2Fn?oc=5",
     "source": "The Motley Fool",
-    "publishedAt": "2026-12-29T20:16:01+00:00",
+    "publishedAt": "2026-12-29T23:05:02+00:00",
+    "score": 0.17,
+    "band": 4,
+    "biasLabel": "Lean Bullish"
+  },
+  {
+    "id": "37eff9d39b0b8f570488",
+    "title": "Mizuho Sends a Wake-Up Call to Nvidia Stock Investors",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRHd3TEVxX1o4OVpLZWc4ZlVwc2lkMUx2RWl0dURaLUcwZ2FIV0F4MmllQVpKQ3dqQjdMeDd1ZjRFRGlNaC1JUFJFdmEwUlo5Y2RSRHhlVF9FMldwSHhlVEs1WWRxY2t0ajR6bjR2Rms5VjB0VUdxazk1MklSN1JuX2Fqdy01X3lBemlPN2ZOVTh0QUZ1UFZGSzJB?oc=5",
+    "source": "Yahoo Finance",
+    "publishedAt": "2026-12-29T21:37:05+00:00",
+    "score": 0.17,
+    "band": 4,
+    "biasLabel": "Lean Bullish"
+  },
+  {
+    "id": "406cad78d4e5f593112a",
+    "title": "What Would It Take for a $10,000 Investment in Nvidia Stock to Double by 2030?",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWnc3NFpOZVp2ZTQtTnFiZU94Zk91NlBYZV9BanMzRERGVE4zZF9RZlBJeUlQYTdVQjlSeW1PQTRmZFU1LTVmbl9SLU5SdGgzYVpRY0I1dUw0STdYTlB6VEhKTkhKNFE5OTZXa2NSTVVXUXd2bDBSX1NKdnN3Q050ZGdpc2p6QTdRRmo0LXZmQUItZm1iRy1F?oc=5",
+    "source": "Nasdaq",
+    "publishedAt": "2026-12-29T20:36:00+00:00",
     "score": 0.17,
     "band": 4,
     "biasLabel": "Lean Bullish"
@@ -270,6 +300,16 @@
     "biasLabel": "Lean Bearish"
   },
   {
+    "id": "40bc543e3bb1978dacec",
+    "title": "Prediction: A $5,000 Investment in Nvidia Made Now Will Be Worth This Much by the End of 2027 in a Best-Case Scenario",
+    "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOSzctWVUzdnJEQko1S2JnMHB3M1B2ZXBrTElmZHBNaUJJS3lUdDMzTlZpY3lmeS1JS3BBOF9xREpadzlJRS02TEthWVNuM1JrNUFNOUlUb1pCM21Na2JZVzJXc3BSUWlRLUNGU0dSVGNEOE11a2RUS1N1elhoTkp5QUdkeDh0NmpNdEt2b0djTDFFQWZOLThVX0RydDh3Ulo5R0NnZ19pVGRlRU83VkVOVzNUS2hlWGhCN1NJTzQxemlDRDlCZXpQRi1vMWlSdG5TSmF2NEVnRUwwTkNQaUtubERqTXItcVJkbUtjdkJYMGxndVU?oc=5",
+    "source": "The Motley Fool",
+    "publishedAt": "2026-12-29T05:00:02+00:00",
+    "score": 0.58,
+    "band": 6,
+    "biasLabel": "Most Bullish"
+  },
+  {
     "id": "8e2be736e4316c9790a6",
     "title": "Would Warren Buffett Buy Nvidia Right Now?",
     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZU5sbklaY3RYcHVUbzNHTTI1dHp5T0h5ZHhZX2lQUkc1T3JYbjk3aWhjcGowWWFKbVp5VTRwaUh0Y3hleDBYYWs3WlhLOU90SWZBQnh0SXZYXzFONTd4N3NuTTY0TEFsU191M2ZaMFphVWFVel9ZSTU3WHJzTjdBcXZjb0VoTm96c1dwTA?oc=5",
@@ -298,6 +338,36 @@
     "score": 0.15,
     "band": 4,
     "biasLabel": "Lean Bullish"
+  },
+  {
+    "id": "2abe1f46efcbf7cc3fdd",
+    "title": "Cathie Wood's Flagship ARK Fund Sold About Half Its NVIDIA Stake in Two Weeks. The Stock Is Down 25% This Year as Chip Export Fears Mount",
+    "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPOEJTUGliYTMxUk9UblVMVXNnZzBHSmJ0MXY2UjIySGtNZXhGYUlCTUE4eE1FX05JYXZKUkFEX2ZGOFlOUDRiME9NZTVzbmNlX0hNeDgyUWtrelhITnZHamRJWmgwSkNMcFhnQjlNb19iUmFERnJkTkFnRXk0OGlvODR5Q1FocjdPb2dWREtBOEJWcGxUb2s1VkN5Q19wN0xyU1d6OXRIM0pyYTNHRUlKeThGNlctaWQ3ZV9ZZ2JyMHhNOUZKYkJHb2FFY08yUU0taDVhRF91NXNuUVU4Zm9Pc0xra0lDNENGWnAteU11SkhUSXZZVWJWMVR1cnVsTEZSQmZjT1NCenExdw?oc=5",
+    "source": "24/7 Wall St.",
+    "publishedAt": "2026-12-28T16:03:00+00:00",
+    "score": -0.59,
+    "band": 0,
+    "biasLabel": "Most Bearish"
+  },
+  {
+    "id": "5c42be9cae010692c99a",
+    "title": "After Its CEO Reversal, Could NVIDIA Stock Swing Big?",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdzA1d2E2QUJzbUJTY2tiMjNubXRJQm5zMzNKeHZxMFlkYWVZNUhKUmxqamFsMTgtdkE1OWlVM3J3bGdVOVNXR2NMTjFFR0tlTWVCTmdNUWRlNUNzaFRVenhEbGpWM0dGb3I3ZXJ5VHREWlZlUE9RdDQyM25zdFI5a1RxM1VKeW54T3JkSVpha0NYSGlCN29LNjlmd0c?oc=5",
+    "source": "Yahoo Finance",
+    "publishedAt": "2026-12-28T15:40:05+00:00",
+    "score": 0.0,
+    "band": 3,
+    "biasLabel": "Balanced"
+  },
+  {
+    "id": "7e309bc518f86dd7e8cc",
+    "title": "Nvidia Stock Is Down 24%. Sell By Dec 31?",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWXlwOVVJVEMzRFNxWElzWlpJTW9Bb2RpdzVTMjBnanZDTVhMUFl0TDRTYlBVeGRwWnFLSlVwZTVzcm96eEs5bGVNdDJPSHExcUQ0UFYyQ0hfR215LXBpTFo4TU5CNldIMEpmSkR4WHo1LS04TmVxTHFUOWxXZlpnRE5DY1AwYWdfUnZxdXVELVdObU1tMzZkUm1OTGFzUmQ1?oc=5",
+    "source": "Trefis",
+    "publishedAt": "2026-12-28T14:18:51+00:00",
+    "score": -0.47,
+    "band": 1,
+    "biasLabel": "Bearish"
   },
   {
     "id": "2bd745925ee54c87bdcb",
@@ -390,11 +460,11 @@
     "biasLabel": "Lean Bearish"
   },
   {
-    "id": "3f3abd66003b830ae201",
+    "id": "36fa88b1bf88402aae9c",
     "title": "Prediction: Nvidia Stock Will Make This Move After Its Next Earnings Report, According to History",
-    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQeC1kT0xUeUl4UVlVZEhXOHY2SE5ya0hXMWYxWmJ6VjQ0RlZmWjJLQ2JNUkMtVFZ4elBtM2kwUy1welFzb19LN01Gd2VrbnJ2WTlaN3laRzhFdkM5dlJBa2R6MHdraHJmVTd1N1FBOE1wdjVHS0hZWEVqb0J3TmtZeFBHM3F3anBhSzJ4REF5R0tVVWRyMU5HRTMtUjBoRHdZM0JEOTRiQWtVRGN6RDR4MjJEaXBEUWpaZXFoS055STBhSmI5eUxuN204ZGNsR3BwaFc0OQ?oc=5",
-    "source": "The Motley Fool",
-    "publishedAt": "2026-12-25T20:08:02+00:00",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdDZGWjJPYmdIMmxhOHBITGpCa0VobzVmWXU2T19zSzVlNGF1RGs0dVRmbkhJMGZIdGlXdmpLalZmTTdtenRDdWxiTnlZWVFTVlR3Q0N6MUpFWG9ZX3ZsdjBMdHBLNmRuSWdqTmJEOGREbVU4Uk41RjFqMXN4OWw3RzlUT3Y3OW16MlBsaVY5SHRwYTVITXdOMWI2eFpVVnc?oc=5",
+    "source": "Yahoo Finance",
+    "publishedAt": "2026-12-25T20:28:02+00:00",
     "score": 0.0,
     "band": 3,
     "biasLabel": "Balanced"
@@ -480,6 +550,16 @@
     "biasLabel": "Lean Bullish"
   },
   {
+    "id": "4ce9dd22fdb2e4391bb9",
+    "title": "Cathie Wood Dumps Nearly $49 Million in Nvidia Stock",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPOEhKdWtHRnhndUt0Y2tSSzlyQjJ4NXFDbndibnliUzdDWEU5RW1YcTBWX05aOXV1NFFNa0g1RHlKTVBaUDIyc25HTFFjQ29XUHQwdUdOTXdlUi02YnpGSFZRWUtQZ0F0WXdKWGUxQXNkTDNkaFNHaFAzRHBPdVhaSHNWYllidzVDLW9NdnFLZHAzTHBNamEw?oc=5",
+    "source": "Yahoo Finance",
+    "publishedAt": "2026-12-23T11:20:09+00:00",
+    "score": 0.0,
+    "band": 3,
+    "biasLabel": "Balanced"
+  },
+  {
     "id": "ee9766321a0c0c3facd3",
     "title": "Nvidia Stock Is Doing Something for Only the 7th Time in History, and It Signals a Big Move in 2027",
     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQ2YwOUE3aFRuZ1plVFMyU2g4OE1RbU14WG9TSGk4ZEZFdk11NlFNQm9rd0J5YnlDVDh3V0NPTDRMU2hoNlNHenRzTzd4T3BmN0xuZzM4cmY0Q2UwNjBOTkFMMjlXOU9Ec3lfSnR3RTJzN2RZUURRZGxZLUtfbloxWW5ZZDg3Y2o1UnhGSlQtbXlkOGM5THVSX0ZB?oc=5",
@@ -518,85 +598,5 @@
     "score": 0.17,
     "band": 4,
     "biasLabel": "Lean Bullish"
-  },
-  {
-    "id": "f9fdb16d0176c9ae661f",
-    "title": "Nvidia Just Gained $349 Billion in a Single Day. How Much Higher Could the Stock Realistically Go?",
-    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQODh1RFFyamlFbWxYOG5BcmJRa04ySjhQRDJjQVc1dXBtLVNkUkZ2QUlNSnZITlAyajc2bUhTT2ZmUUxWMXRldUk4R0ZhVDZhcURvOXpXdEZlbVpKX2l6M0k3RkhZb09qalZwLUJnMFl2UHdzbGI2cFpEbmJaMlUyblJQemYtUDhFVHR6VlBaT3BlanVZb25tbDdxTFdoVmcxcFNZaUJNd284QjItck5fNFF1eFFGcm5xVE5qYl9TcjJiOGdIMXB4RVpQVXBBOWRZOFVVc2ZDeTg?oc=5",
-    "source": "The Motley Fool",
-    "publishedAt": "2026-12-22T16:41:35+00:00",
-    "score": 0.32,
-    "band": 5,
-    "biasLabel": "Bullish"
-  },
-  {
-    "id": "e2ff65def3c15fdb4b8b",
-    "title": "Why Is NVIDIA Stock Falling Tuesday? - NVIDIA (NASDAQ:NVDA)",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTEwzeGNQcWxkOGdwQVVkVzNqYmxfVGdJWmhleXlGdkVZOWpKNlJvT09zZllSQ0Izay1DTmhaY216VTVxRW9pdVlaRXYyVk5QVXoyNE9xTzhOaUJSblpZNm9RN0Zqbm1TeHpCVmdOWHpZSnc3SE1FTkotRXRwQWI2OHBLY2NJYUpQZjJ4b3ZfUjN2eHhfN3BvSU9LQ2c?oc=5",
-    "source": "Benzinga",
-    "publishedAt": "2026-12-22T12:58:04+00:00",
-    "score": 0.0,
-    "band": 3,
-    "biasLabel": "Balanced"
-  },
-  {
-    "id": "d7ba95ac56964124d35c",
-    "title": "Nvidia Stock Is Down 41%. Should You Buy the Dip, or Run for the Hills?",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMFkzVll0WmtMQW1FT0NnSXN5SERldkd5V0VPVUNDRHo0Rk5ZclJEdDJpOWEzclg3OW5xMzBxYzhyZENCT0g4WUR0R2FUQjNEN1o5QkhRQlhXNkZNSm1tX2ZlQm95aEJfcUF0dFhUeFFaYWw3SUxaNG9LcFJWN3RDUElwclNMaXc5Z19ZU2RCb0ZBVTJ1aUFTWWFacnI?oc=5",
-    "source": "The Motley Fool",
-    "publishedAt": "2026-12-22T08:00:00+00:00",
-    "score": -0.47,
-    "band": 1,
-    "biasLabel": "Bearish"
-  },
-  {
-    "id": "4666315b50ab3b52c753",
-    "title": "Nvidia Stock Investors Just Got Bad News From Broadcom CEO Hock Tan",
-    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbUdKSnpfeEVnMjV2Z1BiYjhZZDlGc1VkTzE1dXFnclZZclMyRWN2X3RyVjl3SnFMMm5HNGNSYS1xb0JudXNFSHZqR29UMlliNlNSREUwXzMtakllaWNOQjJQZlBoeUt4bGtaNDNURktBaWVZdjFTOXdaUFZ4OVRudTVXS3FvSzZlN1Fua0gtLUFWRmtEa1E?oc=5",
-    "source": "The Motley Fool",
-    "publishedAt": "2026-12-22T08:00:00+00:00",
-    "score": 0.0,
-    "band": 3,
-    "biasLabel": "Balanced"
-  },
-  {
-    "id": "81130abe2c38b09ad336",
-    "title": "Trump held millions in Nvidia just before scrutiny intensified and stock foundered",
-    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQM0hHT1R5YmM4V1ozQnBVMGxwMWVWRFRBdEFhZTd1c1d3ZkF0OGhobGZ0RVlKbmZZd3dSTUkxeGJ6ZlFkRTZCR2RwWG1tMVlieTBnQ0NQUm1Lb1p4VFVyLVI1QzFYZWgxOUljOGVkQUpmTUdLX3p1YnV1WkJEMHRGdkx4STZqRGh1bm9SUkVQREdPYzNQdG9BNjlFdndXbWVvdC03aGRZekdnRndEay12ZDdYanlTblF0NTVfY0hJM0ZFaUhRcEZhV1pZZmJmbjBraHVTMFd3?oc=5",
-    "source": "Yahoo Finance",
-    "publishedAt": "2026-12-22T08:00:00+00:00",
-    "score": -0.17,
-    "band": 2,
-    "biasLabel": "Lean Bearish"
-  },
-  {
-    "id": "11008a4615cc00e1752d",
-    "title": "Is Nvidia Stock a Buy After Its 18% Rebound From a 19-Month Low?",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSXBCcmw0MU5lZWFRdl92VmFXUkE2eG5Gd2w5bUNaZUV6WkpreHRJeW9UYjlNUnc5N2Z1UmNkQl9laWRReTVaNXUtR2NsbHgtemFzQVh0YkJKMzVBcTd4eUg0cmc3cnVTSjU1TTVXbWZDd0pReEhFRHpwcHJNcldZZE91TWlEbjVDQlJyVkNVcVVoMVhjRDYzcTE0NlNOQ25aZkVuRlQ4RkQ?oc=5",
-    "source": "The Motley Fool",
-    "publishedAt": "2026-12-22T08:00:00+00:00",
-    "score": 0.17,
-    "band": 4,
-    "biasLabel": "Lean Bullish"
-  },
-  {
-    "id": "adae8dcad2c66c6967fd",
-    "title": "Nvidia stock just added $700 billion in six days, and the bulls have a new argument",
-    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNTXdZdVVRWmRSd19pTFZacnlHOUJOa0lsM25WZGJFTjAzcHA0UlQxSk93U2daLUd4WlhndWl6YVc3MHVxQk0zMVRpZ3pwNHQ2WGJHbmlOd0NWWXBLVk9GOUp6eDlKT0FqLU1CNHZVdEpWWkpsM1lua19mSGhuTC00R0xoR0x3dUxDejJXbkp0MWNuc05QM25WYkFRRERQSXZUZm1ZY3ZQb3VXVG95ZFBybk8yU3UydEJ2a3JMT1NXU1lZQjB4V3FPcW9PRk1MWnhqTHVUTQ?oc=5",
-    "source": "Yahoo Finance",
-    "publishedAt": "2026-12-21T08:00:00+00:00",
-    "score": 0.0,
-    "band": 3,
-    "biasLabel": "Balanced"
-  },
-  {
-    "id": "88ebabda59985831921d",
-    "title": "Nvidia stock faces 'a lot of headwinds' heading into 2027, tech investor Dan Niles says",
-    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQUUFCNDdaMGdhUzNNQ1M0THlvWVJyRmFjWnpoZzgxX0ZTajI4MGlQU214cGZSSjNHTTFSTnlJdEoyb0ZfeGdTOWVKM05FaXY5OU5qcVctMmh1cVctR0VHMEJXUUd2N21PT0htajhTOTVrTWlvV1J3QldnSWZSY2VXNnplcTMteFZ1LWtkdXdsNGpBdVdRSldxc1NhYkl6QXd1MExsV0dPMU03dFJaVmppZjAzYlJUUmczcGlnYkFmZ0lHdld1T0NQcGdOdjVBeEJjbFVra3hzel90TVNF?oc=5",
-    "source": "Yahoo Finance",
-    "publishedAt": "2026-12-21T08:00:00+00:00",
-    "score": -0.17,
-    "band": 2,
-    "biasLabel": "Lean Bearish"
   }
 ]

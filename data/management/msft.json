@@ -1,0 +1,59 @@
+{
+  "id": "msft",
+  "company": "Microsoft",
+  "asOf": "2026-12-31",
+  "executives": [
+    {
+      "name": "Satya Nadella",
+      "role": "Chair and CEO",
+      "since": "2014-02",
+      "background": "He ran Cloud and Enterprise before becoming CEO and added the chair in June 2021.",
+      "strength": "He has shown how to move enterprise customers from licenses to recurring cloud contracts.",
+      "concern": "Holding both roles concentrates oversight while the company commits billions to infrastructure ahead of proven AI demand.",
+      "photo": null,
+      "pressCandidate": null
+    },
+    {
+      "name": "Amy Hood",
+      "role": "CFO",
+      "since": "2013-05",
+      "background": "She moved from CFO of the Microsoft Business Division to group CFO as Office shifted toward subscriptions.",
+      "strength": "Her background helps separate recurring contract value from the timing of cash collections.",
+      "concern": "Long server lives improve reported margins. Rapid accelerator upgrades could shorten the actual economic life of equipment.",
+      "photo": null,
+      "pressCandidate": null
+    },
+    {
+      "name": "Judson Althoff",
+      "role": "CEO, Microsoft Commercial Business",
+      "since": "2025-10",
+      "background": "He led worldwide commercial sales and served as chief commercial officer before assuming broader business responsibility.",
+      "strength": "He can use enterprise renewals to bring new tools into existing customer accounts.",
+      "concern": "Bundling can sell seats that employees barely use. Paid renewals will test adoption.",
+      "photo": null,
+      "pressCandidate": null
+    },
+    {
+      "name": "Brad Smith",
+      "role": "Vice Chair and President",
+      "since": "2021-09",
+      "background": "Microsoft’s former general counsel became president and chief legal officer in 2015, then vice chair.",
+      "strength": "He brings negotiating experience to cross-border cloud contracts and regulatory disputes.",
+      "concern": "Compliance commitments can constrain how tightly Microsoft integrates its products and increase regional operating costs.",
+      "photo": null,
+      "pressCandidate": null
+    }
+  ],
+  "sources": [
+    {
+      "title": "DEF 14A",
+      "date": "2026-10-21",
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526427849/d61756ddef14a.htm"
+    },
+    {
+      "title": "Form 10-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm",
+      "date": "2026-07-29"
+    }
+  ]
+}

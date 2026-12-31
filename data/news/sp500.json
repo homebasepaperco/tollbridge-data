@@ -1,5 +1,15 @@
 [
   {
+    "id": "4eeb9d52ddff348b7b7e",
+    "title": "History Suggests the S&P 500 Could Rise 17% in 2027. Here's What Investors Should Know.",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRHU0Zk8ybUE5a0dtRGFRczV2UXQ2Zkh2ZjI2ZmRpdDdBOTN0ZzVqSERJZk5NaHlaTUVvMTktVzhaX3JoT1ZpLXU4akpQcjlYbmktZ3hqTDZJRWdvUGFDcDZ0Y2pBS28zcjVzWUdSaUZrOU1hWV9mLUFuS1hJdGg0amRMaEZ6eDQ3ZXpPN3dwXzNSd1g2c1FHbw?oc=5",
+    "source": "Yahoo Finance",
+    "publishedAt": "2026-12-31T07:20:02+00:00",
+    "score": 0.21,
+    "band": 4,
+    "biasLabel": "Lean Bullish"
+  },
+  {
     "id": "22806188165f2221c4fd",
     "title": "Schwab's Dividend ETF Is Beating the S&P 500 by Its Widest Annual Margin Ever. Here's Which One I Expect to Win in 2027.",
     "url": "https://www.fool.com/investing/2026/12/31/schwab-s-dividend-etf-is-beating-the-s-and-p-500-by-its-widest-annual-margin-ever-here-s-which-one-i-expect-to-win-in-2027/?.tsrc=rss",
@@ -40,6 +50,16 @@
     "biasLabel": "Most Bearish"
   },
   {
+    "id": "e3ee55cf7bff91ca2ba4",
+    "title": "The S&P 500 May Have Cooled Off in Recent Months, but One of Warren Buffett's Favorite Market Indicators Is Still Sending an Ominous Warning to Wall Street",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPT2lMSDl6MldKLU9wUWJSOVFEMkYtcW1XelhtYzhjdWJwc3h4X24xcFpFS3dWWi1qQmdXdTZ5NHAtZ2VXR1JtbmYxemlMemZsLWdYTzFhaG5TRXN3Z2VjOUpNektDcWRXMktDQlpSZUR4R0hPSjdSSjBBSXdGWnU3NTNVWmxSb1hyZ3lSbk9hUm9LVlU5Z3Zyd3JLSFdmQnAzaVIyWVA0MWZFY1lVN2dyZ1BndktpRGIzc3hieG9R?oc=5",
+    "source": "Nasdaq",
+    "publishedAt": "2026-12-30T20:55:00+00:00",
+    "score": -0.17,
+    "band": 2,
+    "biasLabel": "Lean Bearish"
+  },
+  {
     "id": "904a019ce9066a369c51",
     "title": "The S&P 500 and Dow Are Flirting With a Correction. 3 Blue Chip Stocks Built for Times Like These.",
     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRkltaWI2Ylh2djFxQVJSS2VGZFVkNTlFZ0dmYUxzSzNjVERUWXUzMkVpTG4wclZzbkFKOUZScXg4X1Nvd0l0RVpTbGprdWctd25qaXJRTFhzUG9WUi1HdkJEQmR1WTVCMTJJWk9NSEFpWXpScHZTVXFnbk9RX09ONEFORDhNajFzaVA3Z3dIQUJfNF9nOF9wVXc4Y2ZkR2g3TW9SQTNkVDZSdW8?oc=5",
@@ -70,11 +90,11 @@
     "biasLabel": "Bullish"
   },
   {
-    "id": "0203c9db73eb67896f1c",
+    "id": "2f4cb96fd89c60537e3d",
     "title": "If You'd Invested $10,000 in the S&P 500 on the Last Day of 2025, You'd Have $10,980",
-    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOTmc2Smc4MEVmZzlVMFNGV3pNX0RMOW1yb3N5OGRoa25vcVFPTF9hRVRCOUU5R3FqMzA1SmljUjhOM2k3VGRwMHdVZVhQbm4tUEZFV2wwV2swRlo0bm96SktYX1dmekVnb2pha0o3Zy1vZHp0V3NlZGpxWldzSWF3X3ZYOThuUmFZbmh0TDVxMENaY3RaYmEwemRVMkFRelV3UHpzMWtKVHdXd0Y0YXl6QXc4M1RZN3RUck0xQjNXSm5xbm5uZ04tSEVwdDZYSG8?oc=5",
-    "source": "The Motley Fool",
-    "publishedAt": "2026-12-30T18:00:02+00:00",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQeHBycVg5TFlqRHNtc2RSNnBQTC11ZVdiN0ZVVHU1SUNTOGp0ZmhKWHRxZGJ4NHViVEM1N0phdXdpTVFLRTZxZ0VueFo2SzRVWU1JRkY1UFVTczdfbi1YeC1iam1TU1Y1T0hfWnY0eEpqSUVnTEkzYWs0d2VRVVU3NERnTHRmdUVBVzFLeXQ4VExyUGw3VHc?oc=5",
+    "source": "Nasdaq",
+    "publishedAt": "2026-12-30T18:20:00+00:00",
     "score": 0.0,
     "band": 3,
     "biasLabel": "Balanced"
@@ -100,11 +120,21 @@
     "biasLabel": "Most Bullish"
   },
   {
-    "id": "6bb94c19d8f01754cc88",
+    "id": "a788ccbbd8c4ad724beb",
+    "title": "Prediction: Trump's Attacks On Cuba Won't Crash the S&P 500. But They Could Give Rise to This 1 Big Risk.",
+    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQNHRJMndzZVUtUEl6OUpBLW5UUDQ1Nm9zY0oyZDJOazVDSTVpbUF6UDJQZFFQc1dkWnM5OWZCM2xTYTZMNlZ6RnNaS0dhY0V0ckFTTWNaZWpCR3VhRWhKQmZURWpCaDhweDJyZ0paQ3kwakt0d0cydHZrNjJ2dlhYYk44aHoyWVBVdGJvTW5INkl6ekV4TndCaHRYYm5TOVJXY3dqMEpZVDJzV2UtVU5iS2dCRl9MOXItUDNyVXFQYXNFaldjdkNnWVI5RndOQVl2akRoNlQ3aGhWdE5kN2c5VV94SQ?oc=5",
+    "source": "The Motley Fool",
+    "publishedAt": "2026-12-30T15:01:46+00:00",
+    "score": 0.58,
+    "band": 6,
+    "biasLabel": "Most Bullish"
+  },
+  {
+    "id": "582dff8d7474657ee67c",
     "title": "This Is the Largest Stock in the S&P 500 Index With a 5%+ Dividend Yield",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxONXlkZnZzS2RaX1piOFVLWW13d0N4WUVpY1ZJclJUZnZvVlJMWjhlUWZYTGtzZXlGd0RzblB5UnAtUmlzWVBOMURnYWNaRlFKWlRiRC1CLURkVElRdDY3bUVSTFVvVlpRdXpEQ2hwMU5jRnBINm5Gc0RMUjJXTEk3TA?oc=5",
-    "source": "Nasdaq",
-    "publishedAt": "2026-12-30T13:24:00+00:00",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQT21kbDZ3dnFIZnBoYl9EQXA0b05rM3hDWkszMGx1ZERrM0dHdGh6aVFTTnZ0aEZ4WmpMS0d6cXZnLWU3VkJ5SDJjMDZ6WTk0OVhFWS01Q2pBQ3F6T1J2aWt5MmVyN1ZzMnQ3LWlsdVliQmFFQUZzN3d0OGdya1B5MTN6UXFCLXRfSjVmQUc5ejYzMlpFa1RDWGU4Z3pBV1FVNUdxUjduZ3FFc2NVdU9SUEdnNk8wXzhx?oc=5",
+    "source": "The Motley Fool",
+    "publishedAt": "2026-12-30T13:04:02+00:00",
     "score": 0.17,
     "band": 4,
     "biasLabel": "Lean Bullish"
@@ -568,35 +598,5 @@
     "score": 0.58,
     "band": 6,
     "biasLabel": "Most Bullish"
-  },
-  {
-    "id": "2290bdd082b7b43694a9",
-    "title": "Warren Buffett Wanted 90% of His Wife's Inheritance in an S&P 500 Index Fund. Here's Why.",
-    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPVWhndkhGOTdvUkw2RWJ2NFkzcHNXV1N3bmRGNkhXRks2Y3ZDMkEyWnlPanNnTFZRNTJJY0hYSWFRZ0RnN0l1MXdXRDBfaE5hWkQ1YS0ybWd5dmNQQzdSYU1PUFUyWkNLV2hLazYyV0hKZTNFVFNOVDEzdUFyMFZ5ZmQ0NWh2bElaWVRmTDIwRDlZVG9QellwQUZSWWcyQkVYTkM3cEdDbjU3dGRyQVZDVndXT2MySFVoa3lKdkZfd2lPcEFqcUp4dkpBSQ?oc=5",
-    "source": "The Motley Fool",
-    "publishedAt": "2026-12-24T19:15:01+00:00",
-    "score": 0.0,
-    "band": 3,
-    "biasLabel": "Balanced"
-  },
-  {
-    "id": "b323b642879fed770dcd",
-    "title": "S&P 500 Eyes Back-to-Back Weekly Gains After China Truce Extends",
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNY2JoYUxrNGZQc01mSjZYdHJidlJPbDh6VkZ2UXVLczNVWnNGX2gxZDEtRVV1aGhnaDVpSUo5LVZVTDJsNWZxUUd3U09Eenl5c2JsR0tRcDBpdkt3QjNfSkFiNVBHakRobUo2N21FaWR0eUhpT1QyeG1EVlR5SWk4TlZIa3hrNXBCVjFYLUF2dTc5emtXV0tSbGhTVjVwU0FhUEVKWlljZ3I5Wl9NLWZzdkV3YUJSdw?oc=5",
-    "source": "Bloomberg.com",
-    "publishedAt": "2026-12-24T18:35:32+00:00",
-    "score": 0.32,
-    "band": 5,
-    "biasLabel": "Bullish"
-  },
-  {
-    "id": "52ffc356b0e27b4b7b6b",
-    "title": "S&P 500 Year-End Rally: Why ‘Normal’ Is Good News for Stocks",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRktMWFlWOGNUMTd3RndFZkVPVmpBeGhtUHFHUlA4ZEV4YUxzd3hNUmo5UHhOcHRjLWtoSHRfQXJSektNaHhCeEx3aDAwYmFiYkE4SWZrY0JLRDFyM2VaNmpwZTVIM1lfVVExZTRuejYwVkt6U3RCangydTBqRXpveXlDdEJfNWFPOTU2eWJ4WktodUVfVWNSdg?oc=5",
-    "source": "Barron's",
-    "publishedAt": "2026-12-24T18:26:00+00:00",
-    "score": 0.46,
-    "band": 5,
-    "biasLabel": "Bullish"
   }
 ]

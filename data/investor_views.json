@@ -116,6 +116,98 @@
         "date": "2025-09-18",
         "issuer": "ALIBABA GROUP HLDG LTD"
       }
+    ],
+    "baron": [
+      {
+        "ticker": "SPCX",
+        "summary": "Baron said he has researched SpaceX since 2010 and called it the most exciting opportunity of his career. He described Baron Capital as one of its largest investors.",
+        "sourceTitle": "Letter from Ron, Q3 2026",
+        "sourceName": "Baron Capital",
+        "sourceUrl": "https://www.baroncapitalgroup.com/sites/default/files/2026-11/letter-from-ron-9.30.2026.pdf#page=3",
+        "date": "2026-11-06",
+        "issuer": "SPACE EXPLORATION TECHN CORP"
+      },
+      {
+        "ticker": "SPCX",
+        "summary": "Baron Partners Fund began buying SpaceX in 2017, when it was valued at about $21.6 billion. The fund said its first results as a public company reinforced its view of a multi-decade growth opportunity.",
+        "sourceTitle": "Baron Partners Fund Q3 2026 letter",
+        "sourceName": "Baron Capital",
+        "sourceUrl": "https://www.baroncapitalgroup.com/sites/default/files/2026-11/baron-funds-quarterly-report-9.30.2026.pdf#page=104",
+        "date": "2026-09-30",
+        "issuer": "SPACE EXPLORATION TECHN CORP"
+      },
+      {
+        "ticker": "TSLA",
+        "summary": "Baron said the firm invested $400 million in Tesla from 2014 to 2016 and estimated $7.7 billion in profits to date. He said he expects to earn five times that over the next 10 to 15 years, though he cannot assure it.",
+        "sourceTitle": "Letter from Ron, Q2 2026",
+        "sourceName": "Baron Capital",
+        "sourceUrl": "https://www.baroncapitalgroup.com/sites/default/files/2026-08/letter-from-ron-6.30.2026.pdf#page=1",
+        "date": "2026-08-04",
+        "issuer": "TESLA INC"
+      },
+      {
+        "ticker": "TSLA",
+        "summary": "Baron Partners Fund pointed to rising Full Self-Driving adoption and the Cybercab ramp. It saw a long-term opportunity in physical AI despite near-term profit pressure from heavy investment.",
+        "sourceTitle": "Baron Partners Fund Q3 2026 letter",
+        "sourceName": "Baron Capital",
+        "sourceUrl": "https://www.baroncapitalgroup.com/sites/default/files/2026-11/baron-funds-quarterly-report-9.30.2026.pdf#page=104",
+        "date": "2026-09-30",
+        "issuer": "TESLA INC"
+      },
+      {
+        "ticker": "MSCI",
+        "summary": "Baron said the firm began buying MSCI at its 2007 IPO at $18 per share. He expects demand for its private-market data and valuations to help drive growth over the next decade.",
+        "sourceTitle": "Letter from Ron, Q2 2026",
+        "sourceName": "Baron Capital",
+        "sourceUrl": "https://www.baroncapitalgroup.com/sites/default/files/2026-08/letter-from-ron-6.30.2026.pdf#page=1",
+        "date": "2026-08-04",
+        "issuer": "MSCI INC"
+      },
+      {
+        "ticker": "SHOP",
+        "summary": "Baron Partners Fund called Shopify a durable compounder after five straight quarters of 30%-plus growth. It argued the company’s merchant and buyer data positions it for AI-driven shopping.",
+        "sourceTitle": "Baron Partners Fund Q3 2026 letter",
+        "sourceName": "Baron Capital",
+        "sourceUrl": "https://www.baroncapitalgroup.com/sites/default/files/2026-11/baron-funds-quarterly-report-9.30.2026.pdf#page=103",
+        "date": "2026-09-30",
+        "issuer": "SHOPIFY INC"
+      },
+      {
+        "ticker": "IT",
+        "summary": "Baron Partners Fund expected Gartner’s contract value growth to reaccelerate. It saw Gartner as an underappreciated AI beneficiary as clients seek guidance on the technology.",
+        "sourceTitle": "Baron Partners Fund Q3 2026 letter",
+        "sourceName": "Baron Capital",
+        "sourceUrl": "https://www.baroncapitalgroup.com/sites/default/files/2026-11/baron-funds-quarterly-report-9.30.2026.pdf#page=103",
+        "date": "2026-09-30",
+        "issuer": "GARTNER INC"
+      },
+      {
+        "ticker": "GWRE",
+        "summary": "Baron Partners Fund described Guidewire’s InsuranceSuite as the core system of record for insurance carriers. It expects AI features to expand that opportunity.",
+        "sourceTitle": "Baron Partners Fund Q3 2026 letter",
+        "sourceName": "Baron Capital",
+        "sourceUrl": "https://www.baroncapitalgroup.com/sites/default/files/2026-11/baron-funds-quarterly-report-9.30.2026.pdf#page=103",
+        "date": "2026-09-30",
+        "issuer": "GUIDEWIRE SOFTWARE INC"
+      },
+      {
+        "ticker": "FDS",
+        "summary": "Baron Partners Fund kept long-term conviction in FactSet, citing reaccelerating subscription growth, its largest-ever quarterly buyback and strong free cash flow.",
+        "sourceTitle": "Baron Partners Fund Q3 2026 letter",
+        "sourceName": "Baron Capital",
+        "sourceUrl": "https://www.baroncapitalgroup.com/sites/default/files/2026-11/baron-funds-quarterly-report-9.30.2026.pdf#page=103",
+        "date": "2026-09-30",
+        "issuer": "FACTSET RESH SYS INC"
+      },
+      {
+        "ticker": "H",
+        "summary": "Baron Partners Fund said Hyatt trades at a discount to peers despite a similar fee-based business. It expects the gap to narrow as unit and revenue growth continue.",
+        "sourceTitle": "Baron Partners Fund Q3 2026 letter",
+        "sourceName": "Baron Capital",
+        "sourceUrl": "https://www.baroncapitalgroup.com/sites/default/files/2026-11/baron-funds-quarterly-report-9.30.2026.pdf#page=104",
+        "date": "2026-09-30",
+        "issuer": "HYATT HOTELS CORP"
+      }
     ]
   },
   "bearishViews": [

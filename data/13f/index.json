@@ -412,5 +412,51 @@
         "shareChangePct": -4.545454545454546
       }
     ]
+  },
+  {
+    "id": "baron",
+    "name": "Ron Baron",
+    "fund": "Baron Capital",
+    "cik": "0001017918",
+    "style": "Long-term growth",
+    "hq": "New York, NY",
+    "founded": 1982,
+    "bio": "Baron founded Baron Capital in 1982 to own growth businesses for many years. BAMCO files the firm’s 13F, which also covers Baron Capital Management.",
+    "reportDate": "2026-09-30",
+    "filingDate": "2026-11-16",
+    "accessionNumber": "0001017918-26-000082",
+    "totalValue": 59789485521,
+    "top": [
+      {
+        "cusip": "84615Q103",
+        "issuer": "SPACE EXPLORATION TECHN CORP",
+        "ticker": "SPCX",
+        "shares": 145174859,
+        "value": 21901079229,
+        "weight": 36.63031892339604,
+        "status": "trimmed",
+        "shareChangePct": -0.41179035820145665
+      },
+      {
+        "cusip": "88160R101",
+        "issuer": "TESLA INC",
+        "ticker": "TSLA",
+        "shares": 12471275,
+        "value": 4424933083,
+        "weight": 7.400854923640078,
+        "status": "trimmed",
+        "shareChangePct": -0.42697053003524543
+      },
+      {
+        "cusip": "55354G100",
+        "issuer": "MSCI INC",
+        "ticker": "MSCI",
+        "shares": 3063078,
+        "value": 1649957595,
+        "weight": 2.759611628403261,
+        "status": "trimmed",
+        "shareChangePct": -4.629091963174005
+      }
+    ]
   }
 ]

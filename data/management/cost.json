@@ -1,0 +1,64 @@
+{
+  "id": "cost",
+  "company": "Costco",
+  "asOf": "2026-12-31",
+  "executives": [
+    {
+      "name": "Ron Vachris",
+      "role": "President and CEO",
+      "since": "2024-01",
+      "background": "He ran merchandising and became president and COO before succeeding Craig Jelinek.",
+      "strength": "His buying experience helps him decide where lower prices can drive enough volume to benefit members and suppliers.",
+      "concern": "Keeping prices low while wages rise puts pressure on warehouse productivity and renewal rates.",
+      "photo": null,
+      "pressCandidate": null
+    },
+    {
+      "name": "Gary Millerchip",
+      "role": "CFO",
+      "since": "2024-03",
+      "background": "Costco hired him from Kroger, where he ran personal finance and then became CFO.",
+      "strength": "He understands grocery margins and how payment costs affect small transactions.",
+      "concern": "Traditional grocery promotions offer a limited guide to a membership business where price trust drives renewals.",
+      "photo": null,
+      "pressCandidate": null
+    },
+    {
+      "name": "Hamilton James",
+      "role": "Chair",
+      "since": "2017-08",
+      "background": "The former Blackstone president served as Costco’s lead independent director before becoming nonexecutive chair.",
+      "strength": "His investment experience is useful when comparing the returns on owned sites and leased warehouses.",
+      "concern": "Long board service can make it harder to challenge familiar expansion assumptions as sites become more expensive.",
+      "photo": null,
+      "pressCandidate": null
+    },
+    {
+      "name": "Caton Frates",
+      "role": "Senior EVP and COO, US and Mexico Warehouses",
+      "since": "2026-02",
+      "background": "He managed the Los Angeles region and then the Southwest division before taking the wider warehouse role.",
+      "strength": "He knows how staffing and checkout throughput affect sales in busy locations.",
+      "concern": "Applying practices from dense US markets to smaller Mexican locations requires local judgment on assortment and labor.",
+      "photo": null,
+      "pressCandidate": null
+    }
+  ],
+  "sources": [
+    {
+      "title": "DEF 14A",
+      "date": "2026-12-09",
+      "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000176/cost-20261209.htm"
+    },
+    {
+      "title": "Form 10-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000093/cost-20260830.htm",
+      "date": "2026-10-07"
+    },
+    {
+      "title": "Form 8-K, CFO appointment",
+      "date": "2024-02-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983224000008/cost-20240205.htm"
+    }
+  ]
+}

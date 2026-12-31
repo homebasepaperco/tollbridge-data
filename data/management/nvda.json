@@ -1,0 +1,80 @@
+{
+  "id": "nvda",
+  "company": "NVIDIA",
+  "asOf": "2026-12-31",
+  "executives": [
+    {
+      "name": "Jensen Huang",
+      "role": "President and CEO",
+      "since": "2026-11-22",
+      "background": "The co-founder led NVIDIA from 1993 until his November 11 resignation. The board reinstated him on November 22.",
+      "strength": "His decision to develop software alongside graphics processors gave developers a reason to stay across chip generations.",
+      "concern": "The December 8-K attributes the resignation to conduct and conflict policy violations. The rapid reversal raises questions about independent oversight and succession.",
+      "photo": null,
+      "pressCandidate": {
+        "src": "img/mgmt-nvda-huang.webp",
+        "author": "NVIDIA",
+        "license": null,
+        "source": "https://nvidianews.nvidia.com/_gallery/get_file/?file_id=69e6b9293d633260eec67804&file_ext=.jpg&page_id=54481904f6091d2735000003.download",
+        "rights": "Company press download. Verify publication rights before use."
+      }
+    },
+    {
+      "name": "Colette Kress",
+      "role": "CFO",
+      "since": "2013",
+      "background": "She joined from Cisco’s technology and operations finance team and briefly served as interim CEO in November 2026.",
+      "strength": "Her systems background helps her assess inventory and supplier commitments as NVIDIA sells complete racks.",
+      "concern": "Advance purchases can protect supply yet leave cash tied up if a new architecture arrives late.",
+      "photo": null,
+      "pressCandidate": null
+    },
+    {
+      "name": "Harvey Jones",
+      "role": "Chair",
+      "since": "2026-11-11",
+      "background": "A director since 1993 and managing partner at Square Wave Ventures, Jones became chair during the CEO transition.",
+      "strength": "His experience funding technology companies helps him assess which emerging suppliers can scale.",
+      "concern": "Decades alongside the founder make visible evidence of independent oversight especially important.",
+      "photo": null,
+      "pressCandidate": null
+    },
+    {
+      "name": "Debora Shoquist",
+      "role": "EVP, Operations",
+      "since": "2009",
+      "background": "She ran operations at JDS Uniphase and joined NVIDIA as operations SVP in 2007 before promotion.",
+      "strength": "Optical and electronics manufacturing experience helps coordinate suppliers of complex rack systems.",
+      "concern": "Packaging and memory bottlenecks sit largely with outside suppliers, limiting her control over delivery dates.",
+      "photo": null,
+      "pressCandidate": null
+    }
+  ],
+  "sources": [
+    {
+      "title": "DEF 14A",
+      "date": "2026-05-12",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000036/nvda-20260512.htm"
+    },
+    {
+      "title": "Form 10-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm",
+      "date": "2026-02-25"
+    },
+    {
+      "title": "Form 8-K",
+      "date": "2026-11-12",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvda-20261111.htm"
+    },
+    {
+      "title": "Form 8-K",
+      "date": "2026-11-23",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm"
+    },
+    {
+      "title": "Form 8-K",
+      "date": "2026-12-09",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm"
+    }
+  ]
+}

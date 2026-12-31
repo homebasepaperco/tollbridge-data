@@ -1,0 +1,602 @@
+[
+  {
+    "id": "904e382fa2d1d3f91df7",
+    "title": "Netflix (NFLX) Could Chase A Risky Acquisition As Growth Slows",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/netflix-nflx-could-chase-risky-001018106.html?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "publishedAt": "2026-12-31T00:10:18+00:00",
+    "score": -0.12,
+    "band": 2,
+    "biasLabel": "Lean Bearish"
+  },
+  {
+    "id": "23b2f52da4b510809c37",
+    "title": "Netflix could likely turn around its growth in 2027, says Evercore ISI's Mark Mahaney",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNSlEyWjVDUl9SS1RZa21mSDNhUWhMaW9TTmdLQ0ZuYlU5djQzbnZLRXlIWlE2SHZSYW5XbTBDYXp1OHdwRzhHd0NlSU5jWGI3ekIzbGl2UFk1UmlsRkRwX1VGMWJ5SE04ZXRhYi00WWFabVRCUFBwVDlua05uSllKc3FWWWdfVWk1bG9jSXBmLW5CbU1NUy1WaWU4QmJwMm1STWVqLWthV0NQNm9OZEpUaXBpVGR4QjlESU1LOWxleVo5cWdS?oc=5",
+    "source": "CNBC",
+    "publishedAt": "2026-12-30T21:44:00+00:00",
+    "score": 0.32,
+    "band": 5,
+    "biasLabel": "Bullish"
+  },
+  {
+    "id": "d66d15faa6ed2b3ccb02",
+    "title": "Netflix Stock Fell A Third, Its Business Did Not",
+    "url": "https://www.trefis.com/stock/nflx/articles/640151/netflix-stock-fell-a-third-its-business-did-not/2026-12-30?.tsrc=rss",
+    "source": "trefis.com",
+    "publishedAt": "2026-12-30T20:17:08+00:00",
+    "score": 0.0,
+    "band": 3,
+    "biasLabel": "Balanced"
+  },
+  {
+    "id": "3ffc23d447ab869a9e64",
+    "title": "Netflix (NFLX) Cut Its 2026 Ad Revenue Forecast. Can 15 New Markets Help in 2027?",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQODlqc2JTRXZweDRYbTB4Mnh2bkVnVGVwTVBhRG84VTVrSkp5NDJ0WjZjVjY3dTgzS1lzcmlvR1NJWlJRTFBBVjJISG5lWV9wQV9ZT2lfWF9FX3duUExsRXEyMk5COG1wclRobWQtMDg0WURrVkU3VUhYeVFuXzRwSXNZYnFneHBtRzFKYzVYdF9rM0U?oc=5",
+    "source": "Yahoo Finance",
+    "publishedAt": "2026-12-30T19:01:19+00:00",
+    "score": -0.33,
+    "band": 1,
+    "biasLabel": "Bearish"
+  },
+  {
+    "id": "e0b02851f30b7e0a4b78",
+    "title": "Netflix: What We Can Expect From The New Chief Content Officer (NASDAQ:NFLX)",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQYjFjempLX0lUODNPWVlEUjVPaEZCY2E3bkxGX0MzcF96bFFWNlNRNG9ZaVlUdV9QVVhuYUlXR1k0NHJKRFZCWkFBY3N5Q0ozaExsZU5VU01icHBCdzAzS3Bxbkc0Z0dUU1hLbjh4bnhzVjlRdEd4VEVKTUZLdy1lRzVCa090SmhGeWhZOGlJWjBOZXhjQ3RyTTd0SEo4NjNIcXoybg?oc=5",
+    "source": "Seeking Alpha",
+    "publishedAt": "2026-12-30T18:36:09+00:00",
+    "score": 0.0,
+    "band": 3,
+    "biasLabel": "Balanced"
+  },
+  {
+    "id": "81ef5bf31c5fd4488993",
+    "title": "Netflix Is Down Over 30% This Year but Here’s What $1,000 Invested 10 Years Ago Is Worth Today",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdEhiN0pxYklJWHVSSk9Ham5BTVNWY3BrVklMYlRmU2M0Um1RR1NYTGZRY053RTRwVWN0NHUwY0c4NE9ZOHFybVBLUTFyXzU0bjBuMkVLQzR2RUhaX0ItN2d1Nm5XSTlvZld5eFRSSTVUTUpiby1TemNvLVhUMldYeXlrb3NFS1RyWXN5UGtlZGk?oc=5",
+    "source": "Yahoo Finance",
+    "publishedAt": "2026-12-30T17:47:09+00:00",
+    "score": -0.33,
+    "band": 1,
+    "biasLabel": "Bearish"
+  },
+  {
+    "id": "71f1d5e9cd9778c04d12",
+    "title": "Netflix Stock: How Much Upside Is Left Heading Into 2027?",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPM1VBeXlpWE9oQ3pYQW5OZGp6Nkt6alpTeHZWUWhkcVhmNXc0RTlDNk4tOFRoTWhHdGNURGZHN1ptSzFOR2NvTDZlTXZMcTFpNG1lYUpWZ3RtZWRUTXFBbWtUeVZrRUZERkpFLTFjMGYxaFJLck10c0dsZTRwMEh0VE4yVEUyTHhXUXR2cGhjRUdRZVdRNHZnN2JBeC3SAaIBQVVfeXFMTms4MkFheXoxb0tVbVJIMWdNSXdOSXY1MWZ0Z0c4R0pkM3dvWWpwODh1d3F2MEx2UjUwT2QxRjNKYi1vX0hfOWZYbWJLZUtHZUthTm9mdnRYUG1nMjdEeHdjZHNRUjAtQ0JfQ2ZQVUhTeFVBWUVqSnROWGppUlh3YWkzYW5aOW4zNzB6UW9ja0xTLTNhZmV2TGpBaEZiQ1dqeF9n?oc=5",
+    "source": "Coinpedia",
+    "publishedAt": "2026-12-30T17:23:38+00:00",
+    "score": 0.32,
+    "band": 5,
+    "biasLabel": "Bullish"
+  },
+  {
+    "id": "d99763cab3cbef267c6f",
+    "title": "Netflix Is Down 31% in 2026 While Disney Is Up 21%: Which Is the Better Buy?",
+    "url": "https://www.tikr.com/blog/netflix-is-down-31-in-2026-while-disney-is-up-21-which-is-the-better-buy?ref=yahoofinance&tlnk=yf-261230-r9c3qcg9&.tsrc=rss",
+    "source": "tikr.com",
+    "publishedAt": "2026-12-30T14:51:40+00:00",
+    "score": 0.0,
+    "band": 3,
+    "biasLabel": "Balanced"
+  },
+  {
+    "id": "8309cb339d3b693d3d57",
+    "title": "Netflix, Disney Now Trade At Nearly Identical Forward Earnings Multiples After 2026 Role Reversal",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQd1FJcXpDZVhDWTBPVUFweFhFYlZ3YW5MNENjV2xmVmhBUzZsVU1iMUpCb1hVS0RRYkhKLUtBMjRlZldvOVNjTUM4LXlXVFBvcDNBYVFubDJxbDlsMzd4UnVKYWE0X1VnbUNRcktUd0NQNHBadmlld195dm9IMXpfV3pJdTdYalZRMFZyU0puZnIwSENoYXJBbE1yYjA?oc=5",
+    "source": "Yahoo Finance",
+    "publishedAt": "2026-12-30T12:50:11+00:00",
+    "score": 0.0,
+    "band": 3,
+    "biasLabel": "Balanced"
+  },
+  {
+    "id": "adb464b74aeff7477508",
+    "title": "Will Netflix Stock Recover Before You Need The Money?",
+    "url": "https://www.trefis.com/stock/nflx/articles/640287/will-netflix-stock-recover-one-comeback-took-over-four-years/2026-12-30?.tsrc=rss",
+    "source": "trefis.com",
+    "publishedAt": "2026-12-30T12:20:16+00:00",
+    "score": 0.0,
+    "band": 3,
+    "biasLabel": "Balanced"
+  },
+  {
+    "id": "e02f75bb289efb871ad8",
+    "title": "6 Trends That Changed TV in 2026: Consolidation, Sports Rights, Netflix Struggles, and More",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPY29OZFVickQweUJRcTBpb1RKbkc2WmhYUV9DZTVtMjQ3MXhkTUpmNzZTUlgtYjg0T3paUEcwRlo4endZeUhsOEUtX3JmbFdDbnFLNm9NdWVzRzdtNnhxalVzX2ljMW93SG40bFlzU1Bjd0JSRGN4SjIydEdONVYtU1V2NVJiMFV2SVFkTGcwOE5pdFU?oc=5",
+    "source": "ADWEEK",
+    "publishedAt": "2026-12-30T11:00:00+00:00",
+    "score": -0.17,
+    "band": 2,
+    "biasLabel": "Lean Bearish"
+  },
+  {
+    "id": "2428bb414d9de3672dd1",
+    "title": "Michael Burry Worries Netflix Will Make a Bad Acquisition. Here's Why I'm Less Concerned.",
+    "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPbThiZEJmTzl1aW1aQ1V2RzJtbVVSZ2NSc0hrUDRjdjc3QTRPclVaMHRrY1I5eW1DYXlCWmNUMlVJbjVsdnhFMFJQMHNUSmVrU0dQREdTQUtyTnAzaUZQNDlVZW5sLWprOXk0OXVCN3A5bTBuWV9oQkJxRG9NdkgzbGRUaVFJVVM5bDNQc1JsZkNKRWRmMFF4NXJ1d0pLRHFzbzVaOEUxMHpBcXU2bzhKSFgyNWtLcFcxZjVYNmdfVHRBQUlVdzRWR1lOUmR0V051bl9WdTh4WHMxUXdTVzQzdVY0eGxwQ2hIclFTS3pxTHNlQkVtcVNTa0JNZzh3bWM?oc=5",
+    "source": "The Globe and Mail",
+    "publishedAt": "2026-12-30T09:12:34+00:00",
+    "score": -0.17,
+    "band": 2,
+    "biasLabel": "Lean Bearish"
+  },
+  {
+    "id": "1b31da8efc8a39348244",
+    "title": "Convert Netflix (Securitize Tokenized Stock) to Brazilian real (NFLX to BRL)",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0wUVVjdmg1X3lvVDZhQldRUElrY1lsS2ZnSXUyR3FwdjJOb1p6alhEbnQ2UXFmNGFTZ3hrZTZvbmxBbUZWaC01YjVnendYUDdQeTlINm5NTjRIb0Z0WENwTlRkdml6SVpqblZWN19rWW4yM0pad0dJbFFVblExUQ?oc=5",
+    "source": "BeInCrypto",
+    "publishedAt": "2026-12-30T06:22:55+00:00",
+    "score": 0.0,
+    "band": 3,
+    "biasLabel": "Balanced"
+  },
+  {
+    "id": "d0f0be924eef29055c1b",
+    "title": "Netflix (NFLX) Dips More Than Broader Market: What You Should Know",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/netflix-nflx-dips-more-broader-214502031.html?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "publishedAt": "2026-12-29T21:45:02+00:00",
+    "score": -0.33,
+    "band": 1,
+    "biasLabel": "Bearish"
+  },
+  {
+    "id": "4aef9e8eacafe3cec9de",
+    "title": "Michael Burry Warns Netflix Could Make a Surprising Mistake",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-warns-netflix-could-214337605.html?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "publishedAt": "2026-12-29T21:43:37+00:00",
+    "score": -0.33,
+    "band": 1,
+    "biasLabel": "Bearish"
+  },
+  {
+    "id": "ccfe6ba4605b721ab4db",
+    "title": "Netflix vs. Disney: valuation comparison and pairs trade thesis",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/netflix-vs-disney-valuation-comparison-212218582.html?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "publishedAt": "2026-12-29T21:22:18+00:00",
+    "score": 0.0,
+    "band": 3,
+    "biasLabel": "Balanced"
+  },
+  {
+    "id": "37c4e2140cd2405ddc37",
+    "title": "Bill Ackman Dumped Netflix at $22.62 in 2022. It’s $64.60 Now, and Cheap Again",
+    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPa1d3RXVjZGtsT3lpZEZiOFhOWDlEME41OGkwQ1hTZmMtZnlMUkRfeU93ZWtVc2NDcDJwQ2Iya0ZBY1ZrX29tblNkaXdVU0JqVWNDZjhiN0U1Yk5pNFVOREM4eWJGV09RZzFXX2xsdWVkQTRkOC1XN2kwZm1RT1JzaGFrQzZUN0pLR2s2WnZKb0N2NEZtemZCZ01zUGtxczFSOEZWLXBWODJqMnJ5UWF6VnJyTE5PWkoxc3h6bnJNb3V4WjAxLThYcXJCTkpEb01MQ19FY3FHTnA1dzdkY2tWSFU5bElZV0ZBdjZj?oc=5",
+    "source": "The Globe and Mail",
+    "publishedAt": "2026-12-29T20:38:08+00:00",
+    "score": 0.32,
+    "band": 5,
+    "biasLabel": "Bullish"
+  },
+  {
+    "id": "67bb1467dcfd2269650c",
+    "title": "Netflix: The Streaming Race Is Entering Its Appointment TV Era",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNb1ZuUm9kc1hyYlo3LTRJTEpPTmlkREhCcEhuQ1BIeW91TU5mcVlDMUZtbEoxYXFTaHRsS0dXVkJwSFduZnJSWjlua3VMeHRVbzI5ZEhCSUFPamRlNGJUMFk4NHdCajNtN25uUl90Y0RmS2o3Ym1oR0ZkWFRGMjJnSFhSNUphVTg5cEQ5XzBWeTY3QVdNTjJBaWszMVFWNzlTelR5MQ?oc=5",
+    "source": "Seeking Alpha",
+    "publishedAt": "2026-12-29T17:44:19+00:00",
+    "score": 0.0,
+    "band": 3,
+    "biasLabel": "Balanced"
+  },
+  {
+    "id": "33a2bd85b18f14a52f61",
+    "title": "Netflix Fell 31% Because They “Just Don’t Have the Shows,” per Josh Brown. Time to Buy?",
+    "url": "https://www.tikr.com/blog/netflix-fell-31-because-they-just-dont-have-the-shows-per-josh-brown-time-to-buy?ref=yahoofinance&tlnk=yf-261229-3qpm29fm&.tsrc=rss",
+    "source": "tikr.com",
+    "publishedAt": "2026-12-29T14:06:45+00:00",
+    "score": 0.17,
+    "band": 4,
+    "biasLabel": "Lean Bullish"
+  },
+  {
+    "id": "306ea3cb61e72add5fb3",
+    "title": "Can NFLX's Global Growth Strategy Sustain Double-Digit Revenue Gains?",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/nflxs-global-growth-strategy-sustain-130200618.html?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "publishedAt": "2026-12-29T13:02:00+00:00",
+    "score": 0.58,
+    "band": 6,
+    "biasLabel": "Most Bullish"
+  },
+  {
+    "id": "fd531ed7ef295ca77832",
+    "title": "Here is What to Know Beyond Why Netflix, Inc. (NFLX) is a Trending Stock",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/know-beyond-why-netflix-inc-130004669.html?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "publishedAt": "2026-12-29T13:00:04+00:00",
+    "score": 0.0,
+    "band": 3,
+    "biasLabel": "Balanced"
+  },
+  {
+    "id": "44c952ff3157405ad457",
+    "title": "Netflix: It Makes Sense To Stay Bearish",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPQWRsMDRETXl5TDZOLW9sX2E2Wi1wRzBJM2k2NVo3MWRyNWV0U3d4ZExqOXNQa0ItakkxZlRlNG5URkM5UXJlZDdmQm9KY3EySkJ5bUgtZ3JJX3RlM1ZMcVRuSTBhWUVQUlZEZk9WallpVGNiUEU2RnRHM1pnNWhPMUFxTVV2QQ?oc=5",
+    "source": "Seeking Alpha",
+    "publishedAt": "2026-12-29T00:35:30+00:00",
+    "score": -0.48,
+    "band": 1,
+    "biasLabel": "Bearish"
+  },
+  {
+    "id": "88943fc09c86fb171c34",
+    "title": "Michael Burry Warns Netflix Could Be Headed for a ‘Big Dumb Deal’",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQWNYV2IzUmZzOXI0RTN4enhkQmg1WmVZOTZCMHNRQ0NrLVkyMWRjMXp4TXh1T1IxcFluVUo4em02R29JNTZIUjlOdXNEWlV3Mm1JZFFUcGI0SHpnRHdiLUhncDdjeG9xdm9FNVMtY1BzM0VRV3o5RkRvaENiUlo1V3RTbDE1R25JaXlQdkFpLTE5eDNLYUl6ckNsaGNCSGhZSDU3Z18wbW1KeU9HSHRfU051a2x6MnhvX2RVNm9wSDVGN3Q0Tjg4?oc=5",
+    "source": "Benzinga",
+    "publishedAt": "2026-12-28T22:45:30+00:00",
+    "score": -0.1,
+    "band": 2,
+    "biasLabel": "Lean Bearish"
+  },
+  {
+    "id": "e26bb7d38307bdc2d5e5",
+    "title": "Netflix (NFLX) Just Gave Investors Something To Think About",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMDRTVmliQmhuMkxrNmpYUVJrQU1LYXFGTXdoUjNucGZraU54a05HZ3lINHZMV2k1OEN6VWdzVVdxTk9GdUxZeUhvTFAwYlJkN3Z4MlgwQXlINmtQZzMtSWlLc3RHR3h3REhlNW9RWWp3aTBjU3dXdExDNlFjVXBZYTNRb2FDQWFWZUFvX1N1LXRtN1hfVHdVYVJ3Q1VyMzRnaGc?oc=5",
+    "source": "Yahoo Finance",
+    "publishedAt": "2026-12-28T17:07:46+00:00",
+    "score": 0.0,
+    "band": 3,
+    "biasLabel": "Balanced"
+  },
+  {
+    "id": "9178ce185788a2f4510e",
+    "title": "Is Netflix Stock Cheap Enough To Buy Yet?",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNaUdsYzVVbGRUSmwzS2Rxcko5VnVBVkY2b3R1SC0tenRhUUpzbHNudm5YOUI0ejlUWENBZjA0a1pTRGY3OExlQUdQZFhUM0ZGS2k0OWdLRjg3Q2tvV3BaTlZvRTVsRzFNV3pocGx4YTdVNVI3ak9GZ2lXeEN5bTE2dWVvUTk5dDFIaEV5b3NYNkQwNlVoSGlZa192SDBpS2s4bGUw?oc=5",
+    "source": "Trefis",
+    "publishedAt": "2026-12-28T17:07:00+00:00",
+    "score": 0.46,
+    "band": 5,
+    "biasLabel": "Bullish"
+  },
+  {
+    "id": "631ce2fc956357836ccc",
+    "title": "Netflix vs. Paramount Skydance: Why 'content is still king' for streaming stocks",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUDhGYnRZSTJhWXF4Nkw1cDF6SC0td3BZcElaNWMwTURsV2RfMlB1SGxhOER5OEZwaGNLb1Fkdl9CaWFBOFJtZV9iZXBJVWN5SFhjd09vLUpNWXFJbTRsWWZQaW1QcDdfNGVmSWp5czRkNFNvX3NYUGp6ZlktUEZva1ZFWlZ2d3Vra3JtMVllQWVwbUhjUHlUTmh0dVZNWVA0UXJyR2NNTEZyc3ZkZllLUEVSNkZDTTE0UW5DbUVXQUg?oc=5",
+    "source": "Yahoo Finance",
+    "publishedAt": "2026-12-28T16:36:41+00:00",
+    "score": 0.0,
+    "band": 3,
+    "biasLabel": "Balanced"
+  },
+  {
+    "id": "c6b23922ef7ba39a3754",
+    "title": "Media M&A’s Next Puzzle: In 2027, All Eyes Will Be On Netflix And Comcast",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUjhnekVBRlpfbUUwVU0tRnFtWElEbG1EVkxxRWR4UE5JYTJDWjhzZzVxMTJ2UlhUM1dFRkJXQlJYbVRaVjVMSnlPbWQ0d05zU0ViWC1kU3hnQ25HQ2drbk9VdjlTZHhpa2pDTnl1NmxiRzNFS1BSc1M2OUVxbk9iVlBlSDkzTHlnb0QtcjV1M3Y1UQ?oc=5",
+    "source": "Deadline",
+    "publishedAt": "2026-12-28T16:15:00+00:00",
+    "score": 0.0,
+    "band": 3,
+    "biasLabel": "Balanced"
+  },
+  {
+    "id": "b2a6166f244d7be91aaf",
+    "title": "Spotify Crossed 300M Subs and Got Punished 26%—Time to Dump Netflix’s $317B Crown for the Cheaper Streamer",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZWlsVWFtTlE3dnRMYkItMWxhSnBNa2hIRFl2a2duTE81NmFCNmE1M1ptZVE5dGMxY0xkTkVBUkFHbU1QZzFxR0tZVW8waThVYWNfMF9KcUh2aVB2OEluMWNzNktGdzdiNlp2dXlEYkNGZXl5ZGRtN3FHc0dDTUdKclB3cGJQZ1NqRTRpUTFmUkgzcmxZazJYeEJR?oc=5",
+    "source": "Yahoo Finance",
+    "publishedAt": "2026-12-28T15:34:05+00:00",
+    "score": 0.0,
+    "band": 3,
+    "biasLabel": "Balanced"
+  },
+  {
+    "id": "394e56b426e2af874f50",
+    "title": "Michael Burry Sends Stark Warning on Netflix Stock",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSWRjU1ZVdm1ONDlwMzFmNmlnWUc3TTk3ZW5yY3RwM25mblNaQ0pHeV9YVVpQYkJneVNGVGtzSmpKVUNOd2VhaVFxajJ2NThxVWpMem1WcWhIVFY0anV0OGdET2NfSDk1bDl3UHAwcmNLRkxEYnlQamQ1QTljRktsVVVmR0djbDZuRXRVc2w4UWVHbGFvT1FhVnZCUURrck5tZkRJX3U0clJzSVhTeEVj?oc=5",
+    "source": "TradingView",
+    "publishedAt": "2026-12-28T15:33:57+00:00",
+    "score": -0.33,
+    "band": 1,
+    "biasLabel": "Bearish"
+  },
+  {
+    "id": "19794ea2826ef736d20b",
+    "title": "Deutsche Bank Says Netflix's Global Scale and AI Edge Make the Stock a Buy",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8zTnYtc2s1NE5td0ttZ2tVWlBrckJHeDhtcnBkOU56QnhjUHVTMXVPZnN2UmxnZ3dDd1VGSmVyMTl3eDZ2Z2M0dm8tQ0ZjcmNmN3lCQUIxd2V3RlVpb3BmR0hnbkdQd3JzWUR2X003dUNVVXptZXc?oc=5",
+    "source": "BigGo Finance",
+    "publishedAt": "2026-12-28T08:20:03+00:00",
+    "score": 0.17,
+    "band": 4,
+    "biasLabel": "Lean Bullish"
+  },
+  {
+    "id": "08bbadd270850fe75444",
+    "title": "Michael Burry flags Netflix growth concerns; favors Broadcom amid Nvidia woes (NFLX)",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaFEwMW9HdWs0RGFxY1JUVE5jVjROMjFDaXFMVmpQbWJZRlpRNzA5ZUFzWW55M0FtSGZnRDFJYzVJQkh2NmFKblVLLWhkYk85MklXLWtxRmk0d2toTVBxLWY2ZzJJMGo3b0FnYzBpc001LTFDOEt3dDVRY0RoRDFGQlI1YnJXaVZyNl8zWFhWSWg4c0VRbS1rQndYMWFDVU9Bd3hzdHFtbXAwcGstT25feFJETl8?oc=5",
+    "source": "Seeking Alpha",
+    "publishedAt": "2026-12-27T07:43:56+00:00",
+    "score": 0.16,
+    "band": 4,
+    "biasLabel": "Lean Bullish"
+  },
+  {
+    "id": "eb8f2a0e6a5eb27078cd",
+    "title": "Netflix Stock Fell 33% in 2026. Is It Finally a Buy?",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1GR1pydjhQN3Z5blZQTXdLMUFEOXVUNFRYVWo3RE9nZTRJYVh6cy1OWTZXUTZLckt6RUkta1BueXd4OGZfOXd1Rnl0emQ1aGwzbnlYVXNCMkY?oc=5",
+    "source": "Webull",
+    "publishedAt": "2026-12-26T18:06:15+00:00",
+    "score": 0.17,
+    "band": 4,
+    "biasLabel": "Lean Bullish"
+  },
+  {
+    "id": "b71807c79e873c0cec3a",
+    "title": "Netflix Has Fallen Behind Spotify. Is It Time to Switch Sides?",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZ3FLRXJWcS0zd1g5cGJIZ0JzOVoxZ085d0hGT2p1MkZSMkZIOW9QQVRIb2M1TnA5MEt5Q3VERmRucjRTUXozQkI3NlZUYkFWVFIzUExxQU5rR1pLOVNKMGlTcUN6TkVsMWFyNVV1Qm1RZzdTOXN4VDRYRWtPbm5KUmFkUm1KREUwUURlZWVQR0pzOE56TEJ6dVF5b0tXVzlGek9scy16QQ?oc=5",
+    "source": "24/7 Wall St.",
+    "publishedAt": "2026-12-26T14:17:00+00:00",
+    "score": 0.0,
+    "band": 3,
+    "biasLabel": "Balanced"
+  },
+  {
+    "id": "87b0270764176141a971",
+    "title": "Michael Burry Warns Netflix Could Make A 'Big Dumb Deal' After Warner Bros Discovery Setback — Turns Bullish On Broadcom",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQXzdCUkF3dVBkakVNYlRIWTBrM3hZV3BCVFVzM25zckc0bi1BcFRiMmxjRTBFc3RIZE83ejRlSkJRSW1fcWktU0luNFlVakdZLW9EcGRRY0RiM1FRQzZwRkktMmRRUXlpRy1ZS3VZS01lbDZHX3pxQXJRd1VnQS1YcVJMb0hpaUFIWEV2TFV5aWIxTlhPOUhjYmRPWjhoMDQ?oc=5",
+    "source": "Yahoo Finance",
+    "publishedAt": "2026-12-26T07:19:53+00:00",
+    "score": 0.38,
+    "band": 5,
+    "biasLabel": "Bullish"
+  },
+  {
+    "id": "b6983d6806bf69018bf5",
+    "title": "From Soldier Field to Brazil: Netflix's big sports push (NFLX)",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZzc3U1hqT085Sl9NTUFlTV85bnNyZUNjWjI5dXFFQmpJeURfZjFQd0dhSVk4dF9oeF9MaE10LXdtV1BJZHN3ZmpJQlh6QmgxRGFVa3cyTncwcWZhSXFQUkhPMDVTQVM4T3lpdWU5YXh0RzZuMGE2LUFobDZ2Z1VKTWZqbjVJcFAzY24wZzFMZS0ycTNQMUE?oc=5",
+    "source": "Seeking Alpha",
+    "publishedAt": "2026-12-25T13:00:50+00:00",
+    "score": 0.0,
+    "band": 3,
+    "biasLabel": "Balanced"
+  },
+  {
+    "id": "0cc88166469916e77ed7",
+    "title": "Is Netflix Stock Cheap Right Now?",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOY3lqOC05Q1l6aFZjZ1FpSWQxQ2s5MElhZlBxeXZHeWhXMjFJS1lub2VaeTJIanYzcnY3cHRlaDZGdlQ0eVJ3cngtX0NLQlN0Sy03N25vVHdycGJnR2xrQ3ZoZVE0enJ6R0pRb3ZMRTh3YjFXb0QyNk9QTE53N0ZGTWxXNVphY0pkbEZuU2QtaDFqMFpDR1djRkpHT0JxWGtXdmNtb3lQQ1RDY2hkY1N6SUU5TWZJdmM?oc=5",
+    "source": "The Globe and Mail",
+    "publishedAt": "2026-12-25T09:24:37+00:00",
+    "score": 0.32,
+    "band": 5,
+    "biasLabel": "Bullish"
+  },
+  {
+    "id": "4fa1aff0673363f7a001",
+    "title": "Netflix Stock Rides A 7-Day Winning Streak To A 12% Gain",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMTBhcjdiYm9nOU9lYlByZ0xlajIzTjR3VUhoMlNSR0NOdGI2MFJDZEFnUV9oVVo1SkpkU2FfcjNKckdYQlN0NThjUVJPTlNaOHpXRHpuSlJ0ODJDWlZPVTNaU1prTnNCOTlwQlZkWEV3bWY2N1VSazFfbElpUDlsa2c0ZmcwcTlISktFR3kyVUNJUmNocnVIZjFmZ1NqN1VzNko2eWhFdTg1ZmxJemJnZ0RGUk8yZFU?oc=5",
+    "source": "Trefis",
+    "publishedAt": "2026-12-25T08:57:02+00:00",
+    "score": 0.32,
+    "band": 5,
+    "biasLabel": "Bullish"
+  },
+  {
+    "id": "cba744f54bc3ec8d9f83",
+    "title": "Netflix (NFLX) Stock Quotes, Company News And Chart Analysis",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMFBNcXNENVJ6WDJ6YktMdUpER05WX0lhVjh4dWxlMjh5OUp5VHhxQ2E0X1hyRWp6RW8yZ3JjcENGZmtSVkR0VkU3SDVWUzFOYmwzVU1OMm5aRV82a2dyTjhEQjY1ZktrTGJkU0hVYkxoei1HS1hGQ255RGY5UkhvSi15WFpRcUFZUFhOR1I3S0MwdlRCUENaSS1Pck9JX3lRbXc?oc=5",
+    "source": "Investor's Business Daily",
+    "publishedAt": "2026-12-24T17:35:00+00:00",
+    "score": 0.0,
+    "band": 3,
+    "biasLabel": "Balanced"
+  },
+  {
+    "id": "1c255c5da6d92ce94ca7",
+    "title": "Netflix (NFLX) Stock Forum and Discussion",
+    "url": "https://news.google.com/rss/articles/CBMi8gJBVV95cUxOZXEtNHFiV2JENmxrVzROWVpHNGdXczhSR2hZSXlTS1lCY24zZEp6NnMwUE9lUXA1blZidkNiWGNpVXpuV1ZMT3ZyejBoOWNfVzl5aktLZHYwcU8ybFB5djRlU05mOVhndDRnUnlLVVlWR1haVVIwSUw3b1oyNDhHc18wOW1jVUdnVVhVUm51c0Y0bVY2QzVieExhRUxsdERBWXV1ampteHZTbnB2R2pVc1M4aHk5SDJELWkzTlRYbXQtaFNELWVrSkhfYjdEa0haaUhBWUZqNXQ5enFqVkFOZHVFYzl1WG5mSVg5QnlfWl9weDc2c1dWbWZCUVhGT012QW13bklaSjVIdmZVMl9kWjlDRnBBV2FyVE5FOHZPVnZTcGlFcXdKSi10STdhSGxLSldGRE83a1B2TGFOWVpOYjRWak81VUpQMmxPZlZwdUpCa3ZFR1F1V3ppTzBwaVU3cGZpN0Nic0NaNUUwSVpQbnln?oc=5",
+    "source": "Moomoo",
+    "publishedAt": "2026-12-24T17:00:00+00:00",
+    "score": 0.0,
+    "band": 3,
+    "biasLabel": "Balanced"
+  },
+  {
+    "id": "e40812b866733dfc2e2b",
+    "title": "Everything that's gone wrong for Netflix this year",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPLV9CRHJaR1pBVHV1YUExc011MC1vbWxZNE5aRV9tVUZuUkI5ZXV5YVRPODNtcEk2MU4yQXdmd1ZKOGEtM09GSHRfdmcyUEIxdVE4TDZjQjMtSlZ4azBWTTZmU29tR0xqQXpEWTJLdHpxT2tjazNZaXVOdkktV0NxOTFjVkxiVUplbmZpTEVJdnVyY21yMVhkd3o4b3RaWEF0OHhobWdsdWVtUjlkUWFPMUhrMA?oc=5",
+    "source": "Yahoo Finance",
+    "publishedAt": "2026-12-24T16:51:03+00:00",
+    "score": 0.0,
+    "band": 3,
+    "biasLabel": "Balanced"
+  },
+  {
+    "id": "a61403b54f2be6185b10",
+    "title": "What Can Make Netflix Stock A Buy?",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTnRUOF94WmRKcXlUM1RUNzRUUVloQzEyUUszTnVOdnd6eUM0em5iM2NEVTN4SjFneUFsVGprdTFMNmViNEJaam5rSkNnUE44dnNabjFYby1Wd2RRaVRfcDhWUVF4TVBhS2FNN0NPdVBIYWxSQUNodFNPbWMxNHBIOGZlQXo0ZGRud2dWMjBfd1lkeTJ4Mi00Qnl3?oc=5",
+    "source": "Trefis",
+    "publishedAt": "2026-12-24T15:45:41+00:00",
+    "score": 0.17,
+    "band": 4,
+    "biasLabel": "Lean Bullish"
+  },
+  {
+    "id": "07c75ecb2ef9cdf9a3f7",
+    "title": "Netflix Has a New Monetization Opportunity That Could Reshape Its Long-Term Valuation",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSzBMTU5YQ051akZLMHdDWlJrcy1BTG50blc3VmlOMVdnRTdPaE9uWWlRTFFENTZjUGttM3AyUUpRTnBQVzV0Q1lKZ3hITVhWQURLTGtURkVUMXRNUXBtUmU1dmNGOWRHNWpRTlJmX3V2N3RIcUhlUVYwZTdkS3RJVjVaYVBZLXROSHhZLU5USGMyS01HdGFocWpOZHFHeno2ZHhFaDZVYzN0Umkwcnl3Z2hoNzRvYkkzQ3c2MUU0dkJTVjJUaWNkZw?oc=5",
+    "source": "24/7 Wall St.",
+    "publishedAt": "2026-12-24T12:17:00+00:00",
+    "score": 0.17,
+    "band": 4,
+    "biasLabel": "Lean Bullish"
+  },
+  {
+    "id": "0805c7edf2e1b44e0fd9",
+    "title": "6 Green Days In A Row: Netflix Stock Is Up 11%",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYmNYcUlWaHExNnhmWjRVY0xFZG82TnNneC0zbkJpQWpGemFLaG9ZTHlZSVAzQ2FfNWY1cl9KRU1QSGNZYU1mM0Y5bFcwbG03cTV1SkhOVE5zZ2FxaWp1UjZxVkM1VGsxNHZmblgzR3pjRlZGUGJfWjk2UElNaUlwMmltbHBRS1FOcERaaWF5YUY1dGFJN1JCSEFGeDJnWWJZb2tmRzVWRUo?oc=5",
+    "source": "Trefis",
+    "publishedAt": "2026-12-24T08:53:24+00:00",
+    "score": 0.17,
+    "band": 4,
+    "biasLabel": "Lean Bullish"
+  },
+  {
+    "id": "d93f073bd54f56802c97",
+    "title": "Netflix (NFLX) Stock Could Trade Below Fair Value As 32% Gain Holds",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbWhTbnBGUXBSU0NXeXlaYmhCUE96VkU4XzF6TjAzVl80UXhKUDllOXBxbGtSWmttRnZTSWdVZ1ItQkxITVRMYTVoWFJNTWRhdzN5b2JSbDJlM0M5MTZPZzZCMTVwTXpBZ2JRcWwwa1IzVW5MRFZfdGxzd3liMmVxRHFhZ20yanV6ZV93dkJFaVd1LTByVXg3ZjlVWGVqMjlpcGNSZ0dJTGVYTEtWTjRGcDlEb3BuSlZuOFVIUTdVRzc?oc=5",
+    "source": "Simply Wall St",
+    "publishedAt": "2026-12-24T08:13:04+00:00",
+    "score": 0.32,
+    "band": 5,
+    "biasLabel": "Bullish"
+  },
+  {
+    "id": "13cfa423390a58f55f25",
+    "title": "4 Reasons Netflix Could Be a Big Winner in 2027",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNbmZtTDFTYTVmOXFjM3JST3p4SFJVbEY1YjB6UWFiSl9WMmtTMDdtN2RHV3RUS3RZWklCTkNmS3Q2Y2k4QUtKMmZkbGRPcXFFeEJ0YUdCa2lSdGlLMVE0eWZWdEJiVU1WYnpTeXZjLXJGN0llQWpJYmtnbFFYVTdEb3ZwVGphbUM4SU1CeVZHbjZzNHdZWjcybEl4cW9Kc2FVR0NKZWVUYUs0OUpQVVlIUGFWNkRrcXF5QVRpZEhOWWpvMWVJMFNLeVotRQ?oc=5",
+    "source": "The Globe and Mail",
+    "publishedAt": "2026-12-24T07:48:32+00:00",
+    "score": 0.6,
+    "band": 6,
+    "biasLabel": "Most Bullish"
+  },
+  {
+    "id": "2e89b9604db8fba41320",
+    "title": "Netflix Stock Sinks After Third-Quarter Revenue Guidance Misses Estimates",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1XNDJvZFc4MHd1NTFXRjUxUWlXOWhpdnZyREt4UW43Z3NaSlhIRm5jbmd3dTNFMVYyNkpqX0drTFp2Q24yb2pPbjMydzJDMDlsRE9URzVJQU1VdFJZUzQzTFl4MHgxTWJVMk4tWk52VWk?oc=5",
+    "source": "BeInCrypto",
+    "publishedAt": "2026-12-24T06:42:44+00:00",
+    "score": -0.92,
+    "band": 0,
+    "biasLabel": "Most Bearish"
+  },
+  {
+    "id": "edd15d2f86a401f59623",
+    "title": "Netflix Stock Gets a Fresh Revenue Play Beyond Streaming",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOV1puSUVlVzEzSWxnTDVldTBiNkdIVHV2UjhaZmdxVlNhNWhoamg4ZmNHSXpTclo1ZkRIQmczbVBnQzNPcWJhR1RabWRMdHYxbXg3YnZOOUk0enUyNjhUOWYwNGx6ZThab1VHZW9wVmFETlB4U3lncmNEWE9nUFJpVmllR0VBQlVHRVJCR2E2T0lCLWNyMzJjOHU0REl4YjhvazdmVDR5VzBqVVdsV1ZEQnhvZTBVVTg?oc=5",
+    "source": "TradingView",
+    "publishedAt": "2026-12-23T20:17:00+00:00",
+    "score": 0.0,
+    "band": 3,
+    "biasLabel": "Balanced"
+  },
+  {
+    "id": "1cff59cb8e8858b03b44",
+    "title": "Watch Barbara Doran trims cybersecurity holdings, spots value in Netflix stock - Making Money with Charles Payne",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSVNqQWt1U0VhTjctLU10RkZTbzV6UHE4Sks0c1ZrM1FNaHJHVTNlMmxOYkFlSXp2MFZHRWVsY2IwOTFOcWJhc1ZESmpZdnYxN082MV9YaXh5NGlPMEsxSElnSmxkMW85RHllOVo1SW43dnVXOGJIVVlxaHBiRHNxV0thTGlRZEdWZERndk9SdUxQNUVCbWFFb1lRSll4NXd4NEd2LWFCVXF3TnRuYUJjOHdLcGVoaVJDb2NxTWFzeDU?oc=5",
+    "source": "FOX One",
+    "publishedAt": "2026-12-23T19:59:03+00:00",
+    "score": -0.17,
+    "band": 2,
+    "biasLabel": "Lean Bearish"
+  },
+  {
+    "id": "91f8103f9307eedf5b96",
+    "title": "Prediction: Netflix Could Be the Next Big Stock Market Winner in 2027",
+    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNV2ZiS01vY09PNlR2X3VHdkpTMjdRSlBWN0NBVlFxUnB5UGpTLTJYNFdUM0d4OWY1Rzh2dFM4bHJ2RkpFeHo0c24wUHV5TG9ISDhfU0U3OXIzVm5iNzVuVVk5SjB3R1lYQ1lJTWVQQUtFX256NkNzbm9pUTVwSm1BVVZDMnZLXy1kM2tIVmtIQTF3S1ZXdWtUcml3LW9KSGFXcGk5WlM2YVYzQTMtaWZZUWd3WGtPYUI1UXVOWC1IX3VjTTJqMjhsTDJQeDR3T1ZNUWMycjZUREZnNV9ZN3FwVmtuTzliRUU?oc=5",
+    "source": "The Globe and Mail",
+    "publishedAt": "2026-12-23T19:06:21+00:00",
+    "score": 0.6,
+    "band": 6,
+    "biasLabel": "Most Bullish"
+  },
+  {
+    "id": "30161ae841fafb1f8ba7",
+    "title": "Why is Netflix stock climbing today?",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZ0p6UlhiM3d2M0Q2T0VIdW13V1I0cXBQdlpTWlhyLVhtd3hxUWFGdWFnWDZPMnlDUi0yZmhGRWJWUFJfdE81RHNaSk9pZlZkaG4zMzdabnA0Q2YzQ0h3aTV5NElVbzhEVFprYmVwVUpGM192dlVmUjEzXzl6ei1zOUV5Rm9TT3d1WS1NcXI0YnRJYmdxT01lSkxUZnJKUQ?oc=5",
+    "source": "Investing.com",
+    "publishedAt": "2026-12-23T16:04:22+00:00",
+    "score": 0.0,
+    "band": 3,
+    "biasLabel": "Balanced"
+  },
+  {
+    "id": "f85c96a0414edfd1466d",
+    "title": "Disney vs. Netflix: Which Streaming Stock Has a Better Edge Right Now?",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMVE0eFR1X0N5cXFmVWp0Uk9CRXBJS1p0WnBQS3JzSTBCTFZNeXJFNEhxQWZaTExXNGlzWG81OXpVa2VxMXRGd0MyRWk5ckVXb1Z5S2hWcVpDd0dmNVJBUE1EVktwWVhpUTU0dFlTT2xnY3c5d0V6SnZqcGdyVXB1UGRIZkFuTy1Pdmd5RGRRU1FVQWhUbTVYcVZGeFZEMHM?oc=5",
+    "source": "Yahoo Finance",
+    "publishedAt": "2026-12-23T13:38:00+00:00",
+    "score": 0.0,
+    "band": 3,
+    "biasLabel": "Balanced"
+  },
+  {
+    "id": "2cc4fb96fe6e8fa01423",
+    "title": "Netflix cashing in on lucrative merchandising business -- Bloomberg (NFLX)",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPV3R4VUc3V1pkc2JtUlJUWXRGYUttMTlRV3pOT01UQUNXbjlET2ZyZjgwMS1nbXZyNm1jN2VBQzZwbm9kRjR3eUZ1amk0WmdCbkNWWTUtbVlTSWdMVnZRMWZTS3VvY3hsbllBTUx2MHVKVTY4SGM1a090ZFMyZGREd0lYbTc3SWJJRzBpaGNzU3FHbHVrTVlxMHNyUGdRUmUzeG1PcHBodw?oc=5",
+    "source": "Seeking Alpha",
+    "publishedAt": "2026-12-23T13:25:46+00:00",
+    "score": 0.0,
+    "band": 3,
+    "biasLabel": "Balanced"
+  },
+  {
+    "id": "b78c4076c3fd57e09b3e",
+    "title": "Netflix Stock Has Lost About a Third of Its Value in 2026. Here's Where I Think It Finishes 2027.",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1UTFdVM09yaE5MRENPZGxwYUFkWnFrZ285SWtuSGdOYWRUS21ET3otU2JYWndObXFIUlpaZE9sUjN2VUhKSktsTm1fRzRQUngyaFl3OW5KN1hUbWNqYWdEY2pKc09RUFowd1FGWG9xbGc2OVVEZERpaU12SWRsMWc?oc=5",
+    "source": "AOL.com",
+    "publishedAt": "2026-12-23T09:07:01+00:00",
+    "score": -0.33,
+    "band": 1,
+    "biasLabel": "Bearish"
+  },
+  {
+    "id": "7f5aed51d9920b7c0e27",
+    "title": "Netflix Stock's 55% Plunge Is a Buying Opportunity -- Barrons.com",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPN3pTY3BvNkZaU19ka05OWVczRDA1RlQ1Uno5RTRSMWs1VlVSWUNKUzVCQ0lNMGlPVmRqN3NTTkd1QWUtcjBsNzByS2QxeGU1dVNGRlZ1ams5c2FHOS1DR0c5bC1KR1ExTkpTcThkQXcxTW5fVXVVYlpPUkZHTUtlQ3VrTlY0RFNaN19xMmpVNnRKQWg3QnBOMjVON2NNV0FoNGw3clBQVV9fNXM?oc=5",
+    "source": "Moomoo",
+    "publishedAt": "2026-12-23T02:05:28+00:00",
+    "score": -0.43,
+    "band": 1,
+    "biasLabel": "Bearish"
+  },
+  {
+    "id": "700c3da53814785895ff",
+    "title": "Netflix Stock Plunges 50% as Hit Shows Prove Elusive",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQUdRRVZ4WVN0dGlfcnZJZFNHNTdIMEVTUWVlLWNKVEJNUjdzRnFVdTlmRUZpSEpkRzBZVU9ZRFRNWEJRUG5heU9MM2FuLUxZT0RoY0xVVGxiM2laMzdLWTAyMkNVc2xic0tMSTNLNjEtalFpS2RZVnBFeFM2OHc3TXNWdEx4S2JPTXUxaG1adWRMZGxGV3N4Vw?oc=5",
+    "source": "Yahoo Finance",
+    "publishedAt": "2026-12-22T17:45:30+00:00",
+    "score": -0.66,
+    "band": 0,
+    "biasLabel": "Most Bearish"
+  },
+  {
+    "id": "a71468f8587938999354",
+    "title": "Netflix Earns More, So Why Did Its Stock Fall?",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRmhBNnR5RnZwQnFmYkwtbHNtdzZFVC01M2FkVl9IeHB5TmNvanlCQ3Q0OGMxUHdXQUdWRTZ6eUpkYk1jWUJkQ3FvNHI1Mkc1T2ZibVRlWjBKUXlWU1dJVWtlQVp0LTdqWHJvZXRHa1B0eVNjcnVQaTAtTEZILWh4Z1BHVk1xRWlIOGNLZ0I3QXdxdU9LWEx3azFZNjI5VkxQUk1GNHd3b3c?oc=5",
+    "source": "Trefis",
+    "publishedAt": "2026-12-22T13:12:00+00:00",
+    "score": -0.33,
+    "band": 1,
+    "biasLabel": "Bearish"
+  },
+  {
+    "id": "c6ce1d4c5fa48f8a17c3",
+    "title": "Here's How Much a $1000 Investment in Netflix Made 10 Years Ago Would Be Worth Today",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxON2w3eko1Q05MZXlWMkhyd1VQSVlDLVlEbUdmaWlPMEQxay00SUlQM3dDSTVLWmpYVjRpNWtDbHF0dFhVVGRadUNrUm5hTl9WUzhlQXhNM3o2QXNVdFlGdVgzSUppcEs2RkpxRGJodW1FU0lhSWlIdlJ2ZWFHZ0Zpa0ZEdU5MTXN3UnRRZzRTQ2NtUmFKcmR2QkZ2UmktS0pE?oc=5",
+    "source": "Yahoo Finance",
+    "publishedAt": "2026-12-22T12:30:03+00:00",
+    "score": 0.17,
+    "band": 4,
+    "biasLabel": "Lean Bullish"
+  },
+  {
+    "id": "4afc3db5da881354cd55",
+    "title": "Netflix stock looks cheap, but there’s a catch",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSEtFMTk2d01QTXA5cHlnZmRkNkpyWnBUYkFXZnktWWFpSExFMTBidUpGTkppVnBoRzhOMng3SVNvQjFTTEM2WC1ONFBudDFXUmtXa1FqTkxsWjBfVzRVNE5jRkp0S3Zobl9xNVdQeDhSM3RQRG9LWVl6V000WFZPdUk2UVhGYWtvdGRjUVc1Y1I?oc=5",
+    "source": "TheStreet",
+    "publishedAt": "2026-12-22T08:00:00+00:00",
+    "score": 0.32,
+    "band": 5,
+    "biasLabel": "Bullish"
+  },
+  {
+    "id": "7e5a3a8765f210cd8044",
+    "title": "3 Questions Netflix Must Answer on Jan. 21",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNckl0Zkt2RFpTaE56azB3NTNTR2J3YmJpLTEtakhOOHdxV1VpYlZmU3VlWWU4dGVENTN0cXM4V3B3N1ltNXFvdnQ2S3pFVUNGR09abmxPT2JBNllkTlpuazFWLWdfX1E1dlh6S1k1RzNINHJFeWpqTGFESjh3SXo3Z1FrRTZzNGp5YXFFOA?oc=5",
+    "source": "The Motley Fool",
+    "publishedAt": "2026-12-22T08:00:00+00:00",
+    "score": 0.0,
+    "band": 3,
+    "biasLabel": "Balanced"
+  },
+  {
+    "id": "8ad544deabd77844318e",
+    "title": "3 Reasons Netflix Could Bounce Back in 2027",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUlpMRkVGQ2w5U2p1dkJKUVp1WmFDRmFfemFiTUhTMWlqWGZ1NkVlaHVYVEdxSkRGaFF1ZURtYmNoLXZQVUlhT0hkM1BRdzBvcE5xSWFJZWZzb0h4eWMxTzJITjl3bkx5RFpXaTlyQmNOMUR0UjhhTWd4M1dnQl9CVTZyVmNycDZlWEREZEl5QQ?oc=5",
+    "source": "The Motley Fool",
+    "publishedAt": "2026-12-22T08:00:00+00:00",
+    "score": 0.0,
+    "band": 3,
+    "biasLabel": "Balanced"
+  }
+]

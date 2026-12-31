@@ -1,0 +1,602 @@
+[
+  {
+    "id": "7ded3fb2aa3cb4b65d8a",
+    "title": "Broadcom vs. Dell Technologies: Which AI-Driven Stock Is a Better Buy for 2027?",
+    "url": "https://www.fool.com/coverage/better-buy/2026/12/30/broadcom-vs-dell-technologies-which-ai-driven-stock-is-a-better-buy-for-2027/?.tsrc=rss",
+    "source": "fool.com",
+    "publishedAt": "2026-12-31T01:20:03+00:00",
+    "score": 0.17,
+    "band": 4,
+    "biasLabel": "Lean Bullish"
+  },
+  {
+    "id": "b58cdc407a838054fac4",
+    "title": "Should You Buy Broadcom Stock After It Reportedly Agreed to Lend Oracle Up to $15.7 Billion?",
+    "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOT0VMaVdkV1pTd3BwaEJLWER5Ulc3ZVZNcGhXN3dwb1lVc0JqOHB1c1FfckRBcFk5MnJHbFRVcG5lQWFiMWJvTXh2ZVl4T3VYSG9HZGVXU2pIN2xiQndqaWV0YWc3MDA2eWJ6NkZUY1JZSC1wWjh4eVVaSlhTeGVwWG9GYzBhZnVrVkxERm5oZjk0S091ZWlMaWhWdGJKSmdfNUtBRzlsdWYxZHR5UGxGMDhXREFWWGV3am5rMTNFVEdYTExnV3hrUlRtem9JNEJlWlhVdUpvenV3NzB4OHVQQllFbm54OHhpdTVUTW5GelBWU0xUVFVLZ2FYTjRmdnVpNGZGTQ?oc=5",
+    "source": "The Globe and Mail",
+    "publishedAt": "2026-12-31T00:57:29+00:00",
+    "score": 0.33,
+    "band": 5,
+    "biasLabel": "Bullish"
+  },
+  {
+    "id": "f54415888930e038ce5f",
+    "title": "Why Broadcom’s $15.7B AI Loan Deserves a Closer Look",
+    "url": "https://www.trefis.com/stock/avgo/articles/640270/broadcom-sells-ai-chips-faster-than-buyers-pay/2026-12-30?.tsrc=rss",
+    "source": "trefis.com",
+    "publishedAt": "2026-12-30T21:33:00+00:00",
+    "score": 0.0,
+    "band": 3,
+    "biasLabel": "Balanced"
+  },
+  {
+    "id": "da92b7f578d32efca1d4",
+    "title": "Even if Micron’s 2027 Profits “Go Down 50%,” It Would Still Out-Earn Broadcom. So Which One Is Mispriced?",
+    "url": "https://www.tikr.com/blog/even-if-microns-2027-profits-go-down-50-it-would-still-out-earn-broadcom-so-which-one-is-mispriced?ref=yahoofinance&tlnk=yf-261230-6h56c9jq&.tsrc=rss",
+    "source": "tikr.com",
+    "publishedAt": "2026-12-30T20:15:53+00:00",
+    "score": -0.33,
+    "band": 1,
+    "biasLabel": "Bearish"
+  },
+  {
+    "id": "32ee6c992fa5c8abbe04",
+    "title": "Michael Burry Swapped His NVIDIA Calls for Broadcom Last Week. Broadcom Has Climbed 26% in a Month, While NVIDIA Is Falling 3% Today",
+    "url": "https://247wallst.com/investing/2026/12/30/michael-burry-swapped-his-nvidia-calls-for-broadcom-last-week-broadcom-has-climbed-26-in-a-month-while-nvidia-is-falling-3-today/?.tsrc=rss",
+    "source": "247wallst.com",
+    "publishedAt": "2026-12-30T19:56:32+00:00",
+    "score": 0.0,
+    "band": 3,
+    "biasLabel": "Balanced"
+  },
+  {
+    "id": "bbf101acbb5db8d94493",
+    "title": "Broadcom Will Lend Oracle $15.7 Billion to Buy Broadcom’s Own Chips",
+    "url": "https://app.moby.co/home/news/news-broadcom-will-lend-oracle-157-billion-to-buy-broadcoms-own-chips?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
+    "source": "app.moby.co",
+    "publishedAt": "2026-12-30T18:19:05+00:00",
+    "score": 0.17,
+    "band": 4,
+    "biasLabel": "Lean Bullish"
+  },
+  {
+    "id": "33415781ce2150f278a2",
+    "title": "Broadcom Could Lend Oracle $15.7 Billion for OpenAI's Nvidia Rival",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSWFWR2dzUWxfYnlqcEFwM3JEODlhSDg1bnBxNW9XYU04RVZaT21oajJTQlhxM0dERjl6Sm5jOFRtWGdENExBU0RvaTFWUFFTaEkxQmtfVXdZVkhlSTFTZGZOWkhtWmk1eDQydGJRNUV1eXA2QTU5cGVpZl9TYjhZTW85SXFaOFFscnhZdVY0Z2lzTjQ0MmNjSA?oc=5",
+    "source": "Yahoo Finance",
+    "publishedAt": "2026-12-30T18:15:51+00:00",
+    "score": 0.0,
+    "band": 3,
+    "biasLabel": "Balanced"
+  },
+  {
+    "id": "01c39bd9d3e87f808b74",
+    "title": "Oracle Eyes $15.7 Billion Broadcom Loan for OpenAI Chips",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdE1qdzB6dW1EUmNmbnYtRHFWRHAxakpOdTN2cFJLa3ZSc3ludjdZX2dRM1VnWGFTUnpCdmRwSW1JVC15NllzbVZFUHpjdmVDWExDQXMyN1VRRzM5dDJJUzJPOEY5MTRid09uOFo1MEJnTlRIRk90S3ZiWGd2Sk9HVGRnbkZiOEV4eml0aUpMQjB2Zw?oc=5",
+    "source": "Yahoo Finance",
+    "publishedAt": "2026-12-30T18:11:05+00:00",
+    "score": 0.0,
+    "band": 3,
+    "biasLabel": "Balanced"
+  },
+  {
+    "id": "0b97da6bdad7de16ffad",
+    "title": "Broadcom Stock Could Have Another 50% Rally Ahead. Here’s My Price Prediction",
+    "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNNV9PcENzVmJwcXFtdG5lbEVtTkw2ZjFBeVBxTGd2OUJKS3pxYnNJSFJFQ3MxTm5MM0Fjd1gzcldCMXdJN0tROWRmRUdmblpoRlNXU0pYZE1XeVlQckU3RXNBSmxfbzZheklZekhDM2toR1pVSWY2dmU2ZGtzTnRaN3ZoTW1xZDR6VmFkRUZuMzVDUERFOGxoam5nOWYzaFNnZjl3T0lNQ1c2ei1vRkptek9xSXhJQlRRaU9SZU1XS3Y1QS1pUVFNNEdZS2NQaVFUUVJTYXA3TFJIUk81RTZTcnBCU1E5aV9XQjVHVWF3dkc?oc=5",
+    "source": "The Globe and Mail",
+    "publishedAt": "2026-12-30T14:25:13+00:00",
+    "score": 0.46,
+    "band": 5,
+    "biasLabel": "Bullish"
+  },
+  {
+    "id": "030f7c65f4b939b04f4f",
+    "title": "Are Computer and Technology Stocks Lagging Broadcom (AVGO) This Year?",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOOWVPV1dpa3dXNjF1OHVwZTZQdjI5Um1odU83UzNiZGQzQWhVbFFlUHc5SXFiVXFHenhRNkNteTlmNkx2ZTJ4WE42ZXItX3ptUHZTbWthdFZUVjZvN0xJTHl4SXBMcHJtWjVZd0RVQXFmLTJORk1WU0Y5UVRaLWthdHpTdm9veG9YN1lvYkNQclNwNUIxejR1SDI2TFVodVZQSU9iTk9GZWpkRUY2?oc=5",
+    "source": "Yahoo Finance",
+    "publishedAt": "2026-12-30T13:40:02+00:00",
+    "score": 0.0,
+    "band": 3,
+    "biasLabel": "Balanced"
+  },
+  {
+    "id": "bfaa2a043134464662a3",
+    "title": "What's Going on With Broadcom Stock on Wednesday?",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQc3dWWGhodkEzdTV6d2JPdUpvTG5talVfaTl3TlM3RVN5MTBzWWl3U1daRHhjQ05aZHBiczdCS2paQlo2QnoyVUM0LVRTUG1iZElZVTRNMHR6Vm5MR1pvTGZ4Uko5X1lQcmVmUnZvVG16ZDR1dS1jZ3NWWW02cjg2ZmlwTjZHQ3l5LTVvOWgxWEJub2cwdmduRi15ajljLXNKT1hYaWF3N1BvNFho?oc=5",
+    "source": "Benzinga",
+    "publishedAt": "2026-12-30T13:28:38+00:00",
+    "score": 0.0,
+    "band": 3,
+    "biasLabel": "Balanced"
+  },
+  {
+    "id": "02880c63cccaa81cbac8",
+    "title": "Broadcom, not Nvidia, is financing Oracle's $15.7 billion AI chip deal: Report",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPeGw5VHdTSDZZcjdGQnhmUkJ3VjVoTkJkQzJWXzhPSEhMeENMM0RlYm03dW5ra2NRcl9ySmozaFUwQ09vZHR1NjRZekxqS2NveGhhT2pSWXFUMk0xYlRtdnc4Rno4cy1sakJQLUp2OWVjWEtuSHI4VWk3VGV6enBIcGlwQ0RBZGNySWFMemduQTdPU2hvZkFZNXFIcVMtWGN0T0I2N2E3cl92LUpoLTkxOTEyUXppNWtEcGVZMDBJa3Badm1iQlJsZ1BxNko?oc=5",
+    "source": "Yahoo Finance",
+    "publishedAt": "2026-12-30T12:59:58+00:00",
+    "score": 0.17,
+    "band": 4,
+    "biasLabel": "Lean Bullish"
+  },
+  {
+    "id": "c4ff8621c6503620c3bb",
+    "title": "How Far Could Broadcom Stock Fall Next Year?",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPU0xMcGVSZENYRHFfS0RtTTNpY3BfQm1SWW51ODBkWDdDU3ZwQVNIOGd5ME9PSmVnVmJ1c08xOHVDUGpDN3EtUWtLeUhTYUdaZHdqMmM0Sm54aFZlcktuT25mWEJRMmdLRXhSOWJvclhmcjFFY1J6SjBTOUJIcnBCREhVMUdrTXNxbmwtYXpYZFk0Q0ZfSlBERXdCNUFhUDFLYTFLa3MwRQ?oc=5",
+    "source": "Trefis",
+    "publishedAt": "2026-12-30T10:15:10+00:00",
+    "score": -0.22,
+    "band": 2,
+    "biasLabel": "Lean Bearish"
+  },
+  {
+    "id": "58b74a733537161fa68a",
+    "title": "Broadcom Agreed To Lend Up To $15.7 Billion, Reportedly To Oracle. The Loan Isn’t The Real Risk",
+    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPUUM0YWVtUWZZRllaX0Y2TWJZb1RwQ05RbXI1dG1UZ0VzVDJJUmlxR2Vsa2pCWE03TTdLMG1vZWFKQmtwQi1vRmQyQVFOcE1ETmFhdjFkLWgtc0RSZE5XQ2VnenNLQ0JDRWlNUHE0cHA2TE82cm9OSnlOdjR3WEExTDJpaWFtSFlhaFVoUTBYYWstRjd4S3pkV055WExUNnVtYzkxUnlmb0JhUDNLUTRzZXlwSUdycC03VHVHNTNGSGhaQzl4OEpKbGNtTjNLZ2dYM1ZpTFhGT2trdlB2OVBsOVp5NA?oc=5",
+    "source": "Trefis",
+    "publishedAt": "2026-12-30T09:07:38+00:00",
+    "score": 0.3,
+    "band": 5,
+    "biasLabel": "Bullish"
+  },
+  {
+    "id": "29add6a4ffe761dbdc0a",
+    "title": "Broadcom Is The One AI Stock That Can Buck The Trend (NASDAQ:AVGO)",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdkJpMUIzUGNzNGJoZldZMU1ieDlLbEV5N2ptakJ1UWZYMnowYmdyY1A2TjA1S2lGSlcyTHQ0MUY1cy1NRHAyZllUTUpsQVFWNXFyS01nZExHUVAwbkdsdHhpSjFQTnFrbmtETHBvVU9wSl9tY1RBczhlN0U2cEZkaGp1SkhCdXhZNGMyUWRpZ1JxbHlrdldvLQ?oc=5",
+    "source": "Seeking Alpha",
+    "publishedAt": "2026-12-30T07:59:43+00:00",
+    "score": 0.0,
+    "band": 3,
+    "biasLabel": "Balanced"
+  },
+  {
+    "id": "2615b4a199bfd3991371",
+    "title": "NVDA Vs. AVGO — Strategist Picks Nvidia Over Broadcom Even As The Stocks ‘Work Well As A Pair’",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORFVIb3FVRTYzNjhSSWNHQW1OYzVBblpSMjhvZWtBUzBzdXBGTjBXRTVCRUtWY2pBU3diV2RXME5mX0VZdmx3Sk9RMUEzUkVEeWdOLVdkRldxWWI0bHRGT2Znb09CN0MxZGhPbXFIWXY5OG4tdmsyWm9DMzdVN2JVR0tjUUs0OUhMOUdDdEk5LWViUzRTb0VSUkZR?oc=5",
+    "source": "Yahoo Finance",
+    "publishedAt": "2026-12-30T03:24:00+00:00",
+    "score": 0.17,
+    "band": 4,
+    "biasLabel": "Lean Bullish"
+  },
+  {
+    "id": "3d46d6389c4fb1fa8a2f",
+    "title": "Erste Upgrades Broadcom Stock to Buy as Contracted Revenue Reaches $186 Billion",
+    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPaXRBZmRYUjhfUUpLcUY3N2x5endvdHpwVUZ0R0kxM0ExNHRRaVM5NDcxT3pHVlk5RVRaQWYyZUFobTNzb1gzOTRHY2IyVDlIbTJpUl9DSnJTWTZmTjhUZXVTelJKRWhvaHNDVDFock4wcjVBNzZYS0xoRndDYUhmUXJVOEpOX3dmUVVFNEhBVWF2NWhUaDd6Q29Wc2pxNnlSSDRkYjVDaWNfYUNsaGhhakhGZWZweFJaVHItZVBGRENrcWZtTEo0ekxSUVhmeGtKVHVmTA?oc=5",
+    "source": "TradingView",
+    "publishedAt": "2026-12-29T20:53:36+00:00",
+    "score": 0.58,
+    "band": 6,
+    "biasLabel": "Most Bullish"
+  },
+  {
+    "id": "951a1b5701b274e281d0",
+    "title": "Michael Burry Says Broadcom Is ‘A Natural Winner as Nvidia’s Reign Fades.’ Should You Follow Him Into AVGO Stock?",
+    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPd1hsMGtfRE5EaDBEc2RoWnZXVC1Iblo5TUVGTGlkWnk0dDhGMW5xdjlRaEtTQWplZ1lFRmxoUUVFNDJXM1VKdnl4dWRUaTkyRmdZN0lzaTdJOVZTaHpxTXZ2M25VLW1wVVg1RmtuWkF2MXZlMy04QnNaVG9EUnJSN29DczZabGh5ZnJ2ODREemRHX1FXU3hwR2pQblRtd0Q1bUpJVktJNlBXQlkzN2M4NVFnYjlqYTZpRTRUbUVhak9HTHo2N3lucXJ0NXhQTHh4T3FScVljaUN2NHFBZS01aDZFSDNTeWs?oc=5",
+    "source": "Barchart.com",
+    "publishedAt": "2026-12-29T20:50:53+00:00",
+    "score": 0.46,
+    "band": 5,
+    "biasLabel": "Bullish"
+  },
+  {
+    "id": "9a8b645271af797c1a6e",
+    "title": "Michael Burry’s New Broadcom (AVGO) Bet Could Be Timely",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOc29DZjdfZXZPM1lDSC1GYnU2dHFFWHc1aktWYWUtTjNZVk5YNmwxUFlORUdadnVYQ1hYeklZWXAzYnBiejRaLUVBdUZNOWNFdkU3VlNiZnF5ZHptRjdNbXVXdXYtd01iOHhaelhNQXIwbVNtNEI3VzVQVUpQMWR6dzFZMU1HXzkyRUZuOTdQUG9Sak9oVWpYLUV6Yw?oc=5",
+    "source": "Yahoo Finance",
+    "publishedAt": "2026-12-29T19:47:25+00:00",
+    "score": 0.0,
+    "band": 3,
+    "biasLabel": "Balanced"
+  },
+  {
+    "id": "1e8a62cc881d951f6d86",
+    "title": "Broadcom Stock Scored an Upgrade From Erste Group as AI Sales Explode",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVDV1cEt0WW5iOW9MR3hpV2RkVXBKb1pLZnBVY2tZSGx3aE9UclFha0p5SDdpMFBRUjdRdEhyZjZ0ZVBEdk1waHNQUjVwdmREOWZQbVV1SEgteDMyaUp4UWNSNzNWbURqakhPVV9jVGNZV2FNMU0tVi1NT0Q1UzJ4RU1GMEZNNWsweGttWkRjbWhHc1E1bXFaV2pfWjAzOG4xS1F1VnhJdzNaTXpnMGE0YklWVQ?oc=5",
+    "source": "Barchart.com",
+    "publishedAt": "2026-12-29T18:22:55+00:00",
+    "score": 0.46,
+    "band": 5,
+    "biasLabel": "Bullish"
+  },
+  {
+    "id": "45f39d70094742d09b36",
+    "title": "$10,000 in Nvidia Stock vs. $10,000 in Broadcom: Which Could Be Worth More by 2030?",
+    "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQZnl4R0k0QTBaSGpaMllWcTEtVzgyaGVtbHhZbW5YTWdBcHN4bkhmazdtb3pydE5WTVVOallXZ0ZxTHVWQ1BzSEx3R251UEpXekxGc3R4ZFZJSGMxNmpfdHV6UmprVzlnb0NkbHlvMFQ3MjRUZkhERldfbG1meVVELUs0eTVNejdlVjRXRzdXcExENklWUFRTLXpOZVRrSWswZzA1ZlpkVXJicEctaGZ0UHEtVlN1VHUzc3pjOE1vTjctUzMxRHNvXzE0SDg0Ukl1b0RZeWhYOUlVQVdJQkRvYXRULUJHRExPTGx6UlVEUHpCVW8?oc=5",
+    "source": "The Globe and Mail",
+    "publishedAt": "2026-12-29T18:11:37+00:00",
+    "score": 0.0,
+    "band": 3,
+    "biasLabel": "Balanced"
+  },
+  {
+    "id": "dd7696c293a976f47d3c",
+    "title": "Broadcom Stock Price Forecast — AVGO ($401.12) $448 Upside Target on $26B AI Chip Guide and $125B 2027 Goal",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNHNvX19pLVcxVlRydlZ2WVMtZTFDZWhtM1dwbW9JXzdwZTcwZTIwbWU1U2FJNHoxeU9XWEJoZVlpeEY4VnNsXzZJSHJIR3ZUQWUxUzhyV2ctUHZYTnJlLWVfRVFRY28zdzdBT3lJdGF6US1VV2Izc0FoX0h5YkE5ay1hSDlObWZzS2JOdjdnck5sRGF2YjN6bDBsWkRER3VwY3kyRFdCSTNybVU3N3haTTJJZm96SXRDYTZlOXpXYno0V0FhRHpucw?oc=5",
+    "source": "TradingNEWS",
+    "publishedAt": "2026-12-29T17:53:36+00:00",
+    "score": 0.32,
+    "band": 5,
+    "biasLabel": "Bullish"
+  },
+  {
+    "id": "6b9b263355a15fb4d1e9",
+    "title": "Broadcom CEO Hock Tan Sold $17 Million of Stock Last Week. The Shares Have Surged 29% in a Month. Should Investors Worry?",
+    "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPQm14blVfRjNMMGxwRnBMSjQ2dFd5V3h3cEhuRERsU0NQc0RmbFloMkZCbWZqNkRRZHQtRWc1MG4wX2h0eDd6T3lMalVwaHVvSnlQNHVqREktaGJNcVh4LUtEVmtxV1lqRDNERUJZZjcyRDVJUDkybjRwZWZrN0p5VGRqTWpxQ3pGUXEtaENMYnN0WExDWDlRMVpDSm8xeVl5S1lGaC1xZHByRVhPc19nOWtOUnF6Q3B0TGhSYVJ5MGwxMmIxTDRyM3NfNDZaaXNlWFRGRUQtMnY3MkRSU0J2OTgxRXRDRnRoMVVHN2w0UTY4dw?oc=5",
+    "source": "24/7 Wall St.",
+    "publishedAt": "2026-12-29T17:02:00+00:00",
+    "score": -0.17,
+    "band": 2,
+    "biasLabel": "Lean Bearish"
+  },
+  {
+    "id": "12ed15bfc1f16359947c",
+    "title": "Wall Street Analysts Think Broadcom Inc. (AVGO) Is a Good Investment: Is It?",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMDhOUDJreXhKcGFxUEE2dlIwSExUQXIzYUQ1VWhVVWhNMFZFM3JmdEtPRmVGaktmallqM1RSdlF6b3hpcnptc3F6SEYtMWhfVmpsN3JSdG83anZ3b0tFV1BtaDAtS3U2TmZjaFFSU01hdHpGaEZHaExVekcxWEpUdXh3Nmw0Q1hjc0ZwdWlXNzJHbXlJWTI2dTRzOFlTN0NyVHc?oc=5",
+    "source": "Yahoo Finance",
+    "publishedAt": "2026-12-29T13:30:03+00:00",
+    "score": 0.17,
+    "band": 4,
+    "biasLabel": "Lean Bullish"
+  },
+  {
+    "id": "97943cd0a3ff541b2636",
+    "title": "Here is What to Know Beyond Why Broadcom Inc. (AVGO) is a Trending Stock",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOaV9VWlBRZGtkX21mTUhuUTNKWmNIb0hNS0ZkLXpWUFdmRmwyWFBfaFQxT2RReUdONDVfanRvVVRUZXZTVzZDUFo0R01adnFIdnU5dlowR1dDTlVNMk4tNXFIOUZRRWhNQlNyRDdsRVpnSXI4TGJHQVJhbGxxcWVzY3F5ZFJNblZPNzNvSzJ0QWlwM0pVbi04UA?oc=5",
+    "source": "Yahoo Finance",
+    "publishedAt": "2026-12-29T13:00:05+00:00",
+    "score": 0.0,
+    "band": 3,
+    "biasLabel": "Balanced"
+  },
+  {
+    "id": "b7413d8a3e995d7b60ed",
+    "title": "What's Going On With Broadcom Stock Tuesday?",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOU3kyUm9CWDVmNDFuUFlPSEdKTEdoYmxlQ0oxYXNsdmROMlI5djZKOS1aekpvQUR1d05taUVjU0JCSWNKYXFCWGJlQ3QtR2xSc1YyVzJvWDhRWjNfUTJadGRSR2h5UnBncjZIQTJIZnM2S0pqek5KZ0R6YXY4QzM2ZGk1NHpHZ3E0dkxoV3pvY1p1akJseFRsOTdkV0RxOTJyMTFsVg?oc=5",
+    "source": "TradingView",
+    "publishedAt": "2026-12-29T10:00:15+00:00",
+    "score": 0.0,
+    "band": 3,
+    "biasLabel": "Balanced"
+  },
+  {
+    "id": "8f2d4addcc32e7a97009",
+    "title": "What's Going On With Broadcom Stock Tuesday? - Broadcom (NASDAQ:AVGO)",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMHhSRTR6VThid280Vk9rVFl6b2dLS3h5ZXBFc3VTSmN1cjBQZl9HY0tIcUpUcE9NSjRuc3VtUHJtTGFXZWIwZ3lUSVo0dmJHcTNvdTNINWRYbWdOUGtwb29iWTR0YS1OZFlYVlF6VWJOUUdUd3VJUkJYWEh6RjhmdHkwNzEwWjFIN0pBalo1dnd6eThKbml6ZTdWd0ZFTVk?oc=5",
+    "source": "Benzinga",
+    "publishedAt": "2026-12-29T10:00:15+00:00",
+    "score": 0.0,
+    "band": 3,
+    "biasLabel": "Balanced"
+  },
+  {
+    "id": "3325d28f684aa9e13803",
+    "title": "Broadcom CEO Hock Tan Delivers Bad News for Nvidia Stock Investors. Is It Time to Sell?",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUlQwM0o1YjBkUDFJMnhmLWV6QWE0c0hmNl83YXpHN3BFRWd1S0FCMU5BVjdXOW5zUzRhOFZ5U2h5a0lyeFlQRkNqbmhIOVV3ZUMtRHg4VnlRYTVzeDdtNW1NYUF6c2Rta1p0SU9XR2o4RUdyc0xxTjRoSzZTN3AteVEyb0FBcmoyZlYxaC1qR0ZJSEVQNkVxa0VzTQ?oc=5",
+    "source": "The Motley Fool",
+    "publishedAt": "2026-12-29T09:53:02+00:00",
+    "score": -0.17,
+    "band": 2,
+    "biasLabel": "Lean Bearish"
+  },
+  {
+    "id": "50886b944b3e33490920",
+    "title": "Dear Broadcom Stock Fans, Mark Your Calendars for January 1",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQc3MyeDl6VHRuN3BDamdaLS0wY3oyMmxRdlhVMVZSN29JWXpKOUZ5eFd1T193T1dLM1pfa2pUTHJVZHh3d0c1RTdUcVA3UjA3S196TG9jNkYxYm5vWnBiQXZrN096WUhXdEJLNERocGQwN25PXzBhYXgyRnhOVGYtQ3kzTTRvMVF5eFBKRjB6ZVY1LUlTdWhMbld3?oc=5",
+    "source": "Yahoo Finance",
+    "publishedAt": "2026-12-28T20:44:51+00:00",
+    "score": 0.0,
+    "band": 3,
+    "biasLabel": "Balanced"
+  },
+  {
+    "id": "dcd9abb7018407c8c11b",
+    "title": "Broadcom Stock Is Soaring. Here’s How High It Can Go in 2027.",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNYmhSV0k5ZU8zUVM2U0Y3eGFzUFE3Q3h0X0NGSmllMm1FcW1YeGhNMHRmbWZSTkgwU1ptc2NaNjE0SzlzcjF3enVaV1o3SkFpcWJCVjVweEJzZy1uX0I0QXNBbFBsdkxIc1h6UlowSTdoYTE3b2JHM2piSDFyMFNSNmtpbzhlYU1oNEFxU19IbFduU2JsYzNtUVN6Vm9QQQ?oc=5",
+    "source": "Yahoo Finance",
+    "publishedAt": "2026-12-28T19:17:02+00:00",
+    "score": 0.0,
+    "band": 3,
+    "biasLabel": "Balanced"
+  },
+  {
+    "id": "53574a306f94e3580bed",
+    "title": "Prediction: A $10,000 Investment in Broadcom Stock Will Be Worth This Much by Year-End 2027",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQM0VYbWV4VFZsNFhMTnAzbHBWZjktWXdEYi1qaTZYbUQxMmNoYWpxcHljRThIT1pGbGhsc3dnc3NEZm5WWXdxVDB6YXViVWhINW9TSG1XTUwwRVJvbjVqWmFwMFBzRXE3ZkxLVTlNUzJLbl8xZmItUDQ1bHVVdTZLR0REdTgzX2c4UjB1V2Jqc2dzeDZHY0ptUXdDcTIzcG1BWlBnZQ?oc=5",
+    "source": "Yahoo Finance",
+    "publishedAt": "2026-12-28T18:50:02+00:00",
+    "score": 0.17,
+    "band": 4,
+    "biasLabel": "Lean Bullish"
+  },
+  {
+    "id": "418e27f366fc1c8d0709",
+    "title": "Is Broadcom Stock a Buy Right Now?",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQkw0ZHJZaW80QlZneDlHbnVNUzdOenpoRmlTdktobVJlLXUwMmdxZHRKOV83S29mRTNINHhUSnhMT3d0SDVEZ0RCYWYzMHZ3M3dpbjkxeGRRQmJoS185c1ZVazU2blBSZ2ViZzZqTklGalFfVFdkelQyMlB3QnROQWdVblVkU0R3UlZBdHlWUDdpbklpUUwzTFROUl9TN2I0Zk5CX19UMFBLekZ1QkRseGg1UV9OOHYxbDBMRQ?oc=5",
+    "source": "The Globe and Mail",
+    "publishedAt": "2026-12-28T18:38:57+00:00",
+    "score": 0.17,
+    "band": 4,
+    "biasLabel": "Lean Bullish"
+  },
+  {
+    "id": "f9c24d2efd6453eb0f26",
+    "title": "Put $1,000 Into Broadcom in 2016 and the Dividends Alone Now Pay You More Than $150 a Year",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNa2JJQjdUN2FkbDFOVG4zSDBVYnlKR0VOb051LVpCRk4tYm1ENmh5Rm5LNmwweTJCbnZHa0prVW5vd1RvQ3NFLUUwb0VGcWNPMTVZMDZSQTgzd1JjQ3had3RDUHBKZWgzNnJ6V0pDbEVJMjdZZlEwdDh0RzVkQS1IWUdFN0M5Rlk0N09KR2RRXzZQUQ?oc=5",
+    "source": "Yahoo Finance",
+    "publishedAt": "2026-12-28T16:27:34+00:00",
+    "score": 0.17,
+    "band": 4,
+    "biasLabel": "Lean Bullish"
+  },
+  {
+    "id": "9a0d97d12549ebe8db63",
+    "title": "How Investors May Respond To Broadcom (AVGO) Raised AI Revenue Guidance",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNYjJGUW9pNkdCdGVyV1h5X2h6Y2JCSm5kZUZGTXpkTDEyalYwSHNmMHVCa0R5SDBldHhvNGdxcHRLWFJNU0xhYzd1U2hzaWR3cVp2Q19WdzA0clFuWjV3MlBERXRYbFdVNlJkQXNnVzQ5ZEVuY0RGb0Z0OFcyRDVOYVhtZWJmZC11cE1MT1g5dV9TcXJrWTJmM2FMVVhKOEF3?oc=5",
+    "source": "Yahoo Finance",
+    "publishedAt": "2026-12-28T15:09:25+00:00",
+    "score": 0.0,
+    "band": 3,
+    "biasLabel": "Balanced"
+  },
+  {
+    "id": "584b059f348584b34002",
+    "title": "‘A Weaker NVIDIA Is Good for Broadcom, and Makes Near-Term Hypergrowth More Likely,’ Says Michael Burry. Broadcom Has Soared 32% in a Month",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVmNUY1NaQlppbF9JWER0YzE0V1JrbkZEM2JUb1pDbWtiY2ZtRVVmYjdYeG1NWjJSbXdxNmIyWXRJMHBZVkFkTnVTUUU4YkkxMExzaHE3M1NFeDU4NjJ0QXhXdDlGM1ZfdGFUWFh2QjhQcTQ2ak03UkdWcTNsVnN4Vm41eEtoLVplTmRKVGMyWGVMRkQ0THgtZlNZSzJHUQ?oc=5",
+    "source": "Yahoo Finance",
+    "publishedAt": "2026-12-28T14:48:51+00:00",
+    "score": 0.0,
+    "band": 3,
+    "biasLabel": "Balanced"
+  },
+  {
+    "id": "69abf41da13a2fea98bc",
+    "title": "Not Nvidia. Not Broadcom. This Is the AI Chip Stock I Would Buy and Hold for the Next 10 Years",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPa2tJYzdoUlE2eTFhQUxXeXBmbjJFM1RGQzRDY1lQZ1NWbkxfWDRBdmtIbVVkTXdRVFZwUkVTWnppbFN4ZTQwR0ZCZUE5akJFaG9yV2hld0M0a1pQcE5MZTBrR0VHNi1CSG4tVmpnX05uRmVsakptVEpEdUxNMDhadE01Qzk4TTV0MXRqSFZrVnhEaUtjOXVvdXRRcmFjdFUwT1FxamNkbUE2TXM1bTJ5RU1Ic3NJMEpWeGM2a1QzTVVNQzFJR3NHbHNLd2owVGRC?oc=5",
+    "source": "The Motley Fool",
+    "publishedAt": "2026-12-28T14:00:02+00:00",
+    "score": 0.17,
+    "band": 4,
+    "biasLabel": "Lean Bullish"
+  },
+  {
+    "id": "214b7dba128bd0515818",
+    "title": "What's Going On With Broadcom Stock Monday?",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUEN4ckxNUVlrTVJwWlFmYWpod1NmQlJkMHpjY3RWem9VRWhYUmZhVUJBeG4tbEFWQTJ1RV9rQXRnV2E0NDd5eWlpWFdnN0Y0Y2lMNWJqa2p6Q0FEOV9WdWxPblFxUGZlZUNBeENOaVhJYXBCTnluOVNkSnN1YTl1WnVEV1dCcFBpaFdmUXc5V3UzUlQ0ck1zU1NIZmN1STg0YXFR?oc=5",
+    "source": "TradingView",
+    "publishedAt": "2026-12-28T13:58:35+00:00",
+    "score": 0.0,
+    "band": 3,
+    "biasLabel": "Balanced"
+  },
+  {
+    "id": "de7331c3cc86f4435ce3",
+    "title": "Is Broadcom Stock Still A Buy Right Now?",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNck52THhHVjBpYlgxZy01OVhpalF0cjJDdXJfcEw1b1dnYmhWbVhuZENnRDZRWjRNMWJnQUlxcVpwdmpGRU5hS1NMR1c3cEhoVXRWbWotQzBRNVpLNzdUdnUwNnMwVzEwXzRnX2FCNXlQcTdWOGUybEdxcnRWQWNhTG5HdEJVN0RSU25BTlJFcThYbHFQX0dIOF9YXzR2cW43MGc?oc=5",
+    "source": "Trefis",
+    "publishedAt": "2026-12-28T10:13:18+00:00",
+    "score": 0.17,
+    "band": 4,
+    "biasLabel": "Lean Bullish"
+  },
+  {
+    "id": "916725536a6370141aa1",
+    "title": "Broadcom Stock Is Headed for Another Winning Fourth Quarter. History Says What Tends to Happen After New Year's.",
+    "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPQW5vZW81RHpWUHBNSnJiWWVfbURlVzBFem1sTW0yQjl2RTNnTkZIT0lrSU9XVGdyZkZ4NHpUeV9xVFZRcDZsV0pCekFmWl94Y2xseUFzYVVRbTRIdVdSVXFLcUJPWS1EazRBaHNseDM5YXFnVlBpRlh2MHJmeGtoQWVzckdWM2h3SlhiZDdPT2tyYVVaTFY2VHdaMVh3NEY3Qk5CMWpqMklzNEtRcUJEQjZoZi1HLVZ6U1YtYW1acXRZNmJwLUF6UC1yeFhqZHp4aUJyQ0ZBR2dONWtHSDR6Mkx2XzBtQU1lQ1Ffc2pXZEZrUFVSTmZhM1VlLU52ZFRmaGx6WkNQY1pxLVFybF9hTXdPS2tEU0NGOHplWEgxc1ZCZXM?oc=5",
+    "source": "The Globe and Mail",
+    "publishedAt": "2026-12-28T09:44:03+00:00",
+    "score": 0.0,
+    "band": 3,
+    "biasLabel": "Balanced"
+  },
+  {
+    "id": "4eb1293f8f0c0e1636d9",
+    "title": "Broadcom Stock and 2 AI Chip Picks Riding The Next Hardware Buildout",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQeXR5Y0phbmpYQmlHUWFJRE5ORFhRck5vRWFrZG14RUFkT0tLajhxNjg5ZzZZRnkxNC1FUkh0Y2tHcFdtWkFSNkZHazZfSzdHR290QXlYanpDVlMxaXVRQkdsRlpoR2NlVFBhbk9zZUV2MWR3dUlhYVY4QXdYM053eTlqRllLQWtua25fa1ZCcVN1Zw?oc=5",
+    "source": "Yahoo Finance",
+    "publishedAt": "2026-12-27T15:08:37+00:00",
+    "score": 0.17,
+    "band": 4,
+    "biasLabel": "Lean Bullish"
+  },
+  {
+    "id": "2bf3d24807db8d8036f2",
+    "title": "Taiwan Semiconductor (TSMC) Makes Chips for Nvidia, AMD, Apple, and Broadcom. Here's Why That's a Superpower.",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZUpaVzFpNWZNRVFsSVFvMTRLMkVyeVBZa25VdU1SbEkwdTJveFR3ZHlNRGJadDJWbmJucGlEWUlMbzFlbDlsOGV6Und1azdrMlo5QXM0UEF2ekV3Y2hHZ2JnekstMFB1bWM1dFluTzNlMXZJb19OT1RJQW9samJEb1BQbWRoODFQSW12Q1NiWHlFSHVMb3JyWU4ydTQ5eUNsem0tTFhNOUVhNDF4aVlIWXo4dzJLZw?oc=5",
+    "source": "Nasdaq",
+    "publishedAt": "2026-12-26T20:35:00+00:00",
+    "score": 0.0,
+    "band": 3,
+    "biasLabel": "Balanced"
+  },
+  {
+    "id": "4cefc12774bc39ac5c8d",
+    "title": "Broadcom's Dividend Keeps Growing. Is It the Best AI Income Stock?",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVGRBdndrSnJ4SW9nLWhLUWRabUR4enNmZXdYSUVncThhbm5rbUJKOER6YUVSVURxNHVobkRYamsxUmkxcFFjRE9tcFhENmlObDlkYVVLeTZfa2VSRlNGMVJyUmFaQnVHV2tjWXFfQ2RheFY4a1NWZkFqQXJUeVYwTGZYSHJiUjdXeEhJMWI3bWY4NEhxZlUzWERObGpUemZzdjd6bw?oc=5",
+    "source": "Yahoo Finance",
+    "publishedAt": "2026-12-26T17:50:02+00:00",
+    "score": 0.76,
+    "band": 6,
+    "biasLabel": "Most Bullish"
+  },
+  {
+    "id": "093822ab2d1251311457",
+    "title": "If Anthropic and Broadcom Are Both Worth $2 Trillion, Alphabet Stock Is a Screaming Buy",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTHlOUk1pOGhZT3VQUE5JMEhRQm1ST0RjODNWWEh1cnNNSE1pZHFYaTJTTElGaXYwdDNVRmF1U0l5Rm9zT3NsdHp4cFkxN2ZQQ0NjN21YQXM4aVprNTRVYWNWdnY5NkpnMl9ZcW8ya2QtMmVKODl1Mzg0MVNibm1BcW53eFlYVU56OHZjQU1YNHNSRy1zOTM4c1VVTjdWWXdSejlCM2xQd3hmWEtOUk9MMElR?oc=5",
+    "source": "Nasdaq",
+    "publishedAt": "2026-12-26T12:50:00+00:00",
+    "score": 0.17,
+    "band": 4,
+    "biasLabel": "Lean Bullish"
+  },
+  {
+    "id": "e4731e25cd23f2efc84d",
+    "title": "Broadcom's Earnings Growth Is Spectacular, But How Much Is Already Priced In?",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZFFpRkdjRzFvR1ItTnhzelhhV25makR6eUNzU3VHeUtCWThVYWI1NENORTcwNWlYc245R21VU0p4V01uUlhRZkR3WFRERjNCdHlmQzB0QkFUbVFXZU5TZUF1b0YwNnV4eTRjLXAxSm1QZERoOWVDalFEams0SmNYSUs3OGMtdXJqUlctUDdjVkZ4V3FKcWZYOUpja1BvME1KTW9GVHBFMHNTRnlYZ3doSGtnQU40dw?oc=5",
+    "source": "Seeking Alpha",
+    "publishedAt": "2026-12-26T04:39:16+00:00",
+    "score": 0.32,
+    "band": 5,
+    "biasLabel": "Bullish"
+  },
+  {
+    "id": "b1a223e065afb33fb243",
+    "title": "2027 Is About to Be a Banner Year for Broadcom. The Time to Buy Is Now.",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOVEU1SnBMMGJwa3U3RGlDS2x4clA1QkgyMlpzSHRLNWRJWWxXdm96Sk1TTjJIVGhFQWZRajNTYVpSTnVHUi1DT3pEVk5lZGdTUjJvOVJ0SEpBaHFxM0IzOG4tVDRCTXVEc3NwdFEyRXVBM1ltNGswcVp2RUlYVmJRTzFTdW9Mdw?oc=5",
+    "source": "Nasdaq",
+    "publishedAt": "2026-12-26T04:20:00+00:00",
+    "score": 0.17,
+    "band": 4,
+    "biasLabel": "Lean Bullish"
+  },
+  {
+    "id": "ef1e118e2c1d94f91a02",
+    "title": "How Investors Are Reacting To Broadcom (AVGO) AI Chip Growth",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNM3lRQ0U4SFlrRWUzOU5KaGlDUG8tUHRiYkRuakRWNlhmLXd6eXhWNHh3emtUVl95QlhyT214ZFlybG5Jd2dPdXB1Z1JvQkx0Wm8zZDhYenlWZWhWQlJQdGR3T2Z0RzZ4UVVjcEhsWjhyNk9aV1pEMXVBSUp3WldZeUlreFd1Vm4zOU5zYlJ2S0dadjBqUy1iNmpQeGJYMWpo?oc=5",
+    "source": "Yahoo Finance",
+    "publishedAt": "2026-12-25T23:09:04+00:00",
+    "score": 0.32,
+    "band": 5,
+    "biasLabel": "Bullish"
+  },
+  {
+    "id": "4df9d29df10d3f355ca9",
+    "title": "Should AI Chip Growth Require Action From Broadcom (AVGO) Investors?",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSV96UUpUbXlGejhkVzNlbnR4STh0MFFuQ1NlWm9Land4akRTQVFYNXdqZ2g1ZTBIbG55bkhBc0IyNUladS1US2hBa1dfRUVTdjZSN3YwYThIMUduSkFDcEYtdk9GUUtybG9SQ1NEUXQzZThHVEtVV2NUXzNWdDVMSEVGbGl2OHFnWXZzX01VNDZjOFpSRmZUbA?oc=5",
+    "source": "Yahoo Finance",
+    "publishedAt": "2026-12-25T22:07:49+00:00",
+    "score": 0.32,
+    "band": 5,
+    "biasLabel": "Bullish"
+  },
+  {
+    "id": "3b1f42be36fc4480f254",
+    "title": "Buy Broadcom at $398: Why Michael Burry’s Value Math Matters More Than Today’s Multiple",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxONUJ2WG52cTFiMVZrZmhkZld6amlRUXE5LXVWQzJ0WWNnYzhudTBHVEhUSWlEcU91d3BXUzZNcFUtQ1FreXlwV0Q0REdmV3pBMDhfcm1DYXRWWmR3R1N6VE9XdTdDbUhKWXVsVmY4Skwxby1NamtUcUlnc3FBYm1PM2I2Z0pFMmR2a2Z2by1xaEw4Z2xfc2xWcXp3emQzM0pCOFhnX3laekhndjVtS2wzY05oVkxvcWdjYnRQcHVTOW90M1pia2c?oc=5",
+    "source": "24/7 Wall St.",
+    "publishedAt": "2026-12-25T17:29:00+00:00",
+    "score": 0.17,
+    "band": 4,
+    "biasLabel": "Lean Bullish"
+  },
+  {
+    "id": "718bf0a2171e19b8c9d2",
+    "title": "The Brutal Choice Between Intel and Broadcom: Burn $20B in Concrete or Print $45.3B in Cash",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQaXF5MGpIUm56aEs3R3JDRzRqYjZnTnVJYXBLTEtCWHVWejR5R3N0MlhvSFo1WW1mY2R0dkdVbEE3cXVNUkNabHUtWEZvMkNLYnY0S0Z3MnNLQ083WTdvTGdTQ1hYb1R6bDh1WDhlcmJTaWc5UWhKZHp3ZGZya21fYWhrRUxDMTdfM3E5bTM4LWUwNGtkdTFLbGhOYXlFeGhSRE1z?oc=5",
+    "source": "Yahoo Finance",
+    "publishedAt": "2026-12-25T13:49:31+00:00",
+    "score": 0.0,
+    "band": 3,
+    "biasLabel": "Balanced"
+  },
+  {
+    "id": "d16d311913af74fa9637",
+    "title": "Michael Burry Just Bought Broadcom Stock and Got Out of Nvidia. Here's What I Think About Broadcom.",
+    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPbjF5WXNTQ3JabGpIalVLaHpDVWtLWGh1VWVtT1UyMWpwQUZTVTR6Q1ZONnVja2xQaGFqSHNqNGQ4YUtTX1Q4dEFCNGFKbnZyekhnTHM1RWtSaGxvX3M3dWxONUN5Q0pIRi1jTVZBQ0I3aGdvR2psb09NVWh5Z1FjM0hhY19MdGROT2k3NGRnWWlzTWZuYlNZMkV5Um9ReFVocU1OZy1vRnVSZFRKdnJBTC1EODNrcnQ1ZEo4NG9fbmpmeFRUUU52SnFkWW1QdGEySnJnMHd6aw?oc=5",
+    "source": "The Motley Fool",
+    "publishedAt": "2026-12-25T06:11:02+00:00",
+    "score": 0.17,
+    "band": 4,
+    "biasLabel": "Lean Bullish"
+  },
+  {
+    "id": "17f0b0962be78dd2a342",
+    "title": "Not Nvidia. Not Broadcom. This Stock Gets Paid Either Way in the AI Chip War.",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNmcyUW9NOHRyOXgxeS1fdGRrWGhLczhEMHhqQVVSMy1nMjgtSHVldW4tRFdBT3ozU2oxdHkyT01yRXg1MS11ZEh5YWpncms4bGhhd0lBWDBCTkRTTUVaYUlzMWFGTmJVT24tNWNMSDIwTy1oVER4SVRINjZ0UXBOeDRVaTN4bi1CTmFhTGtsNGZGZ181aklxaw?oc=5",
+    "source": "Yahoo Finance",
+    "publishedAt": "2026-12-24T21:20:02+00:00",
+    "score": 0.0,
+    "band": 3,
+    "biasLabel": "Balanced"
+  },
+  {
+    "id": "bf129ee5c0e1838fe152",
+    "title": "Broadcom Seen As 'Winner' In AI Race With Nvidia",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNYXZTNmFMU0RxYk9hUzViNWFCUExNT01ZcFM0UHZ0OGNuUWJqSFl4dlYxM3lRcmJnc2R6M3QzTXRrQ3RmaGU3bzVTeUNxR19kbWh0Q2JBVXd5ckVHQUE5bkF0a0lBWWNWN1pkb0tva2FFSWZQdFVXSEN0d3BaTlZkb2JWRks2azdNRFQ0LTBxVl95ZVpfWmZiSg?oc=5",
+    "source": "Investor's Business Daily",
+    "publishedAt": "2026-12-24T18:11:00+00:00",
+    "score": 0.46,
+    "band": 5,
+    "biasLabel": "Bullish"
+  },
+  {
+    "id": "dd32e80262c8bc8f93a4",
+    "title": "JPMorgan Says Broadcom Is a Top Semiconductor Pick for 2027. What This Means for AVGO Stock",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRlRWakFnOUE0RWIzTlNtZjFibVBneThYMUM1enJGWWptdEtuNkZQSG9YZEsyUDhkZ21BaFZ5SnRzNHN4ZW5zQVpNV25uUlgySndnRi1ISHNFR0kzR3dtUHhaSlBBdG9uaWdLVFlTQnBrYzZKTEt2UUlsSGhDYVVsaDZBWUM1MUNFMjdJbnR4eUFEZ2I1LUE0bWsxMG93WmVYRHhhYTg4TQ?oc=5",
+    "source": "Yahoo Finance",
+    "publishedAt": "2026-12-24T17:42:48+00:00",
+    "score": 0.17,
+    "band": 4,
+    "biasLabel": "Lean Bullish"
+  },
+  {
+    "id": "d20a3ece23f3d5c27f65",
+    "title": "Not Nvidia. Not Broadcom. Here’s My Top AI Chip Stock to Buy Ahead of 2027",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQkFwdkQyQmtubWVXbzFaczlmbHRPQjlHejRqazJYNm1ocXViX0NweHBFd0ZGWmJEMzdOSzF3YlpYYnE1RDJwcUF6bGZMa1VVRVhJMHNmZ1ZNTkNCNDU3VjVEV054Wm5UdzVLZVE0MnVCRTI3WFpPc1hYSmhYZ1Bpbk9DTk9IMFNmeHJfZ3dNbUJ3QTVfdmd6ZFdndHplYmxxU2tzQ2VJcUo0Tk1hRllObXZiVkRHdw?oc=5",
+    "source": "The Motley Fool",
+    "publishedAt": "2026-12-24T16:00:02+00:00",
+    "score": 0.33,
+    "band": 5,
+    "biasLabel": "Bullish"
+  },
+  {
+    "id": "1554be0f467ee5adae73",
+    "title": "Morgan Stanley Cheers Broadcom’s Jalapeño Chip. AVGO Stock Has Spicy Potential.",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQYk5RMGZpVzVuUHZYQ0lLOTg1S2IxRFhXcmpjeWlOTjFzN3RhRk5Kb2V4YlFhdWRtdVYxOGNMMXV6Y0dFNGNjR0pwSUZGQ2NBa2JZR0FodnlYRlJPV2VSTW9sSmVKcnFOdG1WclU1S3ZsVFdBcmQ3MUVHdUkxMFVDQzJfbm9ncHJHdHJZRHRONVoySUVRR0tSdHI0NW1SN1hxWWtnVmdtM2dZUW1nMHFlQXJjT1FiYl96UW5RYg?oc=5",
+    "source": "Barchart.com",
+    "publishedAt": "2026-12-24T14:59:47+00:00",
+    "score": 0.17,
+    "band": 4,
+    "biasLabel": "Lean Bullish"
+  },
+  {
+    "id": "81a982b33d96b13364ad",
+    "title": "Michael Burry buys Broadcom, says it is ‘natural winner as Nvidia’s reign fades’",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQY1JJemJJSmQ2S3N5M0NjVXRJN1B2UlhPQ2Zvc2drUEJsQjFnblRVMHlQekJyMXNTSnpGUnA2dW8zdy1vZnVvY3Z0OXFyNi04OVRoQmFJVTRhSmRIaDNTUmhmNjZLVVNwbEdTalI0WkQweGQ1R29yUkFWMnN3N3BlWGtndkF5RUhKXzJXUmdfeE1CeUM3eXFfamg1clFJV1pSZ2t6d2g2bFlBOHI5eXZ3ZEh0TQ?oc=5",
+    "source": "CNBC",
+    "publishedAt": "2026-12-24T14:19:17+00:00",
+    "score": 0.58,
+    "band": 6,
+    "biasLabel": "Most Bullish"
+  },
+  {
+    "id": "e735b04da2009c0b23d8",
+    "title": "'Broadcom Is a Natural Winner as NVIDIA's Reign Fades,' Says Michael Burry. The Stock Is Up 28% in a Month. Here's What It Means for a 65-Year-Old With $150,000 in AVGO",
+    "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNcE5uUXg0a1hWTWl4N1pFMEd0U3prMUg4cVZac0g3XzVmVlRlYzNFYks3UWRmV244b0Y5R0hMZFBJaThpbXl5V1NPSTFtVXdwREJMekVxMlplT252RUdGYndSLXF4c2Npc3IzWXNYN2JUNVVNb3lzcWgxSElEMWtqam5RbjFkYWtXc1c2QUNibWhCb2ZkY1B3RksydGh3c1RMaDhOYkw4ZmEtWkdORXpnSnJUbVFCdFIzWFJ0VVFkVXVpeV9PYWY4N0J6MXN6THFvcWltVHE2UGZXOWxzTGx1c2w0WDRwQ1ppY21NUExZNUhHVExrVkEwTWJ4R0dYaWRLNmw5NWQ1bUU4ZVZTX1ZtcEZKekRVOXpMYkd1SDVlNVpqQ0ZvN1gyS3V3?oc=5",
+    "source": "24/7 Wall St.",
+    "publishedAt": "2026-12-24T14:08:00+00:00",
+    "score": 0.58,
+    "band": 6,
+    "biasLabel": "Most Bullish"
+  },
+  {
+    "id": "fb00d0da4c83ad37c7a9",
+    "title": "Michael Burry Bets on Broadcom After Exiting Nvidia",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcUpzZGt6ZWVEbkxWdUt2ME40cEUxTnlxaS1oc3Q1WDFPMzZ6UmJhaXluaXNPd1lwcmczbm1lMjlCUEk5Y2xfV1ZCMURUNFhGLUN1UUQ5MWFnZkFRc0J3ai01OHNUYWtBaUJaOU1IbmM2UDZSQVE4XzNpWWZuaUVtYUh0SjJmVEpiLTJVdk5XSnJvcWpEamthUWVfdDg0RzVtVGc?oc=5",
+    "source": "Yahoo Finance",
+    "publishedAt": "2026-12-24T11:40:59+00:00",
+    "score": 0.0,
+    "band": 3,
+    "biasLabel": "Balanced"
+  },
+  {
+    "id": "379a642b49fc6010e0c4",
+    "title": "Here's the Broadcom Stock Price I Expect in 2 Years",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONm9JdlVLS2RDeE52R1ZnZzNQTzhKN3dSZzZ1MU82WEg1REJLM1E3TENOV3Y3ekFmYWFIaWJNN2dINlhwUXd3cURoYV92elJuMEhmTkx3NVBYbjk3Wlo0S0pMeGVONzBPSXEwa3hFbHpOWXd1ZjBoQTNlT2Nuamx0cWRlYllhTnlpdWVsaW1IRXMxN1ZLLUNBd2FR?oc=5",
+    "source": "The Motley Fool",
+    "publishedAt": "2026-12-24T08:42:01+00:00",
+    "score": 0.0,
+    "band": 3,
+    "biasLabel": "Balanced"
+  },
+  {
+    "id": "e0f8ec88f3baaa46c63e",
+    "title": "Micron, Broadcom, CrowdStrike Insiders Cash Out Millions As AI Stocks Regain Momentum",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSHljOWZESG5SWUJ3NmQxckZoYndIYkh0ZW9uQldpSjJPXzlCd0k3V0ZKNUlzVnJZbXQ2RlBMWXp4d0t5UGdTUVVJbHoyUVJVdGhtR25Uel9ZMHdrdTY1MmlLTVNnT1p1UUUxR2lJYjBKeVNqRTZiZG5uLWYxNmh0M1hYYloyS09tOENKSTl3cTJjdjd2VFdXSWNva201T2xKcWV6VC1vSk55dw?oc=5",
+    "source": "Yahoo Finance",
+    "publishedAt": "2026-12-24T04:29:00+00:00",
+    "score": 0.17,
+    "band": 4,
+    "biasLabel": "Lean Bullish"
+  }
+]

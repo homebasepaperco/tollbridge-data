@@ -1,0 +1,75 @@
+{
+  "id": "aapl",
+  "company": "Apple",
+  "asOf": "2026-12-31",
+  "executives": [
+    {
+      "name": "John Ternus",
+      "role": "CEO",
+      "since": "2026-09-01",
+      "background": "Ternus joined Apple’s product design team in 2001, rose to lead hardware engineering and succeeded Cook in September.",
+      "strength": "He can coordinate silicon, industrial design and device launches across product lines.",
+      "concern": "His record as a hardware leader offers less evidence about managing services regulation and developer economics.",
+      "photo": null,
+      "pressCandidate": {
+        "src": "img/mgmt-aapl-ternus.webp",
+        "author": "Apple",
+        "license": null,
+        "source": "https://www.apple.com/newsroom/images/2026/04/tim-cook-to-become-apple-executive-chairman-john-ternus-to-become-apple-ceo/article/Apple-John-Ternus.zip",
+        "rights": "Company press download. Verify publication rights before use."
+      }
+    },
+    {
+      "name": "Kevan Parekh",
+      "role": "CFO",
+      "since": "2025-01",
+      "background": "After finance roles at Thomson Reuters and General Motors, he joined Apple and led financial planning before succeeding Luca Maestri.",
+      "strength": "His experience forecasting product demand is valuable when launch volumes change the mix of margins.",
+      "concern": "Buybacks can lift per-share results during slow growth. Returns on research spending are harder to judge.",
+      "photo": null,
+      "pressCandidate": null
+    },
+    {
+      "name": "Tim Cook",
+      "role": "Executive Chair",
+      "since": "2026-09-01",
+      "background": "Cook ran operations and then served as CEO from 2011 until handing the job to Ternus.",
+      "strength": "His supplier relationships and experience with governments give the new CEO continuity during trade negotiations.",
+      "concern": "The board must leave the new CEO room to revisit supply and product choices that Cook made.",
+      "photo": null,
+      "pressCandidate": null
+    },
+    {
+      "name": "Sabih Khan",
+      "role": "COO",
+      "since": "2025-07",
+      "background": "He joined from GE Plastics in 1995 and advanced through product operations to run the worldwide operations team.",
+      "strength": "Procurement and quality control experience matter when moving production between countries.",
+      "concern": "Parallel factories can reduce disruption risk while raising fixed costs and complicating quality checks.",
+      "photo": null,
+      "pressCandidate": null
+    }
+  ],
+  "sources": [
+    {
+      "title": "DEF 14A",
+      "date": "2026-01-08",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000130817926000008/aapl014016-def14a.htm"
+    },
+    {
+      "title": "Form 10-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm",
+      "date": "2026-11-03"
+    },
+    {
+      "title": "Form 8-K",
+      "date": "2026-04-20",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000114036126015711/ef20071035_8k.htm"
+    },
+    {
+      "title": "Form 8-K",
+      "date": "2026-09-01",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000114036126035325/ef20081427_8ka.htm"
+    }
+  ]
+}

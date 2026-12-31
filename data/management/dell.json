@@ -1,0 +1,64 @@
+{
+  "id": "dell",
+  "company": "Dell Technologies",
+  "asOf": "2026-12-31",
+  "executives": [
+    {
+      "name": "Michael Dell",
+      "role": "Chair and CEO",
+      "since": "2007",
+      "background": "The founder returned as CEO in 2007, led the take-private transaction and brought EMC into the business.",
+      "strength": "His experience combining enterprise sales and direct manufacturing supports large custom server orders.",
+      "concern": "Voting control limits outside influence over leverage and capital returns when hardware demand turns.",
+      "photo": null,
+      "pressCandidate": null
+    },
+    {
+      "name": "David Kennedy",
+      "role": "CFO",
+      "since": "2025-11-24",
+      "background": "He ran global sales operations and business finance, became interim CFO in September 2025 and won the permanent role in November.",
+      "strength": "He knows how payment terms and component purchases affect cash conversion on large orders.",
+      "concern": "A short record as group CFO leaves uncertainty about managing financing exposure during a server downturn.",
+      "photo": null,
+      "pressCandidate": null
+    },
+    {
+      "name": "Jeff Clarke",
+      "role": "Vice Chair and COO",
+      "since": "2023-08",
+      "background": "He led client solutions, served as COO and then co-COO, and resumed sole operating responsibility in 2023. He has been vice chair since 2017.",
+      "strength": "Control over purchasing and manufacturing helps him match scarce components to profitable orders.",
+      "concern": "Expanding server shipments can consume working capital even as the lower-margin mix depresses returns.",
+      "photo": null,
+      "pressCandidate": null
+    },
+    {
+      "name": "Bill Scannell",
+      "role": "President and Chief Customer Officer",
+      "since": "2026-01",
+      "background": "He moved from EMC into Dell’s sales organization and led global sales and customer operations before the current appointment.",
+      "strength": "Long enterprise relationships help him sell storage and support alongside servers.",
+      "concern": "Large buyers can source components directly and bargain away much of the value of an integrated sale.",
+      "photo": null,
+      "pressCandidate": null
+    }
+  ],
+  "sources": [
+    {
+      "title": "DEF 14A",
+      "date": "2026-05-15",
+      "url": "https://www.sec.gov/Archives/edgar/data/1571996/000119312526226734/d132444ddef14a.htm"
+    },
+    {
+      "title": "Form 10-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000008/dell-20260130.htm",
+      "date": "2026-03-16"
+    },
+    {
+      "title": "Form 8-K",
+      "date": "2025-11-25",
+      "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199625000120/dell-20250905.htm"
+    }
+  ]
+}

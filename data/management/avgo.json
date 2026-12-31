@@ -1,0 +1,64 @@
+{
+  "id": "avgo",
+  "company": "Broadcom",
+  "asOf": "2026-12-31",
+  "executives": [
+    {
+      "name": "Hock Tan",
+      "role": "President and CEO",
+      "since": "2006-03",
+      "background": "The former Integrated Circuit Systems CEO took charge of Avago and used acquisitions to build today’s Broadcom.",
+      "strength": "He has experience pruning product lines and concentrating research on franchises with repeat customers.",
+      "concern": "Cost reductions after software deals can improve cash flow before customer departures show up in renewals.",
+      "photo": null,
+      "pressCandidate": null
+    },
+    {
+      "name": "Amie Thuener",
+      "role": "CFO",
+      "since": "2026-06-12",
+      "background": "She worked in transaction services at PwC and became Alphabet’s controller and chief accounting officer before joining Broadcom.",
+      "strength": "Her experience with acquisitions and reporting is useful for reconciling adjusted profit with cash earnings.",
+      "concern": "She has a shorter record directing debt repayment and shareholder distributions across a chip cycle.",
+      "photo": null,
+      "pressCandidate": null
+    },
+    {
+      "name": "Henry Samueli",
+      "role": "Chair",
+      "since": "2018",
+      "background": "He co-founded the original Broadcom and served as chief technical officer after its combination with Avago.",
+      "strength": "His engineering background lets him challenge the feasibility of networking and custom silicon roadmaps.",
+      "concern": "A close identification with the chip business may leave the board more reliant on others to assess software customer retention.",
+      "photo": null,
+      "pressCandidate": null
+    },
+    {
+      "name": "Charlie Kawwas",
+      "role": "President, Semiconductor Solutions Group",
+      "since": "2022-07",
+      "background": "He moved from worldwide sales to chief sales officer and COO before taking the semiconductor division.",
+      "strength": "He can align engineering schedules with the design cycles of large cloud customers.",
+      "concern": "A few customers can dictate specifications and pricing, leaving little room to redeploy specialized designs.",
+      "photo": null,
+      "pressCandidate": null
+    }
+  ],
+  "sources": [
+    {
+      "title": "DEF 14A",
+      "date": "2026-03-02",
+      "url": "https://www.sec.gov/Archives/edgar/data/1730168/000119312526085691/d49254ddef14a.htm"
+    },
+    {
+      "title": "Form 10-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm",
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Form 8-K",
+      "date": "2026-04-02",
+      "url": "https://www.sec.gov/Archives/edgar/data/1730168/000119312526140574/d109450d8k.htm"
+    }
+  ]
+}

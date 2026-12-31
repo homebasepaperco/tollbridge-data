@@ -45,12 +45,12 @@
    "id": "cost",
    "name": "Costco Wholesale",
    "ticker": "COST",
-   "latestQuarter": "2026-09",
-   "revenue": 303.15,
-   "revYoY": 10.14,
-   "opMargin": 3.86,
-   "netMargin": 3.04,
-   "roe": 28.02,
+   "latestQuarter": "2026-12",
+   "revenue": 311.61,
+   "revYoY": 11.13,
+   "opMargin": 3.9,
+   "netMargin": 3.13,
+   "roe": 31.1,
    "pe": 43.85,
    "currency": [
     "Latest: fiscal year ended Aug 2026 (FY26 Q4), reported late Sep 2026",
@@ -58,7 +58,8 @@
    ],
    "researchSlug": null,
    "updatedAt": "2026-12-31",
-   "revenueUnit": "TTM revenue, $B"
+   "revenueUnit": "TTM revenue, $B",
+   "peAsOf": "2026-09"
   },
   {
    "id": "jpm",
@@ -137,12 +138,88 @@
    "revenueUnit": "TTM revenue, $B"
   },
   {
+   "id": "aapl",
+   "name": "Apple",
+   "ticker": "AAPL",
+   "latestQuarter": "2026-09",
+   "revenue": 478.83,
+   "revYoY": 15.06,
+   "opMargin": 33.01,
+   "netMargin": 27.6,
+   "roe": 127.61,
+   "pe": 37.08,
+   "currency": [
+    "Latest: fiscal year ended Sep 2026 (FY26 Q4), reported early Nov 2026",
+    "Next expected: FY27 Q1 results, late Jan 2027"
+   ],
+   "researchSlug": "aapl",
+   "updatedAt": "2026-12-31",
+   "revenueUnit": "TTM revenue, $B"
+  },
+  {
+   "id": "avgo",
+   "name": "Broadcom",
+   "ticker": "AVGO",
+   "latestQuarter": "2026-09",
+   "revenue": 106.53,
+   "revYoY": 66.74,
+   "opMargin": 51.39,
+   "netMargin": 42.68,
+   "roe": 47.89,
+   "pe": 37.72,
+   "currency": [
+    "Latest: fiscal year ended Nov 2026 (FY26 Q4), reported early Dec 2026",
+    "Next expected: FY27 Q1 results, early Mar 2027"
+   ],
+   "researchSlug": "avgo",
+   "updatedAt": "2026-12-31",
+   "revenueUnit": "TTM revenue, $B"
+  },
+  {
+   "id": "dell",
+   "name": "Dell Technologies",
+   "ticker": "DELL",
+   "latestQuarter": "2026-09",
+   "revenue": 179.13,
+   "revYoY": 72.09,
+   "opMargin": 10.93,
+   "netMargin": 8.65,
+   "roe": null,
+   "pe": 22.68,
+   "currency": [
+    "Latest: fiscal quarter ended Oct 2026 (FY27 Q3), reported late Nov 2026",
+    "Next expected: FY27 Q4 results, late Feb 2027"
+   ],
+   "researchSlug": "dell",
+   "updatedAt": "2026-12-31",
+   "revenueUnit": "TTM revenue, $B"
+  },
+  {
+   "id": "nflx",
+   "name": "Netflix",
+   "ticker": "NFLX",
+   "latestQuarter": "2026-09",
+   "revenue": 49.73,
+   "revYoY": 14.64,
+   "opMargin": 31.3,
+   "netMargin": 29.69,
+   "roe": 50.41,
+   "pe": 20.11,
+   "currency": [
+    "Latest: quarter ended Sep 2026 (Q3), reported mid-Oct 2026",
+    "Next expected: Q4 2026 results, mid-Jan 2027"
+   ],
+   "researchSlug": "nflx",
+   "updatedAt": "2026-12-31",
+   "revenueUnit": "TTM revenue, $B"
+  },
+  {
    "id": "sp500",
    "name": "S&P 500",
    "ticker": "SPX",
    "latestQuarter": "2026-09",
-   "revenue": 2100,
-   "revYoY": 2.83,
+   "revenue": 2042.16,
+   "revYoY": 4.61,
    "opMargin": 17,
    "netMargin": 11.5,
    "roe": 20,
