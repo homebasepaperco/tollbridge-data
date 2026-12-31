@@ -1,0 +1,526 @@
+{
+  "reportDate": "2026-09-30",
+  "filingDate": "2026-11-16",
+  "accessionNumber": "0001172661-26-005372",
+  "filingUrl": "https://www.sec.gov/Archives/edgar/data/1489933/000117266126005372/0001172661-26-005372-index.html",
+  "valueMultiplier": 1,
+  "id": "einhorn",
+  "previous": {
+    "reportDate": "2026-06-30",
+    "filingDate": "2026-08-14",
+    "accessionNumber": "0001172661-26-003786",
+    "filingUrl": "https://www.sec.gov/Archives/edgar/data/1489933/000117266126003786/0001172661-26-003786-index.html",
+    "valueMultiplier": 1
+  },
+  "totalValue": 3553265746,
+  "holdings": [
+    {
+      "cusip": "392709101",
+      "issuer": "GREEN BRICK PARTNERS INC",
+      "ticker": "GRBK",
+      "shares": 9467383,
+      "value": 625888690,
+      "weight": 17.614463278030318,
+      "status": "unchanged",
+      "shareChangePct": 0.0
+    },
+    {
+      "cusip": "343412102",
+      "issuer": "FLUOR CORP",
+      "ticker": "FLR",
+      "shares": 4607666,
+      "value": 220615048,
+      "weight": 6.208796745595285,
+      "status": "trimmed",
+      "shareChangePct": -1.096517306144352
+    },
+    {
+      "cusip": "218937100",
+      "issuer": "CORE NATURAL RESOURCES INC",
+      "ticker": "CNR",
+      "shares": 2255990,
+      "value": 193654182,
+      "weight": 5.450033739187713,
+      "status": "trimmed",
+      "shareChangePct": -1.1917484232655922
+    },
+    {
+      "cusip": "G9600F104",
+      "issuer": "VERSIGENT PLC",
+      "ticker": null,
+      "shares": 3220500,
+      "value": 144729270,
+      "weight": 4.073133853355195,
+      "status": "added",
+      "shareChangePct": 41.396357633339775
+    },
+    {
+      "cusip": "10922N103",
+      "issuer": "BRIGHTHOUSE FINL INC",
+      "ticker": "BHF",
+      "shares": 2842100,
+      "value": 141820790,
+      "weight": 3.9912801388314736,
+      "status": "unchanged",
+      "shareChangePct": 0.0
+    },
+    {
+      "cusip": "69331C108",
+      "issuer": "PG&E CORP",
+      "ticker": "PCG",
+      "shares": 10000000,
+      "value": 122500000,
+      "weight": 3.4475327418981063,
+      "status": "added",
+      "shareChangePct": 50.76470875575092
+    },
+    {
+      "cusip": "00404A109",
+      "issuer": "ACADIA HEALTHCARE COMPANY IN",
+      "ticker": null,
+      "shares": 4400641,
+      "value": 121017628,
+      "weight": 3.4058141622599596,
+      "status": "unchanged",
+      "shareChangePct": 0.0
+    },
+    {
+      "cusip": "15135B101",
+      "issuer": "CENTENE CORP DEL",
+      "ticker": "CNC",
+      "shares": 1651150,
+      "value": 102569438,
+      "weight": 2.886624455698676,
+      "status": "unchanged",
+      "shareChangePct": 0.0
+    },
+    {
+      "cusip": "Y2065G121",
+      "issuer": "DHT HOLDINGS INC",
+      "ticker": null,
+      "shares": 4281242,
+      "value": 96627632,
+      "weight": 2.7194034701394383,
+      "status": "trimmed",
+      "shareChangePct": -14.958882232357102
+    },
+    {
+      "cusip": "024061103",
+      "issuer": "DAUCH CORP",
+      "ticker": null,
+      "shares": 18411629,
+      "value": 96108704,
+      "weight": 2.7047992148685185,
+      "status": "added",
+      "shareChangePct": 48.53952818790387
+    },
+    {
+      "cusip": "388689101",
+      "issuer": "GRAPHIC PACKAGING HLDG CO",
+      "ticker": null,
+      "shares": 9953430,
+      "value": 90078542,
+      "weight": 2.535091615407704,
+      "status": "unchanged",
+      "shareChangePct": 0.0
+    },
+    {
+      "cusip": "707569109",
+      "issuer": "PENN ENTERTAINMENT INC",
+      "ticker": null,
+      "shares": 5923010,
+      "value": 86772097,
+      "weight": 2.4420379223727218,
+      "status": "added",
+      "shareChangePct": 1.0705991362172733
+    },
+    {
+      "cusip": "34964C106",
+      "issuer": "FORTUNE BRANDS INNOVATIONS I",
+      "ticker": null,
+      "shares": 2275255,
+      "value": 86573454,
+      "weight": 2.4364474877078335,
+      "status": "added",
+      "shareChangePct": 1.4889322553666016
+    },
+    {
+      "cusip": "156431108",
+      "issuer": "CENTURY ALUM CO",
+      "ticker": null,
+      "shares": 2270936,
+      "value": 81708278,
+      "weight": 2.2995262341968385,
+      "status": "new",
+      "shareChangePct": null
+    },
+    {
+      "cusip": "87162W100",
+      "issuer": "TD SYNNEX CORPORATION",
+      "ticker": null,
+      "shares": 313856,
+      "value": 80613914,
+      "weight": 2.268727411980066,
+      "status": "trimmed",
+      "shareChangePct": -17.63217703035361
+    },
+    {
+      "cusip": "227046109",
+      "issuer": "CROCS INC",
+      "ticker": "CROX",
+      "shares": 653800,
+      "value": 76697278,
+      "weight": 2.1585010377098883,
+      "status": "trimmed",
+      "shareChangePct": -2.292494844128284
+    },
+    {
+      "cusip": "92556V106",
+      "issuer": "VIATRIS INC",
+      "ticker": null,
+      "shares": 4294920,
+      "value": 76105982,
+      "weight": 2.141860120810677,
+      "status": "added",
+      "shareChangePct": 54.85727265843871
+    },
+    {
+      "cusip": "925283103",
+      "issuer": "VERSANT MEDIA GROUP INC",
+      "ticker": null,
+      "shares": 2275842,
+      "value": 72144191,
+      "weight": 2.030362943757148,
+      "status": "added",
+      "shareChangePct": 18.39949806781079
+    },
+    {
+      "cusip": "M8769Q102",
+      "issuer": "TEVA PHARMACEUTICAL INDS LTD",
+      "ticker": null,
+      "shares": 1817146,
+      "value": 71958981,
+      "weight": 2.0251505556826426,
+      "status": "new",
+      "shareChangePct": null
+    },
+    {
+      "cusip": "05603J108",
+      "issuer": "BKV CORP",
+      "ticker": null,
+      "shares": 3322043,
+      "value": 70892398,
+      "weight": 1.9951335776054844,
+      "status": "added",
+      "shareChangePct": 7.32980030518488
+    },
+    {
+      "cusip": "G1890L107",
+      "issuer": "CAPRI HOLDINGS LIMITED",
+      "ticker": null,
+      "shares": 4820118,
+      "value": 68060066,
+      "weight": 1.9154229057203762,
+      "status": "unchanged",
+      "shareChangePct": 0.0
+    },
+    {
+      "cusip": "20030N101",
+      "issuer": "COMCAST CORP NEW",
+      "ticker": null,
+      "shares": 2823060,
+      "value": 61429786,
+      "weight": 1.728826110716685,
+      "status": "added",
+      "shareChangePct": 109.77128505402072
+    },
+    {
+      "cusip": "806407102",
+      "issuer": "SCHEIN HENRY INC",
+      "ticker": null,
+      "shares": 718550,
+      "value": 60336644,
+      "weight": 1.6980616793979586,
+      "status": "unchanged",
+      "shareChangePct": 0.0
+    },
+    {
+      "cusip": "83601L102",
+      "issuer": "SOTERA HEALTH CO",
+      "ticker": null,
+      "shares": 3241725,
+      "value": 59939496,
+      "weight": 1.6868846938193516,
+      "status": "trimmed",
+      "shareChangePct": -21.612544024142096
+    },
+    {
+      "cusip": "N20944109",
+      "issuer": "CNH INDL N V",
+      "ticker": null,
+      "shares": 4188940,
+      "value": 53827880,
+      "weight": 1.5148847243017325,
+      "status": "unchanged",
+      "shareChangePct": 0.0
+    },
+    {
+      "cusip": "741623102",
+      "issuer": "PRIMO BRANDS CORPORATION",
+      "ticker": null,
+      "shares": 2823660,
+      "value": 53790723,
+      "weight": 1.5138390102275228,
+      "status": "unchanged",
+      "shareChangePct": 0.0
+    },
+    {
+      "cusip": "78440X887",
+      "issuer": "SL GREEN RLTY CORP",
+      "ticker": null,
+      "shares": 1063220,
+      "value": 52012722,
+      "weight": 1.4638005068591342,
+      "status": "new",
+      "shareChangePct": null
+    },
+    {
+      "cusip": "03674X106",
+      "issuer": "ANTERO RESOURCES CORP",
+      "ticker": null,
+      "shares": 1550800,
+      "value": 51781212,
+      "weight": 1.4572850921238132,
+      "status": "trimmed",
+      "shareChangePct": -1.4827143710216373
+    },
+    {
+      "cusip": "001026103",
+      "issuer": "ADI GLOBAL DISTR INC",
+      "ticker": null,
+      "shares": 2599954,
+      "value": 46591176,
+      "weight": 1.3112212632125488,
+      "status": "new",
+      "shareChangePct": null
+    },
+    {
+      "cusip": "G61188101",
+      "issuer": "LIBERTY GLOBAL LTD",
+      "ticker": null,
+      "shares": 4963322,
+      "value": 45315130,
+      "weight": 1.2753093418642378,
+      "status": "unchanged",
+      "shareChangePct": 0.0
+    },
+    {
+      "cusip": "G76279101",
+      "issuer": "ROIVANT SCIENCES LTD",
+      "ticker": null,
+      "shares": 1131747,
+      "value": 41387988,
+      "weight": 1.1647872959288645,
+      "status": "trimmed",
+      "shareChangePct": -47.42586993169874
+    },
+    {
+      "cusip": "243537107",
+      "issuer": "DECKERS OUTDOOR CORP",
+      "ticker": null,
+      "shares": 506398,
+      "value": 39569940,
+      "weight": 1.113621744856682,
+      "status": "unchanged",
+      "shareChangePct": 0.0
+    },
+    {
+      "cusip": "090572207",
+      "issuer": "BIO RAD LABS INC",
+      "ticker": null,
+      "shares": 103990,
+      "value": 39278063,
+      "weight": 1.105407414129278,
+      "status": "new",
+      "shareChangePct": null
+    },
+    {
+      "cusip": "693656100",
+      "issuer": "PVH CORPORATION",
+      "ticker": null,
+      "shares": 520800,
+      "value": 38565240,
+      "weight": 1.0853463477482328,
+      "status": "unchanged",
+      "shareChangePct": 0.0
+    },
+    {
+      "cusip": "78463V107",
+      "issuer": "SPDR GOLD TR",
+      "ticker": null,
+      "shares": 92281,
+      "value": 35144296,
+      "weight": 0.9890702951098665,
+      "status": "added",
+      "shareChangePct": 10.620826890111603
+    },
+    {
+      "cusip": "552953101",
+      "issuer": "MGM RESORTS INTERNATIONAL",
+      "ticker": null,
+      "shares": 1098270,
+      "value": 34101284,
+      "weight": 0.9597166786184981,
+      "status": "new",
+      "shareChangePct": null
+    },
+    {
+      "cusip": "831349105",
+      "issuer": "SLIDE INS HLDGS INC",
+      "ticker": null,
+      "shares": 1349304,
+      "value": 30102972,
+      "weight": 0.8471916865178932,
+      "status": "trimmed",
+      "shareChangePct": -20.0
+    },
+    {
+      "cusip": "501889208",
+      "issuer": "LKQ CORP",
+      "ticker": null,
+      "shares": 1204170,
+      "value": 27491201,
+      "weight": 0.7736882902987915,
+      "status": "new",
+      "shareChangePct": null
+    },
+    {
+      "cusip": "125523100",
+      "issuer": "THE CIGNA GROUP",
+      "ticker": null,
+      "shares": 88400,
+      "value": 24029772,
+      "weight": 0.6762728632681334,
+      "status": "unchanged",
+      "shareChangePct": 0.0
+    },
+    {
+      "cusip": "36315X101",
+      "issuer": "LAKEFRONT BIOTHERAPEUTICS NV",
+      "ticker": null,
+      "shares": 482746,
+      "value": 14313419,
+      "weight": 0.4028243318449506,
+      "status": "unchanged",
+      "shareChangePct": 0.0
+    },
+    {
+      "cusip": "22407B108",
+      "issuer": "COYA THERAPEUTICS INC",
+      "ticker": null,
+      "shares": 2335540,
+      "value": 11701056,
+      "weight": 0.32930427489619013,
+      "status": "unchanged",
+      "shareChangePct": 0.0
+    },
+    {
+      "cusip": "45258J102",
+      "issuer": "IMMUNOVANT INC",
+      "ticker": null,
+      "shares": 70140,
+      "value": 2369329,
+      "weight": 0.06668032084758121,
+      "status": "trimmed",
+      "shareChangePct": -25.0
+    },
+    {
+      "cusip": "76118Y104",
+      "issuer": "RESIDEO TECHNOLOGIES INC",
+      "ticker": null,
+      "shares": 103277,
+      "value": 1874477,
+      "weight": 0.052753639440285195,
+      "status": "trimmed",
+      "shareChangePct": -93.92341682405757
+    },
+    {
+      "cusip": "36269B105",
+      "issuer": "GAIN THERAPEUTICS INC",
+      "ticker": null,
+      "shares": 566130,
+      "value": 979405,
+      "weight": 0.027563516776152774,
+      "status": "unchanged",
+      "shareChangePct": 0.0
+    },
+    {
+      "cusip": "67080N101",
+      "issuer": "NUVATION BIO INC",
+      "ticker": null,
+      "shares": 34995,
+      "value": 195972,
+      "weight": 0.0055152643795531075,
+      "status": "unchanged",
+      "shareChangePct": 0.0
+    }
+  ],
+  "sold": [
+    {
+      "cusip": "881624209",
+      "issuer": "TEVA PHARMACEUTICAL INDS LTD",
+      "ticker": null,
+      "shares": 2886059,
+      "value": 97779679,
+      "weight": 2.5014925540225352
+    },
+    {
+      "cusip": "70450Y103",
+      "issuer": "PAYPAL HLDGS INC",
+      "ticker": null,
+      "shares": 1424320,
+      "value": 61502137,
+      "weight": 1.573406042394288
+    },
+    {
+      "cusip": "934423104",
+      "issuer": "WARNER BROS DISCOVERY INC",
+      "ticker": null,
+      "shares": 2246180,
+      "value": 59883158,
+      "weight": 1.5319877849911432
+    },
+    {
+      "cusip": "86384P109",
+      "issuer": "STUBHUB HLDGS INC",
+      "ticker": null,
+      "shares": 4233200,
+      "value": 54481284,
+      "weight": 1.393791917230441
+    },
+    {
+      "cusip": "84790A105",
+      "issuer": "SPECTRUM BRANDS HOLDINGS INC",
+      "ticker": null,
+      "shares": 561438,
+      "value": 48143309,
+      "weight": 1.2316478252041112
+    },
+    {
+      "cusip": "69932A204",
+      "issuer": "PARAMOUNT SKYDANCE CORP",
+      "ticker": null,
+      "shares": 3926080,
+      "value": 38711148,
+      "weight": 0.990345330134131
+    },
+    {
+      "cusip": "896945201",
+      "issuer": "TRIPADVISOR INC",
+      "ticker": null,
+      "shares": 2361973,
+      "value": 32382650,
+      "weight": 0.8284436877167274
+    }
+  ]
+}

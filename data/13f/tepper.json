@@ -1,0 +1,284 @@
+{
+  "reportDate": "2026-09-30",
+  "filingDate": "2026-11-16",
+  "accessionNumber": "0001656456-26-000004",
+  "filingUrl": "https://www.sec.gov/Archives/edgar/data/1656456/000165645626000004/0001656456-26-000004-index.html",
+  "valueMultiplier": 1,
+  "id": "tepper",
+  "previous": {
+    "reportDate": "2026-06-30",
+    "filingDate": "2026-08-14",
+    "accessionNumber": "0001656456-26-000003",
+    "filingUrl": "https://www.sec.gov/Archives/edgar/data/1656456/000165645626000003/0001656456-26-000003-index.html",
+    "valueMultiplier": 1
+  },
+  "totalValue": 7559628593,
+  "holdings": [
+    {
+      "cusip": "595112103",
+      "issuer": "MICRON TECHNOLOGY INC",
+      "ticker": "MU",
+      "shares": 1250000,
+      "value": 1331387500,
+      "weight": 17.611810998662378,
+      "status": "added",
+      "shareChangePct": 28.205128205128204
+    },
+    {
+      "cusip": "023135106",
+      "issuer": "AMAZON COM INC",
+      "ticker": "AMZN",
+      "shares": 4475000,
+      "value": 1114946250,
+      "weight": 14.748690842198364,
+      "status": "trimmed",
+      "shareChangePct": -10.5
+    },
+    {
+      "cusip": "874039100",
+      "issuer": "TAIWAN SEMICONDUCTOR MANUFAC",
+      "ticker": "TSM",
+      "shares": 1575000,
+      "value": 718499250,
+      "weight": 9.504425265882901,
+      "status": "trimmed",
+      "shareChangePct": -4.545454545454546
+    },
+    {
+      "cusip": "84615Q103",
+      "issuer": "SPACE EXPLORATION TECHN CORP",
+      "ticker": null,
+      "shares": 3883329,
+      "value": 556547062,
+      "weight": 7.362095308694751,
+      "status": "added",
+      "shareChangePct": 1625.924
+    },
+    {
+      "cusip": "90353T100",
+      "issuer": "UBER TECHNOLOGIES INC",
+      "ticker": "UBER",
+      "shares": 7315000,
+      "value": 501150650,
+      "weight": 6.6293025356305355,
+      "status": "trimmed",
+      "shareChangePct": -4.9267936310959435
+    },
+    {
+      "cusip": "67066G104",
+      "issuer": "NVIDIA CORPORATION",
+      "ticker": "NVDA",
+      "shares": 2000000,
+      "value": 456760000,
+      "weight": 6.042095777336822,
+      "status": "added",
+      "shareChangePct": 31.147540983606557
+    },
+    {
+      "cusip": "464286772",
+      "issuer": "ISHARES INC",
+      "ticker": null,
+      "shares": 2106149,
+      "value": 384961914,
+      "weight": 5.092338985495448,
+      "status": "trimmed",
+      "shareChangePct": -13.148494845360824
+    },
+    {
+      "cusip": "30303M102",
+      "issuer": "META PLATFORMS INC",
+      "ticker": "META",
+      "shares": 525000,
+      "value": 380719500,
+      "weight": 5.03621964116776,
+      "status": "trimmed",
+      "shareChangePct": -22.22222222222222
+    },
+    {
+      "cusip": "02079K107",
+      "issuer": "ALPHABET INC",
+      "ticker": "GOOG",
+      "shares": 1000000,
+      "value": 340740000,
+      "weight": 4.507364294530494,
+      "status": "trimmed",
+      "shareChangePct": -45.945945945945944
+    },
+    {
+      "cusip": "92840M102",
+      "issuer": "VISTRA CORP",
+      "ticker": "VST",
+      "shares": 2115272,
+      "value": 292647881,
+      "weight": 3.8711939005969627,
+      "status": "trimmed",
+      "shareChangePct": -4.514118356572014
+    },
+    {
+      "cusip": "512807306",
+      "issuer": "LAM RESEARCH CORP",
+      "ticker": "LRCX",
+      "shares": 625000,
+      "value": 205318750,
+      "weight": 2.715989912389602,
+      "status": "added",
+      "shareChangePct": 63.39869281045752
+    },
+    {
+      "cusip": "01609W102",
+      "issuer": "ALIBABA GROUP HLDG LTD",
+      "ticker": "BABA",
+      "shares": 1850000,
+      "value": 198949000,
+      "weight": 2.6317298204864334,
+      "status": "trimmed",
+      "shareChangePct": -7.5
+    },
+    {
+      "cusip": "68389X105",
+      "issuer": "ORACLE CORP",
+      "ticker": null,
+      "shares": 1253932,
+      "value": 172164864,
+      "weight": 2.2774249009987044,
+      "status": "new",
+      "shareChangePct": null
+    },
+    {
+      "cusip": "097023105",
+      "issuer": "BOEING CO",
+      "ticker": null,
+      "shares": 760000,
+      "value": 141398000,
+      "weight": 1.8704358059459496,
+      "status": "trimmed",
+      "shareChangePct": -5.0
+    },
+    {
+      "cusip": "629377508",
+      "issuer": "NRG ENERGY INC",
+      "ticker": null,
+      "shares": 1425000,
+      "value": 136301250,
+      "weight": 1.8030151656684703,
+      "status": "trimmed",
+      "shareChangePct": -19.03409090909091
+    },
+    {
+      "cusip": "N07059210",
+      "issuer": "ASML HLDG NV",
+      "ticker": null,
+      "shares": 65000,
+      "value": 117758550,
+      "weight": 1.5577293057629982,
+      "status": "added",
+      "shareChangePct": 30.0
+    },
+    {
+      "cusip": "038222105",
+      "issuer": "APPLIED MATLS INC",
+      "ticker": null,
+      "shares": 225000,
+      "value": 115060500,
+      "weight": 1.5220390603123377,
+      "status": "new",
+      "shareChangePct": null
+    },
+    {
+      "cusip": "21873S108",
+      "issuer": "COREWEAVE INC",
+      "ticker": null,
+      "shares": 1215000,
+      "value": 105850800,
+      "weight": 1.400211646614687,
+      "status": "added",
+      "shareChangePct": 12.682796536603824
+    },
+    {
+      "cusip": "056752108",
+      "issuer": "BAIDU INC",
+      "ticker": null,
+      "shares": 1100000,
+      "value": 95557000,
+      "weight": 1.2640435813008466,
+      "status": "trimmed",
+      "shareChangePct": -15.057915057915057
+    },
+    {
+      "cusip": "607828100",
+      "issuer": "MODINE MFG CO",
+      "ticker": null,
+      "shares": 282959,
+      "value": 52969925,
+      "weight": 0.7006948072693496,
+      "status": "new",
+      "shareChangePct": null
+    },
+    {
+      "cusip": "02376R102",
+      "issuer": "AMERICAN AIRLINES GROUP INC",
+      "ticker": null,
+      "shares": 3928435,
+      "value": 52523176,
+      "weight": 0.6947851386328021,
+      "status": "trimmed",
+      "shareChangePct": -47.620866666666664
+    },
+    {
+      "cusip": "69331C108",
+      "issuer": "PG&E CORP",
+      "ticker": "PCG",
+      "shares": 2525000,
+      "value": 30931250,
+      "weight": 0.40916361987203254,
+      "status": "new",
+      "shareChangePct": null
+    },
+    {
+      "cusip": "29273V100",
+      "issuer": "ENERGY TRANSFER L P",
+      "ticker": null,
+      "shares": 1497317,
+      "value": 29601957,
+      "weight": 0.39157951526098206,
+      "status": "trimmed",
+      "shareChangePct": -5.000111031802681
+    },
+    {
+      "cusip": "55336V100",
+      "issuer": "MPLX LP",
+      "ticker": null,
+      "shares": 477336,
+      "value": 26883564,
+      "weight": 0.3556201692883882,
+      "status": "trimmed",
+      "shareChangePct": -5.000199020817577
+    }
+  ],
+  "sold": [
+    {
+      "cusip": "007903107",
+      "issuer": "ADVANCED MICRO DEVICES INC",
+      "ticker": null,
+      "shares": 197500,
+      "value": 114729725,
+      "weight": 1.535614551329323
+    },
+    {
+      "cusip": "11135F101",
+      "issuer": "BROADCOM INC",
+      "ticker": null,
+      "shares": 150000,
+      "value": 56662500,
+      "weight": 0.758406415727901
+    },
+    {
+      "cusip": "747525103",
+      "issuer": "QUALCOMM INC",
+      "ticker": null,
+      "shares": 250000,
+      "value": 46197500,
+      "weight": 0.6183362963263129
+    }
+  ]
+}

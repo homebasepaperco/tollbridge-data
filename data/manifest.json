@@ -1,0 +1,162 @@
+{
+ "schema": 1,
+ "source": "scripts/refresh_financials.py",
+ "updatedAt": "2026-12-31",
+ "companies": [
+  {
+   "id": "googl",
+   "name": "Alphabet",
+   "ticker": "GOOGL",
+   "latestQuarter": "2026-09",
+   "revenue": 471.1,
+   "revYoY": 22.21,
+   "opMargin": 33.32,
+   "netMargin": 50.01,
+   "roe": 42.6,
+   "pe": 17.96,
+   "currency": [
+    "Latest: quarter ended Sep 2026 (Q3), reported late Oct 2026",
+    "Next expected: Q4 2026 results, early Feb 2027"
+   ],
+   "researchSlug": "googl",
+   "updatedAt": "2026-12-31",
+   "revenueUnit": "TTM revenue, $B"
+  },
+  {
+   "id": "amzn",
+   "name": "Amazon",
+   "ticker": "AMZN",
+   "latestQuarter": "2026-09",
+   "revenue": 797.46,
+   "revYoY": 15.35,
+   "opMargin": 13.09,
+   "netMargin": 16.89,
+   "roe": 26.7,
+   "pe": 20.14,
+   "currency": [
+    "Latest: quarter ended Sep 2026 (Q3), reported late Oct 2026",
+    "Next expected: Q4 2026 results, early Feb 2027"
+   ],
+   "researchSlug": "amzn",
+   "updatedAt": "2026-12-31",
+   "revenueUnit": "TTM revenue, $B"
+  },
+  {
+   "id": "cost",
+   "name": "Costco Wholesale",
+   "ticker": "COST",
+   "latestQuarter": "2026-09",
+   "revenue": 303.15,
+   "revYoY": 10.14,
+   "opMargin": 3.86,
+   "netMargin": 3.04,
+   "roe": 28.02,
+   "pe": 43.85,
+   "currency": [
+    "Latest: fiscal year ended Aug 2026 (FY26 Q4), reported late Sep 2026",
+    "Next expected: FY27 Q2 results, early Mar 2027"
+   ],
+   "researchSlug": null,
+   "updatedAt": "2026-12-31",
+   "revenueUnit": "TTM revenue, $B"
+  },
+  {
+   "id": "jpm",
+   "name": "JPMorgan Chase",
+   "ticker": "JPM",
+   "latestQuarter": "2026-09",
+   "revenue": 301.92,
+   "revYoY": 8.71,
+   "opMargin": 28.25,
+   "netMargin": 21.85,
+   "roe": 17.91,
+   "pe": 13.88,
+   "currency": [
+    "Latest: quarter ended Sep 2026 (Q3), reported mid-Oct 2026",
+    "Next expected: Q4 2026 results, mid-Jan 2027"
+   ],
+   "researchSlug": null,
+   "updatedAt": "2026-12-31",
+   "revenueUnit": "TTM revenue, $B"
+  },
+  {
+   "id": "meta",
+   "name": "Meta Platforms",
+   "ticker": "META",
+   "latestQuarter": "2026-09",
+   "revenue": 241.61,
+   "revYoY": 27.53,
+   "opMargin": 32.85,
+   "netMargin": 31.19,
+   "roe": 30.31,
+   "pe": 24.73,
+   "currency": [
+    "Latest: quarter ended Sep 2026 (Q3), reported late Oct 2026",
+    "Next expected: Q4 2026 results, late Jan 2027"
+   ],
+   "researchSlug": "meta",
+   "updatedAt": "2026-12-31",
+   "revenueUnit": "TTM revenue, $B"
+  },
+  {
+   "id": "msft",
+   "name": "Microsoft",
+   "ticker": "MSFT",
+   "latestQuarter": "2026-09",
+   "revenue": 346.41,
+   "revYoY": 17.9,
+   "opMargin": 47.1,
+   "netMargin": 41.17,
+   "roe": 33.2,
+   "pe": 26.78,
+   "currency": [
+    "Latest: fiscal quarter ended Sep 2026 (FY27 Q1), reported late Oct 2026",
+    "Next expected: FY27 Q2 results, late Jan 2027"
+   ],
+   "researchSlug": "msft",
+   "updatedAt": "2026-12-31",
+   "revenueUnit": "TTM revenue, $B"
+  },
+  {
+   "id": "nvda",
+   "name": "NVIDIA",
+   "ticker": "NVDA",
+   "latestQuarter": "2026-09",
+   "revenue": 361.81,
+   "revYoY": 93.34,
+   "opMargin": 66.08,
+   "netMargin": 62.54,
+   "roe": 106.68,
+   "pe": 24.53,
+   "currency": [
+    "Latest: fiscal quarter ended Oct 2026 (FY27 Q3), reported mid-Nov 2026",
+    "Next expected: FY27 Q4 results, late Feb 2027"
+   ],
+   "researchSlug": "nvda",
+   "updatedAt": "2026-12-31",
+   "revenueUnit": "TTM revenue, $B"
+  },
+  {
+   "id": "sp500",
+   "name": "S&P 500",
+   "ticker": "SPX",
+   "latestQuarter": "2026-09",
+   "revenue": 2100,
+   "revYoY": 2.83,
+   "opMargin": 17,
+   "netMargin": 11.5,
+   "roe": 20,
+   "pe": 25.89,
+   "currency": [
+    "Latest: index level at Sep 30 2026 and as-reported TTM EPS through Q3 2026; sales per share actual through Sep 2025",
+    "Next expected: S&amp;P publishes sales per share on a 2–3 quarter lag"
+   ],
+   "researchSlug": null,
+   "updatedAt": "2026-12-31",
+   "revenueUnit": "sales per share, $",
+   "indexLevel": 7651.54,
+   "salesPerShare": 2042.16,
+   "salesPerShareThrough": "2025-09"
+  }
+ ]
+}

@@ -1,0 +1,99 @@
+{
+  "reportDate": "2026-09-30",
+  "filingDate": "2026-11-16",
+  "accessionNumber": "0002043585-26-000030",
+  "filingUrl": "https://www.sec.gov/Archives/edgar/data/1709323/000204358526000030/0002043585-26-000030-index.html",
+  "valueMultiplier": 1,
+  "id": "li-lu",
+  "previous": {
+    "reportDate": "2026-06-30",
+    "filingDate": "2026-08-14",
+    "accessionNumber": "0002043585-26-000022",
+    "filingUrl": "https://www.sec.gov/Archives/edgar/data/1709323/000204358526000022/0002043585-26-000022-index.html",
+    "valueMultiplier": 1
+  },
+  "totalValue": 3781431260,
+  "holdings": [
+    {
+      "cusip": "722304102",
+      "issuer": "PDD HOLDINGS INC",
+      "ticker": "PDD",
+      "shares": 11761119,
+      "value": 916661615,
+      "weight": 24.241128609065342,
+      "status": "added",
+      "shareChangePct": 9.292713889698646
+    },
+    {
+      "cusip": "02079K305",
+      "issuer": "ALPHABET INC",
+      "ticker": "GOOGL",
+      "shares": 2543300,
+      "value": 875098664,
+      "weight": 23.1419958166845,
+      "status": "unchanged",
+      "shareChangePct": 0.0
+    },
+    {
+      "cusip": "02079K107",
+      "issuer": "ALPHABET INC",
+      "ticker": "GOOG",
+      "shares": 2451300,
+      "value": 835255962,
+      "weight": 22.08835503200447,
+      "status": "unchanged",
+      "shareChangePct": 0.0
+    },
+    {
+      "cusip": "084670702",
+      "issuer": "BERKSHIRE HATHAWAY INC DEL",
+      "ticker": "BRK.B",
+      "shares": 1108318,
+      "value": 551886948,
+      "weight": 14.59465768524905,
+      "status": "unchanged",
+      "shareChangePct": 0.0
+    },
+    {
+      "cusip": "27579R104",
+      "issuer": "EAST WEST BANCORP INC",
+      "ticker": "EWBC",
+      "shares": 2776351,
+      "value": 344073179,
+      "weight": 9.099019798127971,
+      "status": "unchanged",
+      "shareChangePct": 0.0
+    },
+    {
+      "cusip": "88034P109",
+      "issuer": "TENCENT MUSIC ENTERTAINM",
+      "ticker": "TME",
+      "shares": 14824464,
+      "value": 117558000,
+      "weight": 3.108822874648791,
+      "status": "added",
+      "shareChangePct": 124.92539641405126
+    },
+    {
+      "cusip": "227046109",
+      "issuer": "CROCS INC",
+      "ticker": "CROX",
+      "shares": 887093,
+      "value": 104064880,
+      "weight": 2.751997136660895,
+      "status": "unchanged",
+      "shareChangePct": 0.0
+    },
+    {
+      "cusip": "037833100",
+      "issuer": "APPLE INC",
+      "ticker": "AAPL",
+      "shares": 110600,
+      "value": 36832012,
+      "weight": 0.9740230475589817,
+      "status": "unchanged",
+      "shareChangePct": 0.0
+    }
+  ],
+  "sold": []
+}

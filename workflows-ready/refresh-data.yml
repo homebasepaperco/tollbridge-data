@@ -1,0 +1,118 @@
+name: Refresh Tollbridge Data
+
+on:
+  schedule:
+    # Weekdays at 12:00 UTC (6:00 AM CT); cadence gate restricts each script to its schedule
+    - cron: '0 12 * * 1-5'
+  workflow_dispatch:
+    inputs:
+      run_financials:
+        description: 'Run SEC EDGAR financials refresh'
+        type: boolean
+        default: true
+      run_news:
+        description: 'Run news RSS + sentiment refresh'
+        type: boolean
+        default: true
+      run_13f:
+        description: 'Run SEC 13F-HR refresh'
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: tollbridge-data-refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install minimal dependencies
+        run: pip install --no-cache-dir requests lxml
+
+      - name: Evaluate schedule cadence
+        id: cadence
+        shell: python3 {0}
+        run: |
+          import datetime, os
+
+          event = os.environ.get("GITHUB_EVENT_NAME", "")
+          now = datetime.datetime.now(datetime.timezone.utc)
+          dow = now.isoweekday()  # 1=Mon .. 5=Fri
+          md = (now.month, now.day)
+
+          def in_window(start, end):
+              return start <= md <= end
+
+          # Financials: Mondays year-round + weekdays during earnings windows (incl. NVDA & COST off-cycle)
+          earnings_windows = [
+              ((1, 20), (3, 5)),    # Q4 + NVDA Q4 + COST Q2
+              ((4, 20), (6, 5)),    # Q1 + NVDA Q1 + COST Q3
+              ((7, 20), (8, 31)),   # Q2 + NVDA Q2
+              ((9, 20), (10, 5)),   # COST Q4
+              ((10, 20), (11, 30)), # Q3 + NVDA Q3
+              ((12, 10), (12, 20)), # COST Q1
+          ]
+          run_fin = (dow == 1) or any(in_window(a, b) for a, b in earnings_windows)
+
+          # 13F: Mondays year-round + weekdays around the 45-day SEC filing deadlines
+          filing_windows = [
+              ((2, 8), (2, 20)),
+              ((5, 8), (5, 20)),
+              ((8, 8), (8, 20)),
+              ((11, 8), (11, 20)),
+          ]
+          run_13f = (dow == 1) or any(in_window(a, b) for a, b in filing_windows)
+
+          # News: Monday / Wednesday / Friday
+          run_news = dow in (1, 3, 5)
+
+          if event == "workflow_dispatch":
+              run_fin = os.environ.get("INPUT_FIN", "true") == "true"
+              run_news = os.environ.get("INPUT_NEWS", "true") == "true"
+              run_13f = os.environ.get("INPUT_13F", "true") == "true"
+
+          with open(os.environ["GITHUB_OUTPUT"], "a") as f:
+              f.write(f"financials={'true' if run_fin else 'false'}\n")
+              f.write(f"news={'true' if run_news else 'false'}\n")
+              f.write(f"f13={'true' if run_13f else 'false'}\n")
+          print(f"Date={now.date()} dow={dow} event={event} -> financials={run_fin}, news={run_news}, 13f={run_13f}")
+        env:
+          INPUT_FIN: ${{ inputs.run_financials }}
+          INPUT_NEWS: ${{ inputs.run_news }}
+          INPUT_13F: ${{ inputs.run_13f }}
+
+      - name: Refresh financials (SEC EDGAR + Yahoo Finance)
+        if: steps.cadence.outputs.financials == 'true'
+        run: python3 scripts/refresh_financials.py
+
+      - name: Refresh news & sentiment (RSS + deterministic lexicon)
+        if: steps.cadence.outputs.news == 'true'
+        run: python3 scripts/refresh_news.py
+
+      - name: Refresh 13F-HR holdings (SEC EDGAR)
+        if: steps.cadence.outputs.f13 == 'true'
+        run: python3 scripts/refresh_13f.py
+
+      - name: Commit and push updated data
+        run: |
+          git config user.name "tollbridge-data-bot"
+          git config user.email "raheim@arnonriverpartners.com"
+          git add data/
+          if git diff --cached --quiet; then
+            echo "No data changes to commit."
+          else
+            git commit -m "chore(data): scheduled refresh $(date -u +'%Y-%m-%d')"
+            git push
+          fi

@@ -1,0 +1,416 @@
+[
+  {
+    "id": "klarman",
+    "name": "Seth Klarman",
+    "fund": "Baupost Group",
+    "cik": "0001061768",
+    "style": "Deep value",
+    "hq": "Boston, MA",
+    "founded": 1982,
+    "bio": "Klarman built Baupost around buying assets at a discount and holding cash when opportunities are scarce. He invests alongside clients.",
+    "reportDate": "2026-09-30",
+    "filingDate": "2026-11-13",
+    "accessionNumber": "0001061768-26-000015",
+    "totalValue": 5045853000,
+    "top": [
+      {
+        "cusip": "023135106",
+        "issuer": "AMAZON COM INC",
+        "ticker": "AMZN",
+        "shares": 3743854,
+        "value": 932781000,
+        "weight": 18.486091449750916,
+        "status": "unchanged",
+        "shareChangePct": 0.0
+      },
+      {
+        "cusip": "036752103",
+        "issuer": "ELEVANCE HEALTH INC FORMERLY",
+        "ticker": "ELV",
+        "shares": 1275154,
+        "value": 495805000,
+        "weight": 9.825989778140585,
+        "status": "unchanged",
+        "shareChangePct": 0.0
+      },
+      {
+        "cusip": "76131D103",
+        "issuer": "RESTAURANT BRANDS INTL INC",
+        "ticker": "QSR",
+        "shares": 6753112,
+        "value": 480104000,
+        "weight": 9.514823360886654,
+        "status": "unchanged",
+        "shareChangePct": 0.0
+      }
+    ]
+  },
+  {
+    "id": "einhorn",
+    "name": "David Einhorn",
+    "fund": "Greenlight Capital",
+    "cik": "0001489933",
+    "style": "Long/short value",
+    "hq": "New York, NY",
+    "founded": 1996,
+    "bio": "Einhorn built Greenlight through fundamental research on both sides of the market. DME Capital Management reports the long portfolio.",
+    "reportDate": "2026-09-30",
+    "filingDate": "2026-11-16",
+    "accessionNumber": "0001172661-26-005372",
+    "totalValue": 3553265746,
+    "top": [
+      {
+        "cusip": "392709101",
+        "issuer": "GREEN BRICK PARTNERS INC",
+        "ticker": "GRBK",
+        "shares": 9467383,
+        "value": 625888690,
+        "weight": 17.614463278030318,
+        "status": "unchanged",
+        "shareChangePct": 0.0
+      },
+      {
+        "cusip": "343412102",
+        "issuer": "FLUOR CORP",
+        "ticker": "FLR",
+        "shares": 4607666,
+        "value": 220615048,
+        "weight": 6.208796745595285,
+        "status": "trimmed",
+        "shareChangePct": -1.096517306144352
+      },
+      {
+        "cusip": "218937100",
+        "issuer": "CORE NATURAL RESOURCES INC",
+        "ticker": "CNR",
+        "shares": 2255990,
+        "value": 193654182,
+        "weight": 5.450033739187713,
+        "status": "trimmed",
+        "shareChangePct": -1.1917484232655922
+      }
+    ]
+  },
+  {
+    "id": "ackman",
+    "name": "Bill Ackman",
+    "fund": "Pershing Square Capital Management",
+    "cik": "0002026053",
+    "style": "Concentrated activism",
+    "hq": "New York, NY",
+    "founded": 2004,
+    "bio": "Ackman invests alongside shareholders in a small number of businesses where he sees room for operating improvements. Pershing Square Inc. reports the combined holdings.",
+    "reportDate": "2026-09-30",
+    "filingDate": "2026-11-16",
+    "accessionNumber": "0001172661-26-005427",
+    "totalValue": 30796550126,
+    "top": [
+      {
+        "cusip": "71531U102",
+        "issuer": "PERSHING SQUARE INC",
+        "ticker": "PS",
+        "shares": 184289699,
+        "value": 10309165762,
+        "weight": 33.47506691438299,
+        "status": "new",
+        "shareChangePct": null
+      },
+      {
+        "cusip": "90353T100",
+        "issuer": "UBER TECHNOLOGIES INC",
+        "ticker": "UBER",
+        "shares": 34268279,
+        "value": 2347719794,
+        "weight": 7.623320743377476,
+        "status": "trimmed",
+        "shareChangePct": -0.1687369997261567
+      },
+      {
+        "cusip": "023135106",
+        "issuer": "AMAZON COM INC",
+        "ticker": "AMZN",
+        "shares": 8505779,
+        "value": 2119214838,
+        "weight": 6.881338426965078,
+        "status": "trimmed",
+        "shareChangePct": -0.6781757332005894
+      }
+    ]
+  },
+  {
+    "id": "loeb",
+    "name": "Dan Loeb",
+    "fund": "Third Point",
+    "cik": "0001040273",
+    "style": "Event-driven investing",
+    "hq": "New York, NY",
+    "founded": 1995,
+    "bio": "Loeb founded Third Point to invest around corporate change. His campaigns have targeted board composition, capital allocation and restructurings.",
+    "reportDate": "2026-09-30",
+    "filingDate": "2026-11-16",
+    "accessionNumber": "0001040273-26-000004",
+    "totalValue": 4519306282,
+    "top": [
+      {
+        "cusip": "30303M102",
+        "issuer": "META PLATFORMS INC",
+        "ticker": "META",
+        "shares": 655000,
+        "value": 474992900,
+        "weight": 10.51030557260204,
+        "status": "new",
+        "shareChangePct": null
+      },
+      {
+        "cusip": "91529Y106",
+        "issuer": "UNUM GROUP",
+        "ticker": "UNM",
+        "shares": 5000000,
+        "value": 438650000,
+        "weight": 9.70613569049534,
+        "status": "new",
+        "shareChangePct": null
+      },
+      {
+        "cusip": "67066G104",
+        "issuer": "NVIDIA CORPORATION",
+        "ticker": "NVDA",
+        "shares": 1500000,
+        "value": 342570000,
+        "weight": 7.580145682190787,
+        "status": "new",
+        "shareChangePct": null
+      }
+    ]
+  },
+  {
+    "id": "druckenmiller",
+    "name": "Stanley Druckenmiller",
+    "fund": "Duquesne Family Office",
+    "cik": "0001536411",
+    "style": "Global macro",
+    "hq": "New York, NY",
+    "founded": 2010,
+    "bio": "After three decades at Duquesne Capital, Druckenmiller returned outside money. His family office invests his family’s capital across asset classes.",
+    "reportDate": "2026-09-30",
+    "filingDate": "2026-11-16",
+    "accessionNumber": "0001536411-26-000011",
+    "totalValue": 4148873000,
+    "top": [
+      {
+        "cusip": "632307104",
+        "issuer": "Natera Inc",
+        "ticker": "NTRA",
+        "shares": 3160666,
+        "value": 1306335000,
+        "weight": 31.486502479106978,
+        "status": "trimmed",
+        "shareChangePct": -0.8046935856129324
+      },
+      {
+        "cusip": "G7997R103",
+        "issuer": "Seagate Technology Hldngs Pl",
+        "ticker": "STX",
+        "shares": 341790,
+        "value": 315247000,
+        "weight": 7.598376715797278,
+        "status": "added",
+        "shareChangePct": 180.15573770491804
+      },
+      {
+        "cusip": "023135106",
+        "issuer": "Amazon Com Inc",
+        "ticker": "AMZN",
+        "shares": 772600,
+        "value": 192493000,
+        "weight": 4.639645513371945,
+        "status": "added",
+        "shareChangePct": 42.651403249630725
+      }
+    ]
+  },
+  {
+    "id": "li-lu",
+    "name": "Li Lu",
+    "fund": "Himalaya Capital Management",
+    "cik": "0001709323",
+    "style": "Long-term value",
+    "hq": "Seattle, WA",
+    "founded": 1997,
+    "bio": "Li built Himalaya around concentrated ownership of durable businesses. His partnership has managed capital for Charlie Munger’s family.",
+    "reportDate": "2026-09-30",
+    "filingDate": "2026-11-16",
+    "accessionNumber": "0002043585-26-000030",
+    "totalValue": 3781431260,
+    "top": [
+      {
+        "cusip": "722304102",
+        "issuer": "PDD HOLDINGS INC",
+        "ticker": "PDD",
+        "shares": 11761119,
+        "value": 916661615,
+        "weight": 24.241128609065342,
+        "status": "added",
+        "shareChangePct": 9.292713889698646
+      },
+      {
+        "cusip": "02079K305",
+        "issuer": "ALPHABET INC",
+        "ticker": "GOOGL",
+        "shares": 2543300,
+        "value": 875098664,
+        "weight": 23.1419958166845,
+        "status": "unchanged",
+        "shareChangePct": 0.0
+      },
+      {
+        "cusip": "02079K107",
+        "issuer": "ALPHABET INC",
+        "ticker": "GOOG",
+        "shares": 2451300,
+        "value": 835255962,
+        "weight": 22.08835503200447,
+        "status": "unchanged",
+        "shareChangePct": 0.0
+      }
+    ]
+  },
+  {
+    "id": "akre",
+    "name": "Chuck Akre",
+    "fund": "Akre Capital Management",
+    "cik": "0001112520",
+    "style": "Quality compounders",
+    "hq": "Middleburg, VA",
+    "founded": 1989,
+    "bio": "Akre built the firm around businesses able to reinvest at high returns. The portfolio reflects the firm’s continuing strategy after his retirement from fund management.",
+    "reportDate": "2026-09-30",
+    "filingDate": "2026-11-13",
+    "accessionNumber": "0001112520-26-000022",
+    "totalValue": 4401918808,
+    "top": [
+      {
+        "cusip": "57636Q104",
+        "issuer": "MASTERCARD INCORPORATED",
+        "ticker": "MA",
+        "shares": 1759235,
+        "value": 970165325,
+        "weight": 22.03960062227481,
+        "status": "trimmed",
+        "shareChangePct": -11.5920551021003
+      },
+      {
+        "cusip": "615369105",
+        "issuer": "MOODYS CORP",
+        "ticker": "MCO",
+        "shares": 1018916,
+        "value": 462720323,
+        "weight": 10.511786863470926,
+        "status": "trimmed",
+        "shareChangePct": -11.92651351507875
+      },
+      {
+        "cusip": "48251W104",
+        "issuer": "KKR & CO L P DEL",
+        "ticker": "KKR",
+        "shares": 4309991,
+        "value": 393502138,
+        "weight": 8.939332031405337,
+        "status": "trimmed",
+        "shareChangePct": -13.479813051768087
+      }
+    ]
+  },
+  {
+    "id": "gayner",
+    "name": "Tom Gayner",
+    "fund": "Markel Group",
+    "cik": "0001096343",
+    "style": "Insurance capital",
+    "hq": "Glen Allen, VA",
+    "founded": 1930,
+    "bio": "Gayner helped build Markel’s equity portfolio by reinvesting insurance capital over decades. The filing covers Markel’s corporate holdings.",
+    "reportDate": "2026-09-30",
+    "filingDate": "2026-10-30",
+    "accessionNumber": "0001096343-26-000085",
+    "totalValue": 12839103847,
+    "top": [
+      {
+        "cusip": "02079K107",
+        "issuer": "ALPHABET INC",
+        "ticker": "GOOG",
+        "shares": 2749860,
+        "value": 936987297,
+        "weight": 7.29791820492937,
+        "status": "unchanged",
+        "shareChangePct": 0.0
+      },
+      {
+        "cusip": "084670108",
+        "issuer": "BERKSHIRE HATHAWAY INC DEL",
+        "ticker": "BRK.A",
+        "shares": 1114,
+        "value": 832163570,
+        "weight": 6.481477055693761,
+        "status": "unchanged",
+        "shareChangePct": 0.0
+      },
+      {
+        "cusip": "084670702",
+        "issuer": "BERKSHIRE HATHAWAY INC DEL",
+        "ticker": "BRK.B",
+        "shares": 1531971,
+        "value": 762844961,
+        "weight": 5.941574817764615,
+        "status": "unchanged",
+        "shareChangePct": 0.0
+      }
+    ]
+  },
+  {
+    "id": "tepper",
+    "name": "David Tepper",
+    "fund": "Appaloosa Management",
+    "cik": "0001656456",
+    "style": "Distressed and opportunistic",
+    "hq": "Miami Beach, FL",
+    "founded": 1993,
+    "bio": "Tepper built Appaloosa investing in distressed debt and out-of-favor equities. The firm now manages substantial family capital through Appaloosa LP.",
+    "reportDate": "2026-09-30",
+    "filingDate": "2026-11-16",
+    "accessionNumber": "0001656456-26-000004",
+    "totalValue": 7559628593,
+    "top": [
+      {
+        "cusip": "595112103",
+        "issuer": "MICRON TECHNOLOGY INC",
+        "ticker": "MU",
+        "shares": 1250000,
+        "value": 1331387500,
+        "weight": 17.611810998662378,
+        "status": "added",
+        "shareChangePct": 28.205128205128204
+      },
+      {
+        "cusip": "023135106",
+        "issuer": "AMAZON COM INC",
+        "ticker": "AMZN",
+        "shares": 4475000,
+        "value": 1114946250,
+        "weight": 14.748690842198364,
+        "status": "trimmed",
+        "shareChangePct": -10.5
+      },
+      {
+        "cusip": "874039100",
+        "issuer": "TAIWAN SEMICONDUCTOR MANUFAC",
+        "ticker": "TSM",
+        "shares": 1575000,
+        "value": 718499250,
+        "weight": 9.504425265882901,
+        "status": "trimmed",
+        "shareChangePct": -4.545454545454546
+      }
+    ]
+  }
+]

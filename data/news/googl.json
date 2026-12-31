@@ -1,0 +1,602 @@
+[
+  {
+    "id": "875a008fdc6f008398a8",
+    "title": "Should You Sell Alphabet Stock After an Attacker Copied Code From 2 Gemini Models?",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMk9IUS1wM1U0ZzZuN0FXY3Y0Z3ktRW1DOEpFODQ4ak1qWUJoV3loR1B0Q3RPTEgxWXg2ZTliNmdORUFYTmFRbWRxVXZiR1JVejlIdTM2R2ZyNU5GcVdBYTlRR2hTT1AwS2xMazV3Um56UVdVMEdYdWc4akN2ZThHNDlVZXRRb3U0TUV0RHU5WUkwTUZJYVdSNkJ3SDFFeV9D?oc=5",
+    "source": "Yahoo Finance",
+    "publishedAt": "2026-12-31T04:41:15+00:00",
+    "score": -0.17,
+    "band": 2,
+    "biasLabel": "Lean Bearish"
+  },
+  {
+    "id": "545fe6287d0f47f8f6e4",
+    "title": "Google to Appeal as California’s Crackdown on Addictive Social Media Features Clears Legal Hurdle: Report (UPDATED)",
+    "url": "https://finance.yahoo.com/media-advertising/articles/google-appeal-california-crackdown-addictive-041834230.html?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "publishedAt": "2026-12-31T04:18:34+00:00",
+    "score": 0.0,
+    "band": 3,
+    "biasLabel": "Balanced"
+  },
+  {
+    "id": "1436c9e1847458056aee",
+    "title": "Hackers Are Coming for AI’s Crown Jewels: Anthropic Reportedly Foils Attacks as Google Suffers Gemini Code Theft",
+    "url": "https://finance.yahoo.com/technology/ai/articles/hackers-coming-ai-crown-jewels-032704950.html?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "publishedAt": "2026-12-31T03:27:04+00:00",
+    "score": 0.0,
+    "band": 3,
+    "biasLabel": "Balanced"
+  },
+  {
+    "id": "c1ef15f3f8eb8891aa0e",
+    "title": "Google's Quiet AI Chip Surge Puts Nvidia Stock on Alert",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNaldQc0hncEtqVTAwTTdEbEFJbmh6Q1VDNVp1MFBJUzJSbVBtSmFnemtlZGZxem9yaXIwZ1VYVGpEYVFPc0w5WDJWa3E0R19pWUpGZk5oMERCbVFCMDMzQkNOYjIxaERIOFVDeURwWXgxcnZpMlZlM2U2anpUWG1xVVdTUjdUNG82OUZjWUhsSGdwaTVmUGc?oc=5",
+    "source": "Yahoo Finance",
+    "publishedAt": "2026-12-30T23:10:16+00:00",
+    "score": 0.65,
+    "band": 6,
+    "biasLabel": "Most Bullish"
+  },
+  {
+    "id": "d3fe4c4b713abb3a7b92",
+    "title": "Alphabet (GOOGL) Registers a Bigger Fall Than the Market: Important Facts to Note",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOWnR1QTNuQzNrY1ZyN2V4RFh1YmZyeW5JZHBIQ3l5SGdjcDVaLV9sLUplQ1RGTGNfdUpWdUZfS0hXVElBV2pjM2lEMGIyMkl3RDdoUUlkQk9VdUxhT0pZWGtONGFldGlwUExpZE1RaE9fbE1FMlNadE11TGtmZGpOek83ZmpTLU56QWRDcTdQaDVNc1h5enFFMzk5aGVycGJucU1B?oc=5",
+    "source": "Yahoo Finance",
+    "publishedAt": "2026-12-30T21:45:04+00:00",
+    "score": -0.33,
+    "band": 1,
+    "biasLabel": "Bearish"
+  },
+  {
+    "id": "e756cacf5959452be64c",
+    "title": "Alphabet Inc. (GOOG) Dips More Than Broader Market: What You Should Know",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZ2RZRlhmdXN2ZlU5Z2RudFJtN2ZZbXN1V1I1VzNtckktdFduYVdrelp1Q29XeW4wemxSY2tPd0ptYmhLMnRGZTd6bVFLaFJjWDlMQU5icVE3MHV2akJWdXZKbk93Mk5WUGxmYU5xa1dYWkpxSnR2ZF9GZkVzZmRiOG1n?oc=5",
+    "source": "Yahoo Finance Singapore",
+    "publishedAt": "2026-12-30T21:45:03+00:00",
+    "score": -0.33,
+    "band": 1,
+    "biasLabel": "Bearish"
+  },
+  {
+    "id": "f668ad395ccc8ef4e54b",
+    "title": "I Own Alphabet and Amazon Stock. Do I Really Need to Own Anthropic, Too?",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNb0dYRDRvNGtiMy1qN0lOYUdXQ3o3X0lreU96LVVJSmRwMFJaT0J2Ry1yZU1QNHRVMWtHaUZ6Wk1HeXloS2xXcUctTUFZZjc2RS1WblhLVXNpUXZkenlfYlF0QUxpRlBrQmtqaks4MFV0VXI4MUJ5U3p6SHR6ZmdsdEN1bktuY1pCa08tN0p5dnJkamI3a1NtamtGV01YQQ?oc=5",
+    "source": "Yahoo Finance",
+    "publishedAt": "2026-12-30T18:35:01+00:00",
+    "score": 0.0,
+    "band": 3,
+    "biasLabel": "Balanced"
+  },
+  {
+    "id": "dcaccf1f41f12094d6e5",
+    "title": "Billionaire Investor Stanley Druckenmiller Eliminated His Fund's Position in Alphabet and Piled Into a Stock That Is Positioning Itself Like Shopify But for Videogames",
+    "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNaTJWUlZkb3czRk5nOE0ybnJZQ0ZoRzZTMURwUzk5RkptNWdsX3hqcTIwMnNHU2p0eE5LY2JJUmg3VU9qeW9pM2hZaElKRVBUbWFjaUNsdmdyVnFyYnRURHNfNV9UdDhFb18tMmh1NXYtT3htTF9tdHNKNGFSRHp4NXBEUV9Yc2wwenNoRV9xMEdqWVNPTmRUajVETDdNMm1JZTBYUjZlSEszbVJqOXE2b3piNE9pNldBU3U1WVAySVVPN1Y3R0NpbG4xaWd2SGliZG4xbGNaQWJyZF9mc0RYcXkzTjY3V1dCdkxFTG50OHMxYzVQX3REa1FFcEV4V3pXcmxaaXZCaUR6a0tUa0tHNXFqMzVTS2VQcmg4elg0TUJQcGdELUpZclJMN0taRGlaYVp2NA?oc=5",
+    "source": "The Motley Fool",
+    "publishedAt": "2026-12-30T16:45:02+00:00",
+    "score": 0.0,
+    "band": 3,
+    "biasLabel": "Balanced"
+  },
+  {
+    "id": "aa6250c9115ac0b41661",
+    "title": "What we know about the hack that hit Google's AI models",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWTdaVmd4RzI4R0ZPQkZrenJlenlXRllCVndsVmE3ZEVGMEU4MERQTzBJRkZLM280SENmbUctS2FBT1dlRDdqY0JpbmtmLWhDaFZjYjFlcWt3QU8wa2hYVktfdlAzcC1Cb3FpcE5YaHJXRUtLNzVLUUpJQ3FtbDJ0WGtMckJkejUwQVNUXzFkOXdtSlN1QndGV09pdw?oc=5",
+    "source": "Reuters",
+    "publishedAt": "2026-12-30T15:27:29+00:00",
+    "score": -0.48,
+    "band": 1,
+    "biasLabel": "Bearish"
+  },
+  {
+    "id": "933d603fe854d48245aa",
+    "title": "Better Quantum Computing Stock: Nvidia vs. Alphabet",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQR1NGU0ltM0lRX3ByNmd5TkQxYnljMm9XX0NGMmIweWpxS3lYNzA2SGFmQ0JCNWNSVkpLMXhlZFFPNnExSXRuRHpCNmRCS3R0OXRoTkJNV3JVekppVTlYVFBHTzFSSVBzUVdNTGtUWURaLW9xalFuSGc3NElzamZ1UXJfN0VYOEMwcTZsellRa2UzNUE2eDB2WXVQMlliSVpxNG5zTg?oc=5",
+    "source": "Yahoo Finance",
+    "publishedAt": "2026-12-30T11:57:01+00:00",
+    "score": 0.0,
+    "band": 3,
+    "biasLabel": "Balanced"
+  },
+  {
+    "id": "571507fa86cd7f2e750a",
+    "title": "Alphabet Stock Has Multiple Growth Catalysts. Analysts See Upside in 2027.",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNjJMbDRBajFHcmdxX3FETFhNTTl5WU5BSnBDdEhyTkQtS2JUdWZOU3pEMWJKdEtqRHZpenAyTW9hNkVxX1c5Q2ZHNW9ZSHg4ak5nNUJ6OXhqdkdaQnRiRko0ZkNNMGZ6Y3VLVjUxeDRlN05Wbm9nWUlCWGx2aXdqcGFKVUlqQVZrRlQ3OUFnLXFHVUFtMlJ2b1MzQ3QwVGw1cVowMHU5a2s?oc=5",
+    "source": "Yahoo Finance",
+    "publishedAt": "2026-12-30T11:30:07+00:00",
+    "score": 0.58,
+    "band": 6,
+    "biasLabel": "Most Bullish"
+  },
+  {
+    "id": "f99066ed672855ac2081",
+    "title": "Cybersecurity stocks rise after Google AI code breach (OKTA)",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPczYwaVA2czd5UHBqTV92RG85c3lkbVZPdEU1Z0NNTGhJdm1OWGpBNEZfT04xWjg4ZHo3aEJqbXpTb1ZXUkVZSFFNcGg4T0pUTDhiXzlWYnRoOXI2ekVvZk40WEliMHBEdGQtRkJsX1VKQ2h1cUhPUjIzci1Bdzh0ZXFQNkRfS1c0SmhtMThGOHg5S1FsUXc?oc=5",
+    "source": "Seeking Alpha",
+    "publishedAt": "2026-12-30T10:57:04+00:00",
+    "score": -0.19,
+    "band": 2,
+    "biasLabel": "Lean Bearish"
+  },
+  {
+    "id": "fa631da7239bf83a6666",
+    "title": "Alphabet Stock’s Bigger Risk Is Spending, Not Stolen Code",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdXhiWVdfdVVrNGo5d04zZksxdVM5bGlmLTJCNGhCWDNhQ3lmWE1ZbndnVzB6ejFDWFdaQUg3SHRGNWM5TWJKaG01QjlOUXBlR2hfTFd3YTJPdVFVOUdYZE5pWjBNekNyLS1kcG9MZ1hUbXg3NS1vbW9lOXAzaDNoaUtLNWloUERaQVcteGo4SnN5c095d1VHMmxVbk14YnA0U1ZnNWxmSlN0SUJhRS1fUnZhTzQ5aVlGNmc?oc=5",
+    "source": "Trefis",
+    "publishedAt": "2026-12-30T10:24:38+00:00",
+    "score": -0.17,
+    "band": 2,
+    "biasLabel": "Lean Bearish"
+  },
+  {
+    "id": "4ce14117bf4569745618",
+    "title": "Will Alphabet Reach a $5 Trillion Valuation in 2027?",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQSE1ieVJmaFdDdkhKVnhtVU45UFBLaW1zTEJOelZicTlSQTBzcllKREtjLWRycEVFSm1pUXNPNDJtV25YUkE0Z2MxSHVMV3VQNDRYeG5BS2sxVkVkVW5VQlp3bE1kWWY2VHNkaVJpSnpZWTRMZi1wc3hDRUkwbm03dmxtaw?oc=5",
+    "source": "Nasdaq",
+    "publishedAt": "2026-12-30T06:50:00+00:00",
+    "score": 0.0,
+    "band": 3,
+    "biasLabel": "Balanced"
+  },
+  {
+    "id": "59823eb8a85c71ca3736",
+    "title": "Meta Stock, Oracle, and Alphabet Offer New Ways to Play AI Beyond Nvidia",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZk1WeFpZOE9IRXd5dDRyVUkwQ1dXaUNUS3o4UlZlRkNBak9PTVotUi1vODhXQk5mSjh4eU8xeGlISGFMZ21zUW00TFdCMEpqZUhXQjZUanp6bDZ6MHNDNHBpZ3ZXc0JwSWpDMHpLSEtvcHZDMXZac0hLWGN2RUdwRHBOeE5NM3Fv?oc=5",
+    "source": "Yahoo Finance UK",
+    "publishedAt": "2026-12-30T03:08:00+00:00",
+    "score": 0.0,
+    "band": 3,
+    "biasLabel": "Balanced"
+  },
+  {
+    "id": "68b0dbcd5d2e69af2333",
+    "title": "Alphabet (GOOGL) CFO Ashkenazi exercised or converted 10,163 Class C Google Stock Units",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSTNLSlZTRGxNYnl5OGI2LUlUYU1pZmVpQ01kM0RWOTBUYnlvaWg5Qnc1cXdoSElEZ1JHREJDZkdlX3lxTjdQV0hmeF9pM3RORndfSkdPRFhWY2VnZjVJSVp0OGVjTU9WRWR1QUgzMmJPOVU4QXZiQVZwY3RzaXZQNjJ2NVI3eHU5SmN6eVdCTERaTmcyYVBRRWhfYm96a1R5N0J1NzZHeFlTS1UtNG1LMkN1cnJIalI4LVg3VQ?oc=5",
+    "source": "Quantisnow",
+    "publishedAt": "2026-12-30T02:18:43+00:00",
+    "score": 0.0,
+    "band": 3,
+    "biasLabel": "Balanced"
+  },
+  {
+    "id": "03290808840dc17393c4",
+    "title": "Alphabet (GOOGL) executive Porat exercised or converted 10,640 Class C Google Stock Units",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRmh6djk3Sk5JNk1sT0JEQkgybUJpUlhia0ZQcGZ5M3RldnBXTnExZ3k1dGNVM0c1TnYyVlJGd2NYc3VlekVrcVRhZ255M2hwalRRdzkzV01KbjRfamZOaEEwbW02Ukc1M3c2VkRGTW5aNG16YXFwT1RsUGd2R1gxQU5tNWxOYlJXckdwd2tBazh2YkZPd3h0U1BRR1BORnQ1UEpUdHdwYlRrdEh3cTZoLWhn?oc=5",
+    "source": "Quantisnow",
+    "publishedAt": "2026-12-30T02:18:27+00:00",
+    "score": 0.0,
+    "band": 3,
+    "biasLabel": "Balanced"
+  },
+  {
+    "id": "3ccb28f9290b872f61f1",
+    "title": "Alphabet (GOOGL) executive Walker exercised or converted 10,640 Class C Google Stock Units",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOeWZoeEFyZnhqWlJvZ195ZG5qXzM0OWNxRFZLVl9wRzV2dUpfQXNTQ2xLUW5yUk1iTmpsU2FqVjZEWDNoS1NIazgya09hcXZvcHN3ZE9fMmRrMDB2d2xWVlh2WmgyTE1OODgtSW1GVFlHVkVRNHBxbzRJS29kUW9GWC1LOTMyVXdZQnUxSTJLai1LS1d2WjVMQkQ3SG9vazJqYjduQXdNWklsX0NFU3JQdHZkMFBlR2xFMmc?oc=5",
+    "source": "Quantisnow",
+    "publishedAt": "2026-12-30T02:18:01+00:00",
+    "score": 0.0,
+    "band": 3,
+    "biasLabel": "Balanced"
+  },
+  {
+    "id": "292c8a09218d7d40d062",
+    "title": "Google says hacker stole code of two Gemini AI models in data breach",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTl9XaktTYjRCMlNwZ3Y4LXdkREFPTXpUY0tjYWQycjlrc3A2S1gyd0JDM29QbmdJUWJPMUMxMTJtb1lfVVZnQlZreXJUMUIyTGlMSXNjLTA5VkhmLW9OOE1qQ2E1emJ4Sjc4dG5EMy0xekpObzFpVEkwZVljV1pKS3NjTnJ4b2wwSDExZV9kYkFSeGhUSVhTQTBWVTAzWnpwTG9YZlZnN2NFZDRjUHNqREhLSVRReTM5R2ZJMGpLdEdmTEZy?oc=5",
+    "source": "Reuters",
+    "publishedAt": "2026-12-29T22:13:28+00:00",
+    "score": -0.48,
+    "band": 1,
+    "biasLabel": "Bearish"
+  },
+  {
+    "id": "9e0b82d6ec617f7876c9",
+    "title": "GOOGL Stock Alert: What to Know After a Hacker Stole Code from Gemini AI Models",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUy1INzlHUGNtcXZaMzRaZFgwQnZ5YThibnE5WXg1R0hJRnBySzBaZW1jZXQzb0JadndEWkk2UWFLS0VHWTR5dC1vX19iSmtCMnhaN1V0OUFVNTFOTzEyUEFEdTJEM3JtT0V2X2FhVndyU0JDYzlEakNXcWtwRGx2LUd4anFTcWVzSWdVZVAzWm1aQ0QzWFBMcQ?oc=5",
+    "source": "Yahoo Finance",
+    "publishedAt": "2026-12-29T20:43:49+00:00",
+    "score": 0.0,
+    "band": 3,
+    "biasLabel": "Balanced"
+  },
+  {
+    "id": "4754f2907bf1b373379b",
+    "title": "Alphabet vs. Apple: Which AI Stock Is the Better Buy for 2027 and Beyond?",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdHlmWGNFT3JfZDdtOTRmNUtXVzh4LUNRV3VRTlc4Y2xKOTFOZHFpX0dXeVJOUTVDZHZBbWJJaGdYZENGWEstVFpGQUVCcTVYU0EtWnRWYnBqVDl4QmJRN1hNRUxvd19oUGFtRUlHZkE3cUI0akp4Wk1QSDJfQTJhQ2JGcXAzb3VmZzhDVzNBT0FJb0Fo?oc=5",
+    "source": "Yahoo Finance",
+    "publishedAt": "2026-12-29T17:50:02+00:00",
+    "score": 0.17,
+    "band": 4,
+    "biasLabel": "Lean Bullish"
+  },
+  {
+    "id": "14f13b053071373c2b83",
+    "title": "Alphabet Stock Slips After Cybersecurity Incident: What to Know",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVTZTMWNSazA1dk9uYi1CSGMxMWdnakJteUFRek16cEY0NFp5WFZvaHJkZ3FlZnRoUk5GanZxRlV1Q3N6MkZzTFV6YlNsN1dhQ1lRS2J5UUZfX2w2VHFvaVVIRHd3VENyckRubFQwOGFYVWwwdW1PSUh3TE5pNWExMmZGNnpQYWl5VTFUd1NtTHlQNGhDaFVuUmp0RHFiY0ZkZTNFRnU5bDRCVUF4YTNHUGIxNXJKcm9SNVNaUXBNamQ?oc=5",
+    "source": "Benzinga",
+    "publishedAt": "2026-12-29T17:32:03+00:00",
+    "score": -0.33,
+    "band": 1,
+    "biasLabel": "Bearish"
+  },
+  {
+    "id": "f522851cfad30e1ab43d",
+    "title": "Google Says Attacker Stole Code From Two Gemini AI Models In Christmas Cyberattack",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSVhOcVVxSlBndTFCSjBCSE01bjNMTzJ4MDNMdDdxcUpRR0pxcFpiWl9KRGdlcDlzaDREYzNrZFJHaENLQTdIa2I5MlpMeE90RmN1NW1ZUms4U2dnVWV3WGdoT2N6OF90N3NGUS1JZDktdVJXUWNaVnI4RXR6WVhuU1BFaEZoMmIxbjFYMDgyQQ?oc=5",
+    "source": "Investor's Business Daily",
+    "publishedAt": "2026-12-29T16:37:00+00:00",
+    "score": 0.0,
+    "band": 3,
+    "biasLabel": "Balanced"
+  },
+  {
+    "id": "a2cf3734571e8901d434",
+    "title": "Cyber stocks are up on Alphabet's AI breach — plus, our next moves on Anthropic, SpaceX",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYVpsbE43TE5iT2FOdVEtVl9oU3AyWkJ6TEdLZ1gwcVJwRjlaTUMxdzlaWWx6TGFIWDM3aXIxNG5vSFpzR2h3aUlxX0lpVXFCX184Y01aNTliaXFEYmRlTWtCRTZwRXd5cmM4MnB5OUczSHdBUl90TjE4N3hLd3dWTndBRHVpVDBWbVVhcGloWG5lT0lFWmNMYVZpa2ZDanNoTHRnY1ZBVzFLRF9IWVJzNHBiSDRsTmdfNU93?oc=5",
+    "source": "CNBC",
+    "publishedAt": "2026-12-29T16:16:00+00:00",
+    "score": -0.34,
+    "band": 1,
+    "biasLabel": "Bearish"
+  },
+  {
+    "id": "b2aa3e90183932c841af",
+    "title": "Alphabet Stock Price Prediction: What Could GOOGL Be Worth by 2030?",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQbUh0NTBaOTRDYkYwdmZLWlo0Nl94eVdLNUhYQlV5cDJGYWU5UnBjaHVOMFg5QUpQRFhDeVc0a3paMTBfQUlwTlNNcERRcjZ3Rm1nLXI3Qkc4OE9fY0Via25lZ2ZpaUJIXzJyY2xHYldXUzlfQXhOb0l1RFNlR2dsaUJzZmV0bXpwWjlJX0FUaVZaX2tLXzFGVDEtakFnbVBUUXFjUUp0RW9XbEdHOXVzZ3ZMVE5vbzFqbm5PdVZJQjFrX0I0TU5ONll4ZmY3dw?oc=5",
+    "source": "Benzinga",
+    "publishedAt": "2026-12-29T15:45:06+00:00",
+    "score": 0.0,
+    "band": 3,
+    "biasLabel": "Balanced"
+  },
+  {
+    "id": "9e03045d81c9269880e9",
+    "title": "Alphabet Inc. Reports Cybersecurity Incident Involving Subsidiary Google LLC",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMG1wZlh2blp6Y0VKRmhPMHVPSDc0d0d4ei11bWlzNk9FMF9saFY4aUc5engzSVBwRlg1czNVOE1oRnZZYnppRE5pWmNrM01wZnh6eFJiTl9uMDgxZG5tRjRtWlhZNHc1MC1yWWV2aHNCUHNfR1ZqbnhleXdubDVTRU9UQmg1ZVVrSUhuYlN5YXVUaUlCVmZKc1dKcmo4LXp3Mks3NjZlOUlkZnc?oc=5",
+    "source": "Nasdaq",
+    "publishedAt": "2026-12-29T14:38:00+00:00",
+    "score": 0.0,
+    "band": 3,
+    "biasLabel": "Balanced"
+  },
+  {
+    "id": "cbcd8445a4136ca4a7d5",
+    "title": "Alphabet Inc. files Form 8-K on 2026-12-29",
+    "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/0001652044-26-000091-index.htm",
+    "source": "SEC EDGAR",
+    "publishedAt": "2026-12-29T14:24:27+00:00",
+    "score": 0.0,
+    "band": 3,
+    "biasLabel": "Balanced"
+  },
+  {
+    "id": "e13d71510b116944c2e5",
+    "title": "Alphabet vs. Microsoft: Here's the Better Artificial Intelligence (AI) Stock to Buy With $10,000 Right Now",
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOMmozNDhkcmFScGFQaEx4UWZEZ3gxTGg1TlByajBDbW41V0loeXIwU2ZxM2tQU0ZQV2VqRmwtRmprenBLTm8zN0JQY2hkNHVmUW8tZVVrZEFHYUlZQy1SczhBWnpqN2hBMU1jdHpqMUlUYTNzNktnX2hrb1k4YXJhNm1vUHM2bTRYZ0RVVkxONzF5QmhsRHV6QnFmYllNd3puemhCYTBDc3JjdmVMMnVnNFMxT2dyaDRMbkxXbjhuQUJOdEJwTENBTHFsaEZwSGdZRllxQWxYSXJlUQ?oc=5",
+    "source": "The Motley Fool",
+    "publishedAt": "2026-12-29T10:23:02+00:00",
+    "score": 0.17,
+    "band": 4,
+    "biasLabel": "Lean Bullish"
+  },
+  {
+    "id": "bade69f877600fab98cc",
+    "title": "Alphabet Stock Could Surge 38% by 2027. Dan Ives Sees 2 Powerful AI Growth Engines.",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaGNPWjdfWVRkSXNHb2ZGVENHbE1pS1dOOVdPd3JKcWlOcHFVdjdlUmNPaGs2TURhN256dlRfcUEybU5Ic2ZwNjAyMGdwSDcwdUJKa21iNFVMcnVZMGJKcDItUWR5aEctbHZXYm5uSk85MlZLem5HZ1JXUG9OUllaMFI5QWFpV09kUnB3ZURCenBjUEMzOUpmdGVCM0RjUS1Fc1dWN1ZnYkU5MkVBbFdXWlBpQkppbTNFTTNsVk9QVlY3QQ?oc=5",
+    "source": "Barchart.com",
+    "publishedAt": "2026-12-28T18:41:54+00:00",
+    "score": 0.68,
+    "band": 6,
+    "biasLabel": "Most Bullish"
+  },
+  {
+    "id": "ee8367336e7b4632fd6b",
+    "title": "Alphabet Stock Has Plenty of Wall Street Support. But There’s a Catch.",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYjFUWVFoNmdzOFJXdndUVE16ckNJdnFHMnViUTRXRHktOENKcGc0MUpqa21PQlZVdHhibXlwd0l3RWVna3hEME5vWFh0RFJYN2VqWW1TUElUeGRBWDFsNlc5eFlhamhtelJ2Si1ReGFVLU5vQlVZU3k4SVN2anlJNVZsMmVlSnlkMExzY0RiZ0ZhUi1uYkREUEk1aklpaVE?oc=5",
+    "source": "Yahoo Finance",
+    "publishedAt": "2026-12-28T17:33:44+00:00",
+    "score": 0.0,
+    "band": 3,
+    "biasLabel": "Balanced"
+  },
+  {
+    "id": "f7bbf967b50a58735774",
+    "title": "What's Going On With Alphabet Stock Monday?",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZzZYZ25RWVBqWXJlci1OeHVJczEzek91OHdhaHBvMkE3Q2h4Q0t1Y1hDeGFmT1p2RVhIRjA4OFhQcnRuaDN1ZldkLTFuNlNyZVBnSFVIV1JVYTJwTHhuWDU0WDlmc0M5QUtFbE1mcUdYWGQ0Y2FFcXBmcUtNRlBLdHUxTE5VMnpWVl95TDM1a0dnTUZXZlhpNGFOTnY?oc=5",
+    "source": "Benzinga",
+    "publishedAt": "2026-12-28T16:54:00+00:00",
+    "score": 0.0,
+    "band": 3,
+    "biasLabel": "Balanced"
+  },
+  {
+    "id": "79ed71c616a8d35ae974",
+    "title": "Is It a Good Idea to Buy Alphabet Stock Before 2027? Yes and No.",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9hbU9BbnhDMkdubmx2V3ZrYXk5aEV5VmhFMlZhVEhHRkFiVFhvY0h1bmZ5cVAzZkgxNmJoZjNRNTNaS3FHZ2wtaUhRd1Z5aVAyb3A1Rk0yeFY?oc=5",
+    "source": "Webull",
+    "publishedAt": "2026-12-28T16:39:13+00:00",
+    "score": 0.17,
+    "band": 4,
+    "biasLabel": "Lean Bullish"
+  },
+  {
+    "id": "5abb45c70d56d1ab78a6",
+    "title": "Google Stock: Is A Vote Worth 1.3% More?",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdzZyNXB6YjdJWThRYnRraW1YWnZzZ01oTlE1T0NITjhJUnRnNnZ2SnJla21hSmN6ZUtxYjkweDRxbWNPZXFydGRxTmN1UGZ1UXY4US1fRnNLQTBGMFFKci1CbG1OUU5KWi1rVlhmMzRXeGlSeUR0SDFZWlNUMHRDc2FjckFiN0NrSldqMzJTOXVQOXJ2VHhkLUZ1RzlHdkRtSjVoOEI1Z0pEWkVpbnc?oc=5",
+    "source": "Trefis",
+    "publishedAt": "2026-12-28T10:39:14+00:00",
+    "score": 0.0,
+    "band": 3,
+    "biasLabel": "Balanced"
+  },
+  {
+    "id": "ecefe87abed0e76e55f2",
+    "title": "Alphabet Is Down 10% in 2026. Is It a Buy for 2027?",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOQ0EwNk9yXzFhUUlScTEyM0lPZ0pkMWJrY0E2NWVfNjhtUnEwZ3JuakJWSzN3VWN3SElYdXcyVVNvUkpfQy0tREhDRHdVNFFPVlZUd3pHRktMUVljRGthVVZEM0VCQThURjRFRGdSWVlpSHlEbUhGTHBWTWFMVGRNRUtaZUk5ZFRLUFo2bUtnUGxwZnhD?oc=5",
+    "source": "Yahoo Finance",
+    "publishedAt": "2026-12-28T10:35:02+00:00",
+    "score": -0.17,
+    "band": 2,
+    "biasLabel": "Lean Bearish"
+  },
+  {
+    "id": "1dc60c4706e2a6a479c0",
+    "title": "Alphabet Stock Is Headed for a Losing Year. History Says What Happens to \"Magnificent Seven\" Stocks After One.",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMm4zdUFDcjBVUmpWcV9OS1huQm1PUlE0cm5rOFc4SHpMWEl6R0hoR1dWNEd2ZUpybEI2MGkzY0hvMEN2NFJtVDR1N2h3U2dfcTk0ck9XbzVjYVVYd1pUMzRwdlA3TjB4WHJqWkVyTXc5cC0zVnM2NjRaY1ROTFVuVEluakJqVHhKcWdGTUFZbDJ2QWlrekRqS09TRUpkdjJLQ0RDMVdVSEJIYjRjaW5ia24wMGRXSkQ2RGdfdzQ5QQ?oc=5",
+    "source": "Nasdaq",
+    "publishedAt": "2026-12-28T07:29:00+00:00",
+    "score": 0.0,
+    "band": 3,
+    "biasLabel": "Balanced"
+  },
+  {
+    "id": "436d624ad8c40dba10bc",
+    "title": "Google rolls out Gemini safeguards to curb cryptography risks",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdjF2RVdsdlg0TVhHUHo1cmt3aWZzQzkzOEl5U2NEd0V6MXhZdFd0bFk4akVBUElNOUhRaFJVUGQ5ajBwUHVFcGFMNEFRbmhPZ1U5UDl1dXFRUGQ4ZGxOaGRMMXdjOUNaVjNGRzhpdThES0dvdERWOEtnX1pFX09IVmlnRE83di1PMGNQNmFGcXNwQU9hVnJGbmJPSGRTQTJ4ZGxXb20tV21HWDBYZEFucg?oc=5",
+    "source": "Reuters",
+    "publishedAt": "2026-12-27T21:37:46+00:00",
+    "score": -0.17,
+    "band": 2,
+    "biasLabel": "Lean Bearish"
+  },
+  {
+    "id": "6376cd3d615e995184f0",
+    "title": "I Own Alphabet Stock. Do I Really Need to Buy SpaceX and Anthropic in 2027?",
+    "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNRVNJRlktVExJM2dGMzg4N1ZFbi1vZy10ZzE4TjE1SWwyMEJSTURTTXg4YVBBVV9RVHE0WkhueGlvc3EtYkE0NmhIUGtSbVNrbXAzaXBNTVdibEpwQng1MlpzU3N6U1ExTVl3NFVidTgtdTRUQ1RpS2poZWxSSmNuY2s2QXNwV1NSOUZWQUxSN3UtcFJtRkozalMyWFE2NzR2UnFfcVhzdnluYk0xeXpyZkh0ajk0Q2VwcGpzMlpYT2tDckt5bHF6MkZhWmVlZTRka2U1d2djQ2Z4LXE0bFdZU3ViSFpVa0YyMWdEczJTNmtqUQ?oc=5",
+    "source": "The Globe and Mail",
+    "publishedAt": "2026-12-27T20:03:15+00:00",
+    "score": 0.17,
+    "band": 4,
+    "biasLabel": "Lean Bullish"
+  },
+  {
+    "id": "341df8830985daf7e466",
+    "title": "Alphabet Looks Like a Bargain—and You Can Buy It for 20% Less Than Berkshire Did",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRnVYUG9LUkxLc0pCQjlpVENnWFBpXzUtUXNvSzhhWUVsVzZxT0JEVDBGZjY2eFRPczdKY0d6Nm9QM1NJNUJ2Z1lvaGI0Y1BBc2Q1TXl2OHp5MlBxSF9Wdk9KcWV1THU2Q011UEpTdGxLaC1EUzdvVDJMOTNTcFN0SA?oc=5",
+    "source": "Barron's",
+    "publishedAt": "2026-12-27T10:00:00+00:00",
+    "score": 0.17,
+    "band": 4,
+    "biasLabel": "Lean Bullish"
+  },
+  {
+    "id": "a2e2710923a918c30123",
+    "title": "Alphabet Could End 2026 in Red. Here’s What GOOGL Stock Investors Can Expect in 2027.",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPaGtmSU9OTXNOSUx2OHhyd2syaDFGemRPMXVBSVFueUU3TUpjZUVlbGRKTW80bHNUbEx6YVVNb2J2NUpjcGFFN1N2al92by1Wc1JTVHBvNjkzWUhsMGpSaFk4eEE5N0c5S3k0ZlE3WGJoWVVZU09OTGJ6QmdQa3JmQlJBNXVZTW1wSTVaQi1hZHhiR0pNaGtB?oc=5",
+    "source": "Yahoo Finance",
+    "publishedAt": "2026-12-26T16:30:03+00:00",
+    "score": 0.0,
+    "band": 3,
+    "biasLabel": "Balanced"
+  },
+  {
+    "id": "8433cea3fbd6058e14e3",
+    "title": "If Anthropic and Broadcom Are Both Worth $2 Trillion, Alphabet Stock Is a Screaming Buy",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZlpWOEpDRkNaeDVIQk1HaFlvN2lfT28tX1UxYUhVckM1d3JhR0FpLTgyZ1lqSFplV3BrWms1b2l0RjA2d2FBeTZma3NOVDlaamVScjBkbFhCcEl0amtjOEwyOHowaFBGNmFCcXFPV1VRYmhrRjV2SXVQa28yMFQ4MG1obDREMU5XWXk0d2hPRDlzRFJGY24wdVRMdw?oc=5",
+    "source": "Yahoo Finance",
+    "publishedAt": "2026-12-26T12:50:02+00:00",
+    "score": 0.17,
+    "band": 4,
+    "biasLabel": "Lean Bullish"
+  },
+  {
+    "id": "2b2f782b35b7a1b4d8e7",
+    "title": "Alphabet Stock Is Down About 27% From Its Record. Here's Where I Think It Will Be in 3 Years.",
+    "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNd08zY2FPS3J1VkdOZktnaDFzLUJGeEkybkN0alAxb3ZjdDRzeVdsb0NmRlFtQmx2aXFqLVdxN0pRNUpsVFR5M0ZEZVNXSXpBX19XcHU2T2ZUclJLaFhOTTFBc25DbDFvUDJhcW9OdklXa29rTmxQVHJjSmhIOEVVdzNsSFNzRjZxWVI2eWxNSDNDaFgwb0x2M0Q0VlZ1OGxwMjBtWXMtZnlMOGJVOTZaQm92bGg0SVNxdFl4S18xNFhvYURBZ2U1RWhhVmkyTUVTa2lCckhDekNVdld4SXlQeWxNXzFoVEQtby0ySUdR?oc=5",
+    "source": "Your Wyoming Link",
+    "publishedAt": "2026-12-26T05:44:02+00:00",
+    "score": -0.33,
+    "band": 1,
+    "biasLabel": "Bearish"
+  },
+  {
+    "id": "49ae1e6326a44c7f0ab3",
+    "title": "Buy Alphabet Stock and You Get $364 Billion of SpaceX and Anthropic Thrown In",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTnBrbWNGVlNfYlY2elg1T3dlNWhfOEE0OUJON1pvN1NXbkNSSzdVUXNZaTZNd0hyN1IxZllpZGRSak11R2Z1VERxRmtiZGRGZTV5ZFV0RjVZSVBUbWNQZ0NZVEZrOEZWTlU1aGZDaFVLWXY0SWlFWGxUTnYydGg2OUI0bVJsbnBfX1lseDA1cEozRWM4LVNYV203eGVjVnZhaUFmVjBwQXlzZXFSUnM0ay1vckhicTVfemhsdg?oc=5",
+    "source": "24/7 Wall St.",
+    "publishedAt": "2026-12-25T14:22:00+00:00",
+    "score": 0.17,
+    "band": 4,
+    "biasLabel": "Lean Bullish"
+  },
+  {
+    "id": "f6087362b8195344914e",
+    "title": "Google Stock Always Bounced Back After a Red Year. Can It in 2027?",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE56SllyN2ZhZ3lFa1hhTFhRUmctakxwcmNTZFhYcmVhOHA4OFkzQVR3R2trZFNfbk9vRW5zTjZtRGFwTmRFb1dQX1lhemNPUVNwVFpkam00U2N5TFZKYld5eWxZYmwtXzBxbWc?oc=5",
+    "source": "BeInCrypto",
+    "publishedAt": "2026-12-25T03:45:00+00:00",
+    "score": 0.0,
+    "band": 3,
+    "biasLabel": "Balanced"
+  },
+  {
+    "id": "12b4d465e0a97b98cbb0",
+    "title": "Why Alphabet Ranked Seventh Despite English Capital’s $12.1 Million Stake",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPaExfUGhDd0NCcnc0U3dPOWVQNHg2WE9nMVBkcXJLOWFwS3JfVmJWWnQycjFUOHNyMXQ1ZnRqZGppS1E2R1ZPN1FnanFGWEJFU0pHY3hoLXRyT3hweEZaR0hrS25NSG1GTi1Xc3gwdk1fZ3JQUFM1R0c2SkVSd2prVGNyNldVT0paVlhISHBDd0VfeTVvTW9zOU1tMUUyU3pTYnc?oc=5",
+    "source": "Yahoo Finance",
+    "publishedAt": "2026-12-25T03:43:00+00:00",
+    "score": 0.0,
+    "band": 3,
+    "biasLabel": "Balanced"
+  },
+  {
+    "id": "acd534331aeac7561f6e",
+    "title": "Alphabet Inc. (GOOG) Exceeds Market Returns: Some Facts to Consider",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMjNpb3dLbEhYNmJaaklUOGQxMGJVaDZlQ1BjV1k4RUpRam1QeDUxQ1Vjb2g3dHprWHJBMnlpcGR2cGJTMWo2ajRrdGlIdGlEWTYtQWNZX0dlelhFMUs2V3dIYmhGd0RpQ0dzbXI1MlVPYkhUZjRWU2pRczJITHFVYkdvN3JxQ3gySWhuRWJPUVB4aFEtSnRWcFN3dDlLdw?oc=5",
+    "source": "Yahoo Finance",
+    "publishedAt": "2026-12-24T21:45:05+00:00",
+    "score": 0.0,
+    "band": 3,
+    "biasLabel": "Balanced"
+  },
+  {
+    "id": "11236069e37f32f7594a",
+    "title": "Not Nvidia. Not Alphabet. Why Micron May Be the Cheapest Artificial Intelligence (AI) Chip Stock Right Now",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTHJmWXAyUVczWGM4OXhndS1uMWlXMHpWa1JVMG5uMmwwSGNBdFdreWJqc1lQcG8tbWhuUzA0d0pPbUNZamNXTnZZWnlLclVja3FQeF8wVnVHbG1tdC1tTmVxeG1PRkRZZWwyd3hkQWlyMUJueUVRSC1nTWh0c2hlb3llSlhlSEFGTGlueWpHVUtFYnJ3M3c?oc=5",
+    "source": "Yahoo Finance",
+    "publishedAt": "2026-12-24T19:05:02+00:00",
+    "score": 0.0,
+    "band": 3,
+    "biasLabel": "Balanced"
+  },
+  {
+    "id": "bb4aa49597e8a4f5e776",
+    "title": "Dan Ives Sees 38% Upside for Alphabet Stock on AI Chip Growth",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPU1ZuWnZPcy1QczhKSEJ0RVZMbTBfTG1ZSHU3SGFCZ2NFTTl1WVdtRFJ0OFNuYnB3aHJJT3NlQzlveEdFQWxKXzFtME1PZmlhcnJ3TmJQd3VmMlNUM09WMkdDWFVPbWdOaTNFZ2xHalpYWmdMRXZ2bHFydW54MGJYcDZJeVFJMXVpbHJJZjlyZXc?oc=5",
+    "source": "Yahoo Finance",
+    "publishedAt": "2026-12-24T17:38:44+00:00",
+    "score": 0.58,
+    "band": 6,
+    "biasLabel": "Most Bullish"
+  },
+  {
+    "id": "14aa605c0cc25514fa30",
+    "title": "Alphabet Stock: Dan Ives Sees $400 Ahead as Google's AI Chip Business Takes Off",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSFlIZWppcDJyNS13NnZJcmFkbFFTSURiRzhjRk0yZFFTNWwwYjlTMjFlRVpKYjUzOEZYMVpzNURkTndCZEsyR0prSzFIRHdYX0tYdkhyVEhET1FtaWNscWswZ0pRUGV4NEkyX08xQ2ZfVmxqZmRHWWJycW9Fa01zRzl5ekxHRWRlU0xJcjVFeHBQYmkxZkhZ?oc=5",
+    "source": "Yahoo Finance",
+    "publishedAt": "2026-12-24T17:38:21+00:00",
+    "score": 0.0,
+    "band": 3,
+    "biasLabel": "Balanced"
+  },
+  {
+    "id": "50bcda1c40d8e26dd17f",
+    "title": "Here's How Much Alphabet's Stake in SpaceX and Anthropic Is Worth Now (Hint: It's a Significant Part of Its Market Cap)",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcmEyQ0dSRmRIaXYybk1TMjZoTDAyMXh5SzJmV0l1dXFicWpDVkNhUVRXaDFhZ0tlWEttTnJOME94cVllOWI1MElIU2w1SHNOZWNTM2RndmkwcjZsdC0xSjd1OEdTa2UydFdjU29DTFVVX25zY3QtUGZ2U0lHamlpdDE0RlJtMHZPMHNraTBqZWRDbzRaSDJVX1VMa2xZWFotS0t3Mm9PT3ZMNU9KczJlc3AzY3hyY09wM19yLVNJSHB5UQ?oc=5",
+    "source": "The Motley Fool",
+    "publishedAt": "2026-12-24T17:36:02+00:00",
+    "score": 0.0,
+    "band": 3,
+    "biasLabel": "Balanced"
+  },
+  {
+    "id": "71d6b9d94b95cfe76dbe",
+    "title": "Alphabet: Heads I Win, Tails I Win (NASDAQ:GOOGL)",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE00ZWFZOUpiNzdiaF8zM1lyUnQ1MTE0Y1VvMzhYOURtckEzaWhGMWdWeHZnY3J5OEIzVm0zU0Z5QVdUS2pvV0ZORld0RUZuU2NLdFNEbmZtenoxa2xlZDI0WGhBYzh1dlEwNGs0eHAtdXpaZTRucmlFUG1sc1Z1UQ?oc=5",
+    "source": "Seeking Alpha",
+    "publishedAt": "2026-12-24T15:33:05+00:00",
+    "score": 0.0,
+    "band": 3,
+    "biasLabel": "Balanced"
+  },
+  {
+    "id": "378d3ca2f0c90911f33d",
+    "title": "Alphabet Has One of the Cheapest AI Valuations in Big Tech. Here's What the Market Is Missing.",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbW40S2Q4RVA0dFFqc3lqcHdRQjJDc2F4RE50RXZnUElEWEJZMnJpeE5KMFRlMnZpblkwa0VhN0tHSXI2WWYzVjlrRUxiVVdZVVl3VUtTOVdGZXJRVkVlWmdGem5YcEVxZlY0WlNVRkhNa2t2MFc0S0NSM2RJWl9zREpfX2M1UGdTa1BtUGFaMjg4YUFNN3ZQNzBTY09oSTg4?oc=5",
+    "source": "Yahoo Finance",
+    "publishedAt": "2026-12-24T13:38:01+00:00",
+    "score": 0.0,
+    "band": 3,
+    "biasLabel": "Balanced"
+  },
+  {
+    "id": "b2087d888644e3a5a0d6",
+    "title": "Yorkville Ives maintains 'outperform' rating on Alphabet with $400 target as cloud and TPUs drive growth",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcUJwS1BDQ05ES3VuX3RlamdTS194TWNtU3VkU3pRMHhHLXcyeUxuRjFHa2o3SF8yc2V4blk4TVI4RGxlUHBzbWowVjBJUXVlWmRDUXNnR0d3dE1lUHpzeFZwbnpNZTgxMTcwOE1KS2ZnbkZfb0JNVFBWaGlQUnd1Q2V0YmF0UlI5akZhdmUxUHhRd0czS3FGc0dfa3lxVldhYWwwT2NDSTNuQQ?oc=5",
+    "source": "Yahoo Finance",
+    "publishedAt": "2026-12-24T10:30:00+00:00",
+    "score": 0.68,
+    "band": 6,
+    "biasLabel": "Most Bullish"
+  },
+  {
+    "id": "d81513a5a76eda4d35ad",
+    "title": "Alphabet: Buy The Pullback Despite The $1 Trillion Elephant (Rating Upgrade)",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNYThuVGs4VUxPV1l5RmFodHlJT1cwQlkwRTlibmJGZnp2NTYzX09keEJOenRmM2tIZDU5U242SDVvU2lRZG9LdjQzMi14U0dLYTlVQjItdDBLN21WampFN2dFdGtvb3dxTzZjQnpqbnRQNjBIQWRBcklPSm84eHdtZDVYcERKdmJlaTJiOHJHTEdhaXpiMXJNem1tVnJfbmM?oc=5",
+    "source": "Seeking Alpha",
+    "publishedAt": "2026-12-24T09:01:44+00:00",
+    "score": 0.32,
+    "band": 5,
+    "biasLabel": "Bullish"
+  },
+  {
+    "id": "cabbe0e0231ae1d4a470",
+    "title": "1 Number Tells Me Alphabet's Stock Has Never Been This Cheap Before. But There's a Catch.",
+    "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPTUlCNFk3R1R3OFhNTUdZTnFrcWpHRzZnVnNMMlIxUHZVZVp6UTM2RWViOVpaMjdkZy04dEpmc2xXWVJOa2hoOFY0N2FQQmlGWVZ4QWVWZ2NSaDlEMlVEc1hyY0RGY0VfVXZGN3Q2Z2hub2tpX3NsUHlIRHN4anM1VmJLZ21wS1ZwN09URm0zZnhBZGl5djFHcEwxamIxTnUybFBPT29ESGhBZkhwcWhDMHRXaExyOXRFamlNUk5vdzQwclhXUXhqdEotUVZlYV9PQzdBSmdpcFJiR0syTEpfbERnVl9tbC1Dalh1OHZWUzdqVGZ5STZ0S0piMkE3d3Vvb2Fj?oc=5",
+    "source": "The Globe and Mail",
+    "publishedAt": "2026-12-24T07:46:45+00:00",
+    "score": -0.27,
+    "band": 1,
+    "biasLabel": "Bearish"
+  },
+  {
+    "id": "042054e4a776ab39810e",
+    "title": "Prediction: These Will Be Amazon's and Alphabet's Stock Prices by Year-End 2027 (Hint: Only 1 Is a Buy)",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNU1ZkTjFobFVMLXpiTE0wRHpZdlZTOGNpRzdTVF9JVUs4aVgydk1TMUNuNkR1cFZBbDU2TFBENmpQSUJZeXAydV93Nl85NEF1Mk9GdnZ5QmJ0c3BSZm1NZjl2VEhOcEFPOW84aUdXQ2Ffa2VZNWgtTEM1YjFNTnJIcGtYTnhpT0cydzNFRmR1OVM4ZFFJZW4tbklMaHJtR3ZsZmtfanpZanVwdw?oc=5",
+    "source": "Yahoo Finance",
+    "publishedAt": "2026-12-24T01:36:05+00:00",
+    "score": 0.17,
+    "band": 4,
+    "biasLabel": "Lean Bullish"
+  },
+  {
+    "id": "89a6bfd35588f2ef6c41",
+    "title": "Alphabet Stock Is Back Near GF Value After a 10.5% Four-Day Rally",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQeGZTdXU2UWFlQkFKalN3ckp2X3pndkRUUWJTS3k4WXFadmlXTnFTZGc2QkFNeWZ2WEtZYjJGUHFYdVdabC1pZEVodzhva0RKRTFkT05Va1AzWlExeDFLdUpFc0Y5YXI0NXhSVFBnVFVMYnBCZF81QjNjQjg1M0NRbWJwemlMY2V3azdpcndLNlhuVkVIU1NZ?oc=5",
+    "source": "Yahoo Finance",
+    "publishedAt": "2026-12-23T17:58:02+00:00",
+    "score": 0.46,
+    "band": 5,
+    "biasLabel": "Bullish"
+  },
+  {
+    "id": "9c213b06d60bb0aae789",
+    "title": "1 Unstoppable Stock to Buy Before It Joins Apple, Nvidia, Alphabet, and Microsoft in the $3 Trillion Club",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTTV4cnVOM3hha19ydUJMdFJmX3dXREZnT2JyNnB1UE1fOGtNNjFNVWNhcTdDV2xoNFNLc0czSExSQjRaQU1xMEVNUi1oVXZ6djl1Q0Z5Rms2dlE5RmJVUjQ4NUs4RmtaSGpHeWRmT21DTWhQNmpMa05wb01GbTNoTHpjUm1WS3BsT3c0bTdwTUNzbWNaOE91RzBHWGN5c0xLUmotLXdmdFprNUd0WEg1a0RaUEg3dzQ?oc=5",
+    "source": "Nasdaq",
+    "publishedAt": "2026-12-23T17:20:00+00:00",
+    "score": 0.17,
+    "band": 4,
+    "biasLabel": "Lean Bullish"
+  },
+  {
+    "id": "f2d58e21f194d2f41e97",
+    "title": "Microsoft and Alphabet Have 6 Trading Days to Avoid Their First Losing Year Since 2022",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOdnBpSjR3bjl0WWNNU0tqWlFXeVFRSzRTWTJuQXZzaHBpZG8wUUhZbjZkVW52OEx4UWphZ0FBS0VhNWRQcS1aaFZsdzNFcUhJMkFnWmpBZ2duZ0pXeG9sMnMxSkJNNzU5eFFIV0xqV0YyalJ5OXZvWkxWNXYwVzRyTm14V3Q2WE9Da1pvemtVSkVxXzA3LUhNZlBfWVJfWE9MNUNaU0RyMDU0YnNlVkRIY3JEWDFORlNLeThPYWpwdTRTMzQ0NEE3QVl3?oc=5",
+    "source": "24/7 Wall St.",
+    "publishedAt": "2026-12-23T15:08:00+00:00",
+    "score": 0.0,
+    "band": 3,
+    "biasLabel": "Balanced"
+  },
+  {
+    "id": "652dc1b9ab7cad6c291d",
+    "title": "Amazon vs. Alphabet: Which Is the Better AI Cloud Stock to Own for the Next 10 Years?",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNa2d3NDdpZWZGRmdXT3dMeFRWTVFZZEgxN1VrSnBxUUdlUlpWcFNPWVpHWm1oa2JGbk9FcVNDRjgxWEVfZklkallXeUI0R19pRmUtVDk2aVYyT016Z3ZIMldDMFpUODJJa2pnMWNLeFBJb2t2bWw1dDFqYjdpZDJiUl9oUHY1YnNUTkhPWUdLWlJYQzAxVW42dENZVmFMTUt1YjZpWlVGaXVQYlhJVzNMUzY0T1RWSkdHdUlkdDhkYTNNbXc?oc=5",
+    "source": "The Motley Fool",
+    "publishedAt": "2026-12-23T15:00:02+00:00",
+    "score": 0.0,
+    "band": 3,
+    "biasLabel": "Balanced"
+  },
+  {
+    "id": "9f2fa307bd9431d52f53",
+    "title": "Alphabet: With Stock Down And Fair Value Up, I'm Back On Board With This Strategy (Rating Upgrade)",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPX0Q2X1JNc0JXZGtSV0xiRXV5Und6VG54UmFYMGJlNHN1U2FQNWhLNTczVV9fSUhWMU1JMmdxenhwQUNPTVRTX3EzWmU2YTY0YVZSdTlvNVNlQVRoVTNXdnRkS3Y1R2Q1SjZVRlIzTTFHZUVoVFpaTXRMWmF5NVZETFBGNkJmVzR5Vndlc3F1VkZKTVhsTnc3dzFjaTRnN0NiVkJwR1pqOVlCWC1STjJPRWt6cDduY0s4VXU1VC1qSEY?oc=5",
+    "source": "Seeking Alpha",
+    "publishedAt": "2026-12-23T09:18:12+00:00",
+    "score": 0.32,
+    "band": 5,
+    "biasLabel": "Bullish"
+  }
+]

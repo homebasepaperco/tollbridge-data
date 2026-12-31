@@ -1,0 +1,167 @@
+{
+  "holdingsCommentary": {
+    "klarman": [
+      {
+        "ticker": "GOOG",
+        "summary": "Klarman said Baupost bought Alphabet at a discount to the market and valued its cash generation and ability to adapt.",
+        "sourceTitle": "Klarman on Alphabet at Global Alts New York",
+        "sourceName": "Peekabull",
+        "sourceUrl": "https://peekabull.com/en/theses/a346d47f0d8f",
+        "date": "2026-06-12",
+        "issuer": "ALPHABET INC"
+      },
+      {
+        "ticker": "AMZN",
+        "summary": "Klarman identified Amazon as a direct beneficiary of AI adoption and highlighted its strong cash generation.",
+        "sourceTitle": "Klarman on Alphabet at Global Alts New York",
+        "sourceName": "Peekabull",
+        "sourceUrl": "https://peekabull.com/en/theses/a346d47f0d8f",
+        "date": "2026-06-12",
+        "issuer": "AMAZON COM INC"
+      }
+    ],
+    "einhorn": [
+      {
+        "ticker": "GRBK",
+        "summary": "Greenlight argued that owning land lets Green Brick retain development profits as well as homebuilding margins. Recent land purchases supported its outlook for margins.",
+        "sourceTitle": "Greenlight Capital Q3 2024 letter",
+        "sourceName": "Hedge Fund Alpha",
+        "sourceUrl": "https://hedgefundalpha.com/investor-letters/david-einhorn-greenlight-full-q3-2024-letter/",
+        "date": "2024-10-15",
+        "issuer": "GREEN BRICK PARTNERS INC"
+      }
+    ],
+    "ackman": [
+      {
+        "ticker": "UBER",
+        "summary": "Ackman credited Dara Khosrowshahi with turning Uber into a profitable growth business that generates substantial cash.",
+        "sourceTitle": "Uber shares jump to three-month high after Bill Ackman builds $2 billion stake",
+        "sourceName": "Reuters",
+        "sourceUrl": "https://www.investing.com/news/stock-market-news/uber-shares-jump-to-threemonth-high-after-bill-ackman-builds-stake-3857287?ampMode=1",
+        "date": "2025-02-07",
+        "issuer": "UBER TECHNOLOGIES INC"
+      }
+    ],
+    "loeb": [
+      {
+        "ticker": "MSFT",
+        "summary": "Third Point argued that established companies like Microsoft have the financial resources and technical expertise to benefit from the shift to AI.",
+        "sourceTitle": "Q1 2024 investor letter",
+        "sourceName": "Third Point",
+        "sourceUrl": "https://assets.thirdpointlimited.com/f/166217/x/68d2fc895b/tpil-q1-2024-investor-letter.pdf#page=1",
+        "date": "2024-05-01",
+        "issuer": "MICROSOFT CORP"
+      },
+      {
+        "ticker": "META",
+        "summary": "Third Point named Meta among the five largest contributors to its offshore fund’s first-quarter gains.",
+        "sourceTitle": "Q1 2024 investor letter",
+        "sourceName": "Third Point",
+        "sourceUrl": "https://assets.thirdpointlimited.com/f/166217/x/68d2fc895b/tpil-q1-2024-investor-letter.pdf#page=1",
+        "date": "2024-05-01",
+        "issuer": "META PLATFORMS INC"
+      }
+    ],
+    "druckenmiller": [
+      {
+        "ticker": "AMZN",
+        "summary": "Druckenmiller praised Amazon’s willingness to reinvest in future growth and the competitive position of Amazon Web Services.",
+        "sourceTitle": "Stan Druckenmiller’s DealBook conference interview",
+        "sourceName": "Market Folly",
+        "sourceUrl": "https://www.marketfolly.com/2015/11/stan-druckenmillers-dealbook-conference.html",
+        "date": "2015-11-04",
+        "issuer": "Amazon Com Inc"
+      }
+    ],
+    "li-lu": [
+      {
+        "ticker": "BRK.B",
+        "summary": "In a Peking University lecture, Li cited Berkshire Hathaway as an example of how exceptional returns can compound over decades.",
+        "sourceTitle": "The Prospects for Value Investing in China",
+        "sourceName": "Longriver",
+        "sourceUrl": "https://www.longriverinv.com/thought/the-prospects-for-value-investing-in-china-by-li-lu",
+        "date": "2015-10-28",
+        "issuer": "BERKSHIRE HATHAWAY INC DEL"
+      }
+    ],
+    "akre": [
+      {
+        "ticker": "MA",
+        "summary": "Akre likened Mastercard’s network to a royalty on global consumer spending because it earns a small amount on each transaction.",
+        "sourceTitle": "Chuck Akre’s presentation on Mastercard",
+        "sourceName": "Market Folly",
+        "sourceUrl": "https://www.marketfolly.com/2012/05/chuck-akres-presentation-on-mastercard.html?version=meter+at+null",
+        "date": "2012-05-08",
+        "issuer": "MASTERCARD INCORPORATED"
+      }
+    ],
+    "gayner": [
+      {
+        "ticker": "BRK.A",
+        "summary": "Gayner described Berkshire as a model for how strong insurance and investment teams can reinforce one another.",
+        "sourceTitle": "Tom Gayner on the evolution of Markel",
+        "sourceName": "Boyar Value Group",
+        "sourceUrl": "https://www.blog.boyarvaluegroup.com/boyar-value-group-blog/podcasts/tom-gayner-co-ceo-of-markel-discusses-the-evolution-of-markel-into-a-fortune-500-company-the-secret-to-success-in-the-investment-business-and-m",
+        "date": "2022-12-14",
+        "issuer": "BERKSHIRE HATHAWAY INC DEL"
+      }
+    ],
+    "tepper": [
+      {
+        "ticker": "BABA",
+        "summary": "Tepper saw potential in Alibaba’s AI chip work and considered low-teens earnings multiples attractive, but said concerns about China limited his exposure.",
+        "sourceTitle": "Tepper on Alibaba and Chinese equities",
+        "sourceName": "Peekabull",
+        "sourceUrl": "https://www.peekabull.com/en/theses/a288e6241fb4",
+        "date": "2025-09-18",
+        "issuer": "ALIBABA GROUP HLDG LTD"
+      }
+    ]
+  },
+  "bearishViews": [
+    {
+      "ticker": "sp500",
+      "summary": "Einhorn warned that the scale of the SpaceX offering could signal a peak in speculative demand across the market.",
+      "sourceTitle": "Greenlight Capital Q2 2026 letter",
+      "sourceName": "Hedge Fund Alpha",
+      "sourceUrl": "https://hedgefundalpha.com/investor-letters/greenlight-capital-q2-2026-letter/",
+      "date": "2026-08-14",
+      "investorId": "einhorn",
+      "investorName": "David Einhorn",
+      "fund": "Greenlight Capital"
+    },
+    {
+      "ticker": "sp500",
+      "summary": "Klarman saw signs of a bubble and questioned whether investors could forecast earnings far enough ahead to justify paying 40 times earnings or more.",
+      "sourceTitle": "Klarman on Alphabet at Global Alts New York",
+      "sourceName": "Peekabull",
+      "sourceUrl": "https://peekabull.com/en/theses/a346d47f0d8f",
+      "date": "2026-06-12",
+      "investorId": "klarman",
+      "investorName": "Seth Klarman",
+      "fund": "Baupost Group"
+    },
+    {
+      "ticker": "nvda",
+      "summary": "Druckenmiller said he had reduced his Nvidia stake after a steep rally and thought near-term expectations for AI might be too high.",
+      "sourceTitle": "Stanley Druckenmiller cut his Nvidia stake in late March",
+      "sourceName": "Stock Explorers",
+      "sourceUrl": "https://stockexplorers.com/stanley-druckenmiller-cut-his-nvidia-stake-in-late-march-says-ai-may-be-a-bit-overhyped-short-term/",
+      "date": "2024-05-07",
+      "investorId": "druckenmiller",
+      "investorName": "Stanley Druckenmiller",
+      "fund": "Duquesne Family Office"
+    },
+    {
+      "ticker": "sp500",
+      "summary": "Einhorn argued that the shift from active stock selection to passive funds weakens the role of valuation in setting market prices.",
+      "sourceTitle": "Masters in Business interview with David Einhorn",
+      "sourceName": "The Big Picture",
+      "sourceUrl": "https://ritholtz.com/2024/02/transcript-david-einhorn/",
+      "date": "2024-02",
+      "investorId": "einhorn",
+      "investorName": "David Einhorn",
+      "fund": "Greenlight Capital"
+    }
+  ]
+}

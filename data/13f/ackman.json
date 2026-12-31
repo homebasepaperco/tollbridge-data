@@ -1,0 +1,179 @@
+{
+  "reportDate": "2026-09-30",
+  "filingDate": "2026-11-16",
+  "accessionNumber": "0001172661-26-005427",
+  "filingUrl": "https://www.sec.gov/Archives/edgar/data/2026053/000117266126005427/0001172661-26-005427-index.html",
+  "valueMultiplier": 1,
+  "id": "ackman",
+  "previous": {
+    "reportDate": "2026-06-30",
+    "filingDate": "2026-08-14",
+    "accessionNumber": "0001172661-26-003790",
+    "filingUrl": "https://www.sec.gov/Archives/edgar/data/2026053/000117266126003790/0001172661-26-003790-index.html",
+    "valueMultiplier": 1
+  },
+  "totalValue": 30796550126,
+  "holdings": [
+    {
+      "cusip": "71531U102",
+      "issuer": "PERSHING SQUARE INC",
+      "ticker": "PS",
+      "shares": 184289699,
+      "value": 10309165762,
+      "weight": 33.47506691438299,
+      "status": "new",
+      "shareChangePct": null
+    },
+    {
+      "cusip": "90353T100",
+      "issuer": "UBER TECHNOLOGIES INC",
+      "ticker": "UBER",
+      "shares": 34268279,
+      "value": 2347719794,
+      "weight": 7.623320743377476,
+      "status": "trimmed",
+      "shareChangePct": -0.1687369997261567
+    },
+    {
+      "cusip": "023135106",
+      "issuer": "AMAZON COM INC",
+      "ticker": "AMZN",
+      "shares": 8505779,
+      "value": 2119214838,
+      "weight": 6.881338426965078,
+      "status": "trimmed",
+      "shareChangePct": -0.6781757332005894
+    },
+    {
+      "cusip": "594918104",
+      "issuer": "MICROSOFT CORP",
+      "ticker": "MSFT",
+      "shares": 4064779,
+      "value": 2084825149,
+      "weight": 6.769671084813768,
+      "status": "trimmed",
+      "shareChangePct": -34.51013657755372
+    },
+    {
+      "cusip": "30303M102",
+      "issuer": "META PLATFORMS INC",
+      "ticker": "META",
+      "shares": 2833299,
+      "value": 2054651769,
+      "weight": 6.671694591094343,
+      "status": "trimmed",
+      "shareChangePct": -11.350311727369494
+    },
+    {
+      "cusip": "44267T102",
+      "issuer": "HOWARD HUGHES HOLDINGS INC",
+      "ticker": "HHH",
+      "shares": 27852064,
+      "value": 2050468952,
+      "weight": 6.658112495103439,
+      "status": "unchanged",
+      "shareChangePct": 0.0
+    },
+    {
+      "cusip": "11271J107",
+      "issuer": "BROOKFIELD CORP",
+      "ticker": "BN",
+      "shares": 51331099,
+      "value": 1871531870,
+      "weight": 6.0770828626676545,
+      "status": "trimmed",
+      "shareChangePct": -10.699088344719955
+    },
+    {
+      "cusip": "76131D103",
+      "issuer": "RESTAURANT BRANDS INTL INC",
+      "ticker": "QSR",
+      "shares": 22007079,
+      "value": 1564263175,
+      "weight": 5.079345474087275,
+      "status": "trimmed",
+      "shareChangePct": -14.771554350279406
+    },
+    {
+      "cusip": "64110L106",
+      "issuer": "NETFLIX INC.",
+      "ticker": "NFLX",
+      "shares": 15412744,
+      "value": 1072418728,
+      "weight": 3.4822690321232117,
+      "status": "added",
+      "shareChangePct": 17.821237911808808
+    },
+    {
+      "cusip": "57636Q104",
+      "issuer": "MASTERCARD INCORPORATED",
+      "ticker": "MA",
+      "shares": 1888419,
+      "value": 1041406426,
+      "weight": 3.3815684605555614,
+      "status": "trimmed",
+      "shareChangePct": -11.118416903333543
+    },
+    {
+      "cusip": "92826C839",
+      "issuer": "VISA INC",
+      "ticker": "V",
+      "shares": 2870720,
+      "value": 1031535818,
+      "weight": 3.349517441984924,
+      "status": "trimmed",
+      "shareChangePct": -12.223013817585851
+    },
+    {
+      "cusip": "78409V104",
+      "issuer": "S&P GLOBAL INC",
+      "ticker": "SPGI",
+      "shares": 2593155,
+      "value": 1022921853,
+      "weight": 3.3215468902031264,
+      "status": "unchanged",
+      "shareChangePct": 0.0
+    },
+    {
+      "cusip": "45866F104",
+      "issuer": "INTERCONTINENTAL EXCHANGE IN",
+      "ticker": null,
+      "shares": 6635899,
+      "value": 1008855725,
+      "weight": 3.2758725275149345,
+      "status": "new",
+      "shareChangePct": null
+    },
+    {
+      "cusip": "H01301128",
+      "issuer": "ALCON AG",
+      "ticker": null,
+      "shares": 14736308,
+      "value": 954175943,
+      "weight": 3.0983208804106814,
+      "status": "new",
+      "shareChangePct": null
+    },
+    {
+      "cusip": "71531T105",
+      "issuer": "PERSHING SQUARE USA LTD",
+      "ticker": null,
+      "shares": 4000000,
+      "value": 148400000,
+      "weight": 0.4818721557864147,
+      "status": "unchanged",
+      "shareChangePct": 0.0
+    },
+    {
+      "cusip": "812215200",
+      "issuer": "SEAPORT ENTMT GROUP INC",
+      "ticker": null,
+      "shares": 5023780,
+      "value": 114994324,
+      "weight": 0.3734000189291202,
+      "status": "unchanged",
+      "shareChangePct": 0.0
+    }
+  ],
+  "sold": []
+}

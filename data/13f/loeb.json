@@ -1,0 +1,460 @@
+{
+  "reportDate": "2026-09-30",
+  "filingDate": "2026-11-16",
+  "accessionNumber": "0001040273-26-000004",
+  "filingUrl": "https://www.sec.gov/Archives/edgar/data/1040273/000104027326000004/0001040273-26-000004-index.html",
+  "valueMultiplier": 1,
+  "id": "loeb",
+  "previous": {
+    "reportDate": "2026-06-30",
+    "filingDate": "2026-08-14",
+    "accessionNumber": "0001040273-26-000003",
+    "filingUrl": "https://www.sec.gov/Archives/edgar/data/1040273/000104027326000003/0001040273-26-000003-index.html",
+    "valueMultiplier": 1
+  },
+  "totalValue": 4519306282,
+  "holdings": [
+    {
+      "cusip": "30303M102",
+      "issuer": "META PLATFORMS INC",
+      "ticker": "META",
+      "shares": 655000,
+      "value": 474992900,
+      "weight": 10.51030557260204,
+      "status": "new",
+      "shareChangePct": null
+    },
+    {
+      "cusip": "91529Y106",
+      "issuer": "UNUM GROUP",
+      "ticker": "UNM",
+      "shares": 5000000,
+      "value": 438650000,
+      "weight": 9.70613569049534,
+      "status": "new",
+      "shareChangePct": null
+    },
+    {
+      "cusip": "67066G104",
+      "issuer": "NVIDIA CORPORATION",
+      "ticker": "NVDA",
+      "shares": 1500000,
+      "value": 342570000,
+      "weight": 7.580145682190787,
+      "status": "new",
+      "shareChangePct": null
+    },
+    {
+      "cusip": "G25508105",
+      "issuer": "CRH PLC",
+      "ticker": "CRH",
+      "shares": 2840000,
+      "value": 235152000,
+      "weight": 5.203276461623983,
+      "status": "added",
+      "shareChangePct": 29.38496583143508
+    },
+    {
+      "cusip": "852234103",
+      "issuer": "BLOCK INC",
+      "ticker": "XYZ",
+      "shares": 3180000,
+      "value": 233825400,
+      "weight": 5.173922398915648,
+      "status": "added",
+      "shareChangePct": 24.270059942718536
+    },
+    {
+      "cusip": "594918104",
+      "issuer": "MICROSOFT CORP",
+      "ticker": "MSFT",
+      "shares": 450000,
+      "value": 230805000,
+      "weight": 5.107089132667906,
+      "status": "new",
+      "shareChangePct": null
+    },
+    {
+      "cusip": "Y2573F102",
+      "issuer": "FLEX LTD",
+      "ticker": "FLEX",
+      "shares": 2000000,
+      "value": 219980000,
+      "weight": 4.867561220096125,
+      "status": "added",
+      "shareChangePct": 94.1747572815534
+    },
+    {
+      "cusip": "14040H105",
+      "issuer": "CAPITAL ONE FINL CORP",
+      "ticker": "COF",
+      "shares": 1110000,
+      "value": 214307700,
+      "weight": 4.74204859390851,
+      "status": "added",
+      "shareChangePct": 34.54545454545455
+    },
+    {
+      "cusip": "49338L103",
+      "issuer": "KEYSIGHT TECHNOLOGIES INC",
+      "ticker": "KEYS",
+      "shares": 570000,
+      "value": 207502800,
+      "weight": 4.591474599242486,
+      "status": "trimmed",
+      "shareChangePct": -2.5641025641025643
+    },
+    {
+      "cusip": "538034109",
+      "issuer": "LIVE NATION ENTERTAINMENT IN",
+      "ticker": "LYV",
+      "shares": 1195000,
+      "value": 202313500,
+      "weight": 4.476649454049992,
+      "status": "added",
+      "shareChangePct": 5.286343612334802
+    },
+    {
+      "cusip": "00187Y100",
+      "issuer": "API GROUP CORP",
+      "ticker": null,
+      "shares": 4935000,
+      "value": 190491000,
+      "weight": 4.215049569857855,
+      "status": "added",
+      "shareChangePct": 72.25130890052355
+    },
+    {
+      "cusip": "874039100",
+      "issuer": "TAIWAN SEMICONDUCTOR MANUFAC",
+      "ticker": "TSM",
+      "shares": 400000,
+      "value": 182476000,
+      "weight": 4.037699341750434,
+      "status": "trimmed",
+      "shareChangePct": -13.043478260869565
+    },
+    {
+      "cusip": "84615Q103",
+      "issuer": "SPACE EXPLORATION TECHN CORP",
+      "ticker": null,
+      "shares": 980415,
+      "value": 147905407,
+      "weight": 3.272745810327002,
+      "status": "added",
+      "shareChangePct": 443.4221101349666
+    },
+    {
+      "cusip": "879433829",
+      "issuer": "TELEPHONE & DATA SYS INC",
+      "ticker": null,
+      "shares": 4300000,
+      "value": 145856000,
+      "weight": 3.227397987627695,
+      "status": "trimmed",
+      "shareChangePct": -31.47410358565737
+    },
+    {
+      "cusip": "531229755",
+      "issuer": "LIBERTY MEDIA CORP DEL",
+      "ticker": null,
+      "shares": 1460000,
+      "value": 134904000,
+      "weight": 2.985059909245602,
+      "status": "new",
+      "shareChangePct": null
+    },
+    {
+      "cusip": "03990B101",
+      "issuer": "ARES MANAGEMENT CORPORATION",
+      "ticker": null,
+      "shares": 1160000,
+      "value": 134757200,
+      "weight": 2.9818116230963607,
+      "status": "added",
+      "shareChangePct": 209.33333333333334
+    },
+    {
+      "cusip": "147528103",
+      "issuer": "CASEYS GEN STORES INC",
+      "ticker": null,
+      "shares": 185000,
+      "value": 112565100,
+      "weight": 2.49076059412784,
+      "status": "new",
+      "shareChangePct": null
+    },
+    {
+      "cusip": "88023U101",
+      "issuer": "SOMNIGROUP INTERNATIONAL INC",
+      "ticker": null,
+      "shares": 1800000,
+      "value": 111798000,
+      "weight": 2.473786750087765,
+      "status": "trimmed",
+      "shareChangePct": -29.982040393360897
+    },
+    {
+      "cusip": "060505104",
+      "issuer": "BANK OF AMER CORP",
+      "ticker": null,
+      "shares": 2000000,
+      "value": 108860000,
+      "weight": 2.408776772523248,
+      "status": "new",
+      "shareChangePct": null
+    },
+    {
+      "cusip": "576323109",
+      "issuer": "MASTEC INC",
+      "ticker": null,
+      "shares": 505000,
+      "value": 107878100,
+      "weight": 2.387049986624474,
+      "status": "added",
+      "shareChangePct": 74.13793103448276
+    },
+    {
+      "cusip": "44812J104",
+      "issuer": "HUT 8 CORP",
+      "ticker": null,
+      "shares": 1224500,
+      "value": 105429450,
+      "weight": 2.332867998345592,
+      "status": "trimmed",
+      "shareChangePct": -6.88212927756654
+    },
+    {
+      "cusip": "02079K305",
+      "issuer": "ALPHABET INC",
+      "ticker": "GOOGL",
+      "shares": 175000,
+      "value": 60214000,
+      "weight": 1.3323726307249206,
+      "status": "trimmed",
+      "shareChangePct": -82.92682926829268
+    },
+    {
+      "cusip": "02079K404",
+      "issuer": "ALPHABET INC",
+      "ticker": null,
+      "shares": 1100000,
+      "value": 53988000,
+      "weight": 1.194608124150148,
+      "status": "trimmed",
+      "shareChangePct": -15.384615384615385
+    },
+    {
+      "cusip": "71377A103",
+      "issuer": "PERFORMANCE FOOD GROUP CO",
+      "ticker": null,
+      "shares": 473252,
+      "value": 43307291,
+      "weight": 0.9582729803573866,
+      "status": "trimmed",
+      "shareChangePct": -29.88859259259259
+    },
+    {
+      "cusip": "092667104",
+      "issuer": "STRATA CRITICAL MEDICAL INC",
+      "ticker": null,
+      "shares": 5000000,
+      "value": 25550000,
+      "weight": 0.5653522555389399,
+      "status": "unchanged",
+      "shareChangePct": 0.0
+    },
+    {
+      "cusip": "767292105",
+      "issuer": "RIOT PLATFORMS INC",
+      "ticker": null,
+      "shares": 921923,
+      "value": 18576748,
+      "weight": 0.411053087372935,
+      "status": "new",
+      "shareChangePct": null
+    },
+    {
+      "cusip": "02079K602",
+      "issuer": "ALPHABET INC",
+      "ticker": null,
+      "shares": 200000,
+      "value": 9698000,
+      "weight": 0.21459045691650247,
+      "status": "unchanged",
+      "shareChangePct": 0.0
+    },
+    {
+      "cusip": "278768106",
+      "issuer": "ECHOSTAR CORP",
+      "ticker": null,
+      "shares": 100000,
+      "value": 8941000,
+      "weight": 0.19784009850386147,
+      "status": "new",
+      "shareChangePct": null
+    },
+    {
+      "cusip": "051774107",
+      "issuer": "AURORA INNOVATION INC",
+      "ticker": null,
+      "shares": 1032463,
+      "value": 5719845,
+      "weight": 0.12656466818329265,
+      "status": "unchanged",
+      "shareChangePct": 0.0
+    },
+    {
+      "cusip": "82835W108",
+      "issuer": "ARS PHARMACEUTICALS INC",
+      "ticker": null,
+      "shares": 1000000,
+      "value": 4310000,
+      "weight": 0.09536861923181333,
+      "status": "unchanged",
+      "shareChangePct": 0.0
+    },
+    {
+      "cusip": "42806J148",
+      "issuer": "HERTZ GLOBAL HLDGS INC",
+      "ticker": null,
+      "shares": 3329615,
+      "value": 2896765,
+      "weight": 0.06409755876775956,
+      "status": "trimmed",
+      "shareChangePct": -16.130604534005037
+    },
+    {
+      "cusip": "071705107",
+      "issuer": "BAUSCH PLUS LOMB CORP",
+      "ticker": null,
+      "shares": 85000,
+      "value": 1445000,
+      "weight": 0.03197393382597918,
+      "status": "unchanged",
+      "shareChangePct": 0.0
+    },
+    {
+      "cusip": "343928107",
+      "issuer": "FLYEXCLUSIVE INC",
+      "ticker": null,
+      "shares": 1022000,
+      "value": 1246840,
+      "weight": 0.02758919007030026,
+      "status": "unchanged",
+      "shareChangePct": 0.0
+    },
+    {
+      "cusip": "97785W106",
+      "issuer": "WOLFSPEED INC",
+      "ticker": null,
+      "shares": 10000,
+      "value": 281300,
+      "weight": 0.00622440663338958,
+      "status": "unchanged",
+      "shareChangePct": 0.0
+    },
+    {
+      "cusip": "051774115",
+      "issuer": "AURORA INNOVATION INC",
+      "ticker": null,
+      "shares": 1835000,
+      "value": 56885,
+      "weight": 0.001258710882831021,
+      "status": "unchanged",
+      "shareChangePct": 0.0
+    },
+    {
+      "cusip": "343928115",
+      "issuer": "FLYEXCLUSIVE INC",
+      "ticker": null,
+      "shares": 367499,
+      "value": 55051,
+      "weight": 0.0012181294332553494,
+      "status": "unchanged",
+      "shareChangePct": 0.0
+    }
+  ],
+  "sold": [
+    {
+      "cusip": "934423104",
+      "issuer": "WARNER BROS DISCOVERY INC",
+      "ticker": null,
+      "shares": 20000000,
+      "value": 533200000,
+      "weight": 11.48364198876169
+    },
+    {
+      "cusip": "023135106",
+      "issuer": "AMAZON COM INC",
+      "ticker": "AMZN",
+      "shares": 1750000,
+      "value": 417095000,
+      "weight": 8.98306386965971
+    },
+    {
+      "cusip": "655844108",
+      "issuer": "NORFOLK SOUTHN CORP",
+      "ticker": null,
+      "shares": 600000,
+      "value": 188754000,
+      "weight": 4.065235108677276
+    },
+    {
+      "cusip": "144285103",
+      "issuer": "CARPENTER TECHNOLOGY CORP",
+      "ticker": null,
+      "shares": 215000,
+      "value": 132620600,
+      "weight": 2.856278114656355
+    },
+    {
+      "cusip": "893641100",
+      "issuer": "TRANSDIGM GROUP INC",
+      "ticker": null,
+      "shares": 79000,
+      "value": 105231160,
+      "weight": 2.2663859105440727
+    },
+    {
+      "cusip": "235851102",
+      "issuer": "DANAHER CORP DEL",
+      "ticker": null,
+      "shares": 540000,
+      "value": 102859200,
+      "weight": 2.215300502720248
+    },
+    {
+      "cusip": "907818108",
+      "issuer": "UNION PAC CORP",
+      "ticker": "UNP",
+      "shares": 350000,
+      "value": 95200000,
+      "weight": 2.0503426806641274
+    },
+    {
+      "cusip": "87305R109",
+      "issuer": "TTM TECHNOLOGIES INC",
+      "ticker": null,
+      "shares": 505000,
+      "value": 94445100,
+      "weight": 2.0340842385461304
+    },
+    {
+      "cusip": "N07059210",
+      "issuer": "ASML HLDG NV",
+      "ticker": null,
+      "shares": 30000,
+      "value": 59606160,
+      "weight": 1.2837505659505766
+    },
+    {
+      "cusip": "871829107",
+      "issuer": "SYSCO CORP",
+      "ticker": null,
+      "shares": 580000,
+      "value": 48157226,
+      "weight": 1.0371724354011367
+    }
+  ]
+}
